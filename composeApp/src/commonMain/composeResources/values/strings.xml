@@ -331,10 +331,7 @@
     <string name="older_first">Older First</string>
     <string name="newer_first">Newer First</string>
     <string name="added_date">Added date</string>
-    <string name="credit_app">eTune is an open-source music app.
-
-Based on SimpMusic by maxrave-dev.
-Maintained by Λκsη Sηαrmα.</string>
+    <string name="credit_app">eTune is an open-source music app.\n\nBased on SimpMusic by maxrave-dev.\nMaintained by Λκsη Sηαrmα.</string>
     <string name="issue_tracker">Issue Tracker</string>
     <string name="copyright" translatable="false">©2023-%1$s Tuan Minh Nguyen Duc (maxrave-dev)</string>
     <string name="featured_playlists">Featured Playlists</string>
@@ -983,7 +980,7 @@ Maintained by Λκsη Sηαrmα.</string>
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Import playlists</string>
     <string name="import_playlists_from_other_apps">Import playlists from another app</string>
-    <string name="import_data_intro">Import brings in playlists converted from Spotify, Apple Music or another YT Music client app, including playlists and albums from a Spotify or Apple Music link.\nConverting tool: https://www.the eTune repository\nIn eTune, only playlist files in our own format can be imported</string>
+    <string name="import_data_intro">Import brings in playlists converted from Spotify, Apple Music or another YT Music client app, including playlists and albums from a Spotify or Apple Music link.\nUse a compatible playlist converter to prepare your file.\nIn eTune, only playlist files in our own format can be imported</string>
     <string name="import_reading_file">Reading file…</string>
     <string name="import_progress_matching">Finding songs on YouTube Music: %1$d of %2$d</string>
     <string name="import_progress_songs">%1$d of %2$d songs</string>
@@ -991,7 +988,7 @@ Maintained by Λκsη Sηαrmα.</string>
     <string name="import_result_not_found">%1$d songs were not found on YouTube Music and were left out.</string>
     <string name="import_result_skipped">%1$d entries were skipped because their song was missing from the file.</string>
     <string name="import_failed">Import failed</string>
-    <string name="import_invalid_file">This file is not a valid eTune import file. Convert your library at the eTune repository first.</string>
+    <string name="import_invalid_file">This file is not a valid eTune import file. Export a compatible playlist file first.</string>
     <string name="analytics">Analytics</string>
     <string name="select_all">Select all</string>
     <string name="n_selected">%1$d selected</string>
