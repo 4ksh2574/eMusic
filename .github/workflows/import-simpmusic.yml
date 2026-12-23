@@ -1,4 +1,4 @@
-name: Import SimpMusic source into eTune
+name: eTune application rebrand
 
 on:
   push:
@@ -6,18 +6,16 @@ on:
     paths:
       - ".github/workflows/import-simpmusic.yml"
   workflow_dispatch:
-  schedule:
-    - cron: "*/5 * * * *"
 
 permissions:
   contents: write
 
 concurrency:
-  group: etune-source-import
+  group: etune-rebrand
   cancel-in-progress: false
 
 jobs:
-  import-source:
+  rebrand:
     runs-on: ubuntu-latest
     steps:
       - name: Check out eTune
@@ -25,69 +23,117 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Fetch complete upstream source and submodules
+      - name: Apply eTune identity
+        shell: bash
         run: |
-          git clone --branch dev --depth 1 --recurse-submodules https://github.com/maxrave-dev/SimpMusic.git /tmp/simpmusic
-          git -C /tmp/simpmusic submodule update --init --recursive
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
 
-      - name: Vendor source into eTune
-        run: |
-          rsync -a --delete \
-            --exclude='.git' \
-            --exclude='.github/workflows/' \
-            --exclude='.github/workflows/import-simpmusic.yml' \
-            /tmp/simpmusic/ ./
-          rm -f .gitmodules
+          root = Path(".")
+          text_suffixes = {
+              ".kt", ".kts", ".java", ".xml", ".plist", ".swift", ".pbxproj",
+              ".xcscheme", ".conf", ".properties", ".toml", ".json", ".md",
+              ".yml", ".yaml", ".txt", ".sh", ".py", ".bat", ". gradle"
+          }
+          for path in root.rglob("*"):
+              if not path.is_file() or ".git" in path.parts:
+                  continue
+              if path.suffix not in text_suffixes:
+                  continue
+              try:
+                  value = path.read_text(encoding="utf-8")
+              except (UnicodeDecodeError, OSError):
+                  continue
 
-      - name: Apply eTune repository identity and preserve required notices
-        run: |
-          cat > README.md <<'EOF'
-          # eTune
+              original = value
+              value = value.replace("com.maxrave.simpmusic", "com.axo.etune")
+              value = value.replace("simpmusic.composeapp.generated.resources",
+                                    "etune.composeapp.generated.resources")
 
-          eTune is an open-source music application.
+              if path.as_posix() == "settings.gradle.kts":
+                  value = value.replace('rootProject.name = "SimpMusic"',
+                                        'rootProject.name = "eTune"')
 
-          This repository contains the full application source imported from the
-          SimpMusic dev codebase and its initialized source submodule. The code
-          is being maintained and adapted as eTune.
+              if path.as_posix() == "androidApp/src/main/res/values/app_name.xml":
+                  value = value.replace("<string name=\"app_name\">SimpMusic</string>",
+                                        "<string name=\"app_name\">eTune</string>")
 
-          **Required upstream attribution:** Based on SimpMusic by maxrave-dev.
+              if path.name == "strings.xml" and "composeResources/values" in path.as_posix():
+                  value = value.replace("SimpMusic", "eTune")
+                  value = value.replace("eTune Lyrics", "SimpMusic Lyrics")
+                  value = value.replace("Lyrics provided by eTune Lyrics",
+                                        "Lyrics provided by SimpMusic Lyrics")
+                  if path.as_posix() == "composeApp/src/commonMain/composeResources/values/strings.xml":
+                      value = re.sub(
+                          r'<string name="credit_app">.*?</string>',
+                          '<string name="credit_app">eTune is an open-source music app.\n\n'
+                          'Based on SimpMusic by maxrave-dev.\n'
+                          'Maintained by Λκsη Sηαrmα.</string>',
+                          value,
+                          count=1,
+                          flags=re.DOTALL
+                      )
+                      value = re.sub(
+                          r'(<string name="maxrave_dev">).*?(</string>)',
+                          r'\1eTune\2', value, count=1, flags=re.DOTALL
+                      )
+                      value = re.sub(
+                          r'<string name="blog_promo_message">.*?</string>',
+                          '<string name="blog_promo_message">Follow eTune development and updates in the eTune repository.</string>',
+                          value, count=1, flags=re.DOTALL
+                      )
+                      value = value.replace("simpmusic.org/tools", "the eTune repository")
+                      value = value.replace("simpmusic.org first", "the eTune repository first")
 
-          ## License
+              if path.as_posix() == "androidApp/src/main/AndroidManifest.xml":
+                  value = value.replace('android:scheme="simpmusic"',
+                                        'android:scheme="etune"')
 
-          This project is distributed under GPL-3.0, including the additional
-          terms supplied by the upstream project. See LICENSE.
-          Complete corresponding source is provided in this repository.
+              if path.as_posix() == "desktopApp/build.gradle.kts":
+                  value = value.replace("SimpMusic", "eTune")
+                  value = value.replace("simpmusic", "etune")
 
-          ## Build
+              if path.as_posix() == "conveyor.conf":
+                  value = value.replace("SimpMusic", "eTune")
+                  value = value.replace("simpmusic", "etune")
+                  value = value.replace(
+                      'vcs-url = "https://github.com/maxrave-dev/eTune"',
+                      'vcs-url = "https://github.com/4ksh2574/eTune"'
+                  )
+                  value = value.replace('vendor      = "maxrave-dev"',
+                                        'vendor      = "eTune"')
 
-          See the Gradle wrapper and project build configuration in this
-          repository. Build variants and platform requirements are defined by
-          the project modules.
-          EOF
+              if path.as_posix() == "iosApp/SimpMusic/Info.plist":
+                  value = value.replace("<string>SimpMusic</string>",
+                                        "<string>eTune</string>", 1)
+                  value = value.replace("<string>simpmusic</string>",
+                                        "<string>etune</string>")
 
-          cat > UPSTREAM-NOTICES.md <<'EOF'
-          # Third-party notices
+              if path.as_posix() == "iosApp/SimpMusic/SimpMusicApp.swift":
+                  value = value.replace("struct SimpMusicApp: App",
+                                        "struct ETuneApp: App")
 
-          This codebase includes code derived from SimpMusic.
+              if path.as_posix() == "iosApp/SimpMusic.xcodeproj/project.pbxproj":
+                  value = value.replace("com.maxrave.simpmusic", "com.axo.etune")
+                  value = value.replace("simpmusic.composeapp.generated.resources",
+                                        "etune.composeapp.generated.resources")
 
-          Required attribution: **Based on SimpMusic by maxrave-dev**.
+              if value != original:
+                  path.write_text(value, encoding="utf-8")
 
-          The original copyright notices and license terms are retained.
-          The project is distributed under GPL-3.0 with the additional terms
-          provided by the upstream project. See LICENSE.
+          print("eTune branding and package identifiers applied.")
+          PY
 
-          Other third-party components retain their own notices and licenses.
-          EOF
-
-      - name: Commit imported source
+      - name: Commit eTune rebrand
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then
-            echo "No source changes to commit."
+            echo "No rebrand changes were needed."
             exit 0
           fi
-          git commit -m "Import complete music app source into eTune"
+          git commit -m "Rebrand application as eTune"
           git pull --rebase origin main
           git push origin HEAD:main
