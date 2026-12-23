@@ -1,4 +1,4 @@
-name: eTune application rebrand
+name: eMusic application rebrand
 
 on:
   push:
@@ -11,19 +11,19 @@ permissions:
   contents: write
 
 concurrency:
-  group: etune-rebrand
+  group: emusic-rebrand
   cancel-in-progress: false
 
 jobs:
   rebrand:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out eTune
+      - name: Check out eMusic
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - name: Apply eTune identity
+      - name: Apply eMusic identity
         shell: bash
         run: |
           python3 - <<'PY'
@@ -47,27 +47,27 @@ jobs:
                   continue
 
               original = value
-              value = value.replace("com.maxrave.simpmusic", "com.axo.etune")
+              value = value.replace("com.maxrave.simpmusic", "com.axo.emusic")
               value = value.replace("simpmusic.composeapp.generated.resources",
-                                    "etune.composeapp.generated.resources")
+                                    "emusic.composeapp.generated.resources")
 
               if path.as_posix() == "settings.gradle.kts":
-                  value = value.replace('rootProject.name = "SimpMusic"',
-                                        'rootProject.name = "eTune"')
+                  value = value.replace('rootProject.name = "eMusic"',
+                                        'rootProject.name = "eMusic"')
 
               if path.as_posix() == "androidApp/src/main/res/values/app_name.xml":
-                  value = value.replace("<string name=\"app_name\">SimpMusic</string>",
-                                        "<string name=\"app_name\">eTune</string>")
+                  value = value.replace("<string name=\"app_name\">eMusic</string>",
+                                        "<string name=\"app_name\">eMusic</string>")
 
               if path.name == "strings.xml" and "composeResources/values" in path.as_posix():
-                  value = value.replace("SimpMusic", "eTune")
-                  value = value.replace("eTune Lyrics", "SimpMusic Lyrics")
-                  value = value.replace("Lyrics provided by eTune Lyrics",
+                  value = value.replace("SimpMusic", "eMusic")
+                  value = value.replace("eMusic Lyrics", "SimpMusic Lyrics")
+                  value = value.replace("Lyrics provided by eMusic Lyrics",
                                         "Lyrics provided by SimpMusic Lyrics")
                   if path.as_posix() == "composeApp/src/commonMain/composeResources/values/strings.xml":
                       value = re.sub(
                           r'<string name="credit_app">.*?</string>',
-                          '<string name="credit_app">eTune is an open-source music app.\n\n'
+                          '<string name="credit_app">eMusic is an open-source music app.\n\n'
                           'Based on SimpMusic by maxrave-dev.\n'
                           'Maintained by Λκsη Sηαrmα.</string>',
                           value,
@@ -76,56 +76,56 @@ jobs:
                       )
                       value = re.sub(
                           r'(<string name="maxrave_dev">).*?(</string>)',
-                          r'\1eTune\2', value, count=1, flags=re.DOTALL
+                          r'\1eMusic\2', value, count=1, flags=re.DOTALL
                       )
                       value = re.sub(
                           r'<string name="blog_promo_message">.*?</string>',
-                          '<string name="blog_promo_message">Follow eTune development and updates in the eTune repository.</string>',
+                          '<string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>',
                           value, count=1, flags=re.DOTALL
                       )
-                      value = value.replace("simpmusic.org/tools", "the eTune repository")
-                      value = value.replace("simpmusic.org first", "the eTune repository first")
+                      value = value.replace("simpmusic.org/tools", "the eMusic repository")
+                      value = value.replace("simpmusic.org first", "the eMusic repository first")
 
               if path.as_posix() == "androidApp/src/main/AndroidManifest.xml":
                   value = value.replace('android:scheme="simpmusic"',
-                                        'android:scheme="etune"')
+                                        'android:scheme="emusic"')
 
               if path.as_posix() == "desktopApp/build.gradle.kts":
-                  value = value.replace("SimpMusic", "eTune")
-                  value = value.replace("simpmusic", "etune")
+                  value = value.replace("SimpMusic", "eMusic")
+                  value = value.replace("simpmusic", "emusic")
 
               if path.as_posix() == "conveyor.conf":
-                  value = value.replace("SimpMusic", "eTune")
-                  value = value.replace("simpmusic", "etune")
+                  value = value.replace("SimpMusic", "eMusic")
+                  value = value.replace("simpmusic", "emusic")
                   value = value.replace(
-                      'vcs-url = "https://github.com/maxrave-dev/eTune"',
-                      'vcs-url = "https://github.com/4ksh2574/eTune"'
+                      'vcs-url = "https://github.com/maxrave-dev/eMusic"',
+                      'vcs-url = "https://github.com/4ksh2574/eMusic"'
                   )
                   value = value.replace('vendor      = "maxrave-dev"',
-                                        'vendor      = "eTune"')
+                                        'vendor      = "eMusic"')
 
               if path.as_posix() == "iosApp/SimpMusic/Info.plist":
                   value = value.replace("<string>SimpMusic</string>",
-                                        "<string>eTune</string>", 1)
+                                        "<string>eMusic</string>", 1)
                   value = value.replace("<string>simpmusic</string>",
-                                        "<string>etune</string>")
+                                        "<string>emusic</string>")
 
               if path.as_posix() == "iosApp/SimpMusic/SimpMusicApp.swift":
                   value = value.replace("struct SimpMusicApp: App",
                                         "struct ETuneApp: App")
 
               if path.as_posix() == "iosApp/SimpMusic.xcodeproj/project.pbxproj":
-                  value = value.replace("com.maxrave.simpmusic", "com.axo.etune")
+                  value = value.replace("com.maxrave.simpmusic", "com.axo.emusic")
                   value = value.replace("simpmusic.composeapp.generated.resources",
-                                        "etune.composeapp.generated.resources")
+                                        "emusic.composeapp.generated.resources")
 
               if value != original:
                   path.write_text(value, encoding="utf-8")
 
-          print("eTune branding and package identifiers applied.")
+          print("eMusic branding and package identifiers applied.")
           PY
 
-      - name: Commit eTune rebrand
+      - name: Commit eMusic rebrand
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -134,6 +134,6 @@ jobs:
             echo "No rebrand changes were needed."
             exit 0
           fi
-          git commit -m "Rebrand application as eTune"
+          git commit -m "Rebrand application as eMusic"
           git pull --rebase origin main
           git push origin HEAD:main
