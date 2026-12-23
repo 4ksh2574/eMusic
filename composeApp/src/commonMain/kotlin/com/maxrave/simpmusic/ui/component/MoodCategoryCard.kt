@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
@@ -42,12 +42,12 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
-import com.axo.etune.extension.angledGradientBackground
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.typo
+import com.axo.emusic.extension.angledGradientBackground
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.typo
 import org.jetbrains.compose.resources.painterResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.monochrome
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.monochrome
 
 /**
  * A "Moods & Genres" browse category tile: the [playlistTitleGradient] and SimpMusic badge of an

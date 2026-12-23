@@ -17,6 +17,6 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ios
+package com.axo.emusic.ios
 
-fun handleIosUrl(url: String) = com.axo.etune.handleIosUrl(url)
+fun handleIosUrl(url: String) = com.axo.emusic.handleIosUrl(url)

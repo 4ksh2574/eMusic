@@ -17,12 +17,12 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.utils
+package com.axo.emusic.utils
 
 import com.eygraber.uri.Uri
 import com.maxrave.common.LibraryChipType
-import com.axo.etune.Platform
-import com.axo.etune.getPlatform
+import com.axo.emusic.Platform
+import com.axo.emusic.getPlatform
 
 // Every path the deep-link router in App.kt opens; anything else gets its "link not supported" toast.
 // A path added there must be added here too, or no launch banner can point at it.

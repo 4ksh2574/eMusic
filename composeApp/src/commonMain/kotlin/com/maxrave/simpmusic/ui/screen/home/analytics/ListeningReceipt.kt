@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home.analytics
+package com.axo.emusic.ui.screen.home.analytics
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -62,35 +62,35 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.maxrave.domain.data.entities.SongEntity
 import com.maxrave.domain.extension.now
-import com.axo.etune.ui.component.EntryCard
-import com.axo.etune.ui.component.ShareImageSheet
-import com.axo.etune.ui.component.lyrics.ShareLyricsCardMaxWidth
-import com.axo.etune.ui.icon.Share
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.poppinsFontFamily
-import com.axo.etune.viewModel.AnalyticsUiState
+import com.axo.emusic.ui.component.EntryCard
+import com.axo.emusic.ui.component.ShareImageSheet
+import com.axo.emusic.ui.component.lyrics.ShareLyricsCardMaxWidth
+import com.axo.emusic.ui.icon.Share
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.poppinsFontFamily
+import com.axo.emusic.viewModel.AnalyticsUiState
 import kotlinx.datetime.LocalDate
 import org.jetbrains.compose.resources.Font
 import org.jetbrains.compose.resources.imageResource
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.receipt_amount
-import etune.composeapp.generated.resources.receipt_auth_code
-import etune.composeapp.generated.resources.receipt_card
-import etune.composeapp.generated.resources.receipt_cardholder
-import etune.composeapp.generated.resources.receipt_date
-import etune.composeapp.generated.resources.receipt_entry_subtitle
-import etune.composeapp.generated.resources.receipt_entry_title
-import etune.composeapp.generated.resources.receipt_item
-import etune.composeapp.generated.resources.receipt_item_count
-import etune.composeapp.generated.resources.receipt_order
-import etune.composeapp.generated.resources.receipt_order_anonymous
-import etune.composeapp.generated.resources.receipt_paper
-import etune.composeapp.generated.resources.receipt_qty
-import etune.composeapp.generated.resources.receipt_share_title
-import etune.composeapp.generated.resources.receipt_thanks
-import etune.composeapp.generated.resources.receipt_total
-import etune.composeapp.generated.resources.space_mono_regular
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.receipt_amount
+import com.axo.emusic.composeapp.generated.resources.receipt_auth_code
+import com.axo.emusic.composeapp.generated.resources.receipt_card
+import com.axo.emusic.composeapp.generated.resources.receipt_cardholder
+import com.axo.emusic.composeapp.generated.resources.receipt_date
+import com.axo.emusic.composeapp.generated.resources.receipt_entry_subtitle
+import com.axo.emusic.composeapp.generated.resources.receipt_entry_title
+import com.axo.emusic.composeapp.generated.resources.receipt_item
+import com.axo.emusic.composeapp.generated.resources.receipt_item_count
+import com.axo.emusic.composeapp.generated.resources.receipt_order
+import com.axo.emusic.composeapp.generated.resources.receipt_order_anonymous
+import com.axo.emusic.composeapp.generated.resources.receipt_paper
+import com.axo.emusic.composeapp.generated.resources.receipt_qty
+import com.axo.emusic.composeapp.generated.resources.receipt_share_title
+import com.axo.emusic.composeapp.generated.resources.receipt_thanks
+import com.axo.emusic.composeapp.generated.resources.receipt_total
+import com.axo.emusic.composeapp.generated.resources.space_mono_regular
 import kotlin.math.roundToInt
 
 /** One printed row: how many times it was played, what it was, and how long it runs. */

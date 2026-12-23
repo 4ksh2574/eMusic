@@ -19,7 +19,7 @@
 
 @file:Suppress("ktlint:standard:filename")
 
-package com.axo.etune.expect.ui
+package com.axo.emusic.expect.ui
 
 import androidx.compose.runtime.Composable
 

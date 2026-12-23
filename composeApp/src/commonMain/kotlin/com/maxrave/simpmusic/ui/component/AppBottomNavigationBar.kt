@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.animation.core.VisibilityThreshold
 import androidx.compose.animation.core.animateDpAsState
@@ -57,16 +57,16 @@ import androidx.navigation.NavController
 import androidx.navigation.NavDestination.Companion.hasRoute
 import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.compose.currentBackStackEntryAsState
-import com.axo.etune.extension.greyScale
-import com.axo.etune.ui.navigation.destination.home.AnalyticsDestination
-import com.axo.etune.ui.navigation.destination.home.HomeDestination
-import com.axo.etune.ui.navigation.destination.library.LibraryDestination
-import com.axo.etune.ui.navigation.destination.library.MixForYouDestination
-import com.axo.etune.ui.navigation.destination.search.SearchDestination
-import com.axo.etune.ui.theme.typo
+import com.axo.emusic.extension.greyScale
+import com.axo.emusic.ui.navigation.destination.home.AnalyticsDestination
+import com.axo.emusic.ui.navigation.destination.home.HomeDestination
+import com.axo.emusic.ui.navigation.destination.library.LibraryDestination
+import com.axo.emusic.ui.navigation.destination.library.MixForYouDestination
+import com.axo.emusic.ui.navigation.destination.search.SearchDestination
+import com.axo.emusic.ui.theme.typo
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.*
+import com.axo.emusic.composeapp.generated.resources.*
 import kotlin.math.roundToInt
 import kotlin.reflect.KClass
 

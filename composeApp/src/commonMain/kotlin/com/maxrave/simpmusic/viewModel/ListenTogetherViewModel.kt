@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -28,11 +28,11 @@ import com.maxrave.domain.data.model.listentogether.ListenTogetherRoom
 import com.maxrave.domain.data.model.listentogether.RoomConnection
 import com.maxrave.domain.repository.ListenTogetherRepository
 import com.maxrave.domain.manager.DataStoreManager
-import com.axo.etune.utils.ROOM_CODE_LENGTH
-import com.axo.etune.utils.RoomFormProblem
-import com.axo.etune.utils.awaitConnected
-import com.axo.etune.utils.roomCodeFromText
-import com.axo.etune.utils.roomFormProblems
+import com.axo.emusic.utils.ROOM_CODE_LENGTH
+import com.axo.emusic.utils.RoomFormProblem
+import com.axo.emusic.utils.awaitConnected
+import com.axo.emusic.utils.roomCodeFromText
+import com.axo.emusic.utils.roomFormProblems
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map

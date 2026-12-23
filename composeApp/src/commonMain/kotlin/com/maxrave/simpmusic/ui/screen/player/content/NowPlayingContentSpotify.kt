@@ -19,9 +19,9 @@
 
 @file:OptIn(ExperimentalMaterial3Api::class)
 
-package com.axo.etune.ui.screen.player.content
+package com.axo.emusic.ui.screen.player.content
 
-import com.axo.etune.ui.tips.FeatureTip
+import com.axo.emusic.ui.tips.FeatureTip
 import androidx.compose.animation.Animatable
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.Crossfade
@@ -123,99 +123,99 @@ import coil3.request.crossfade
 import com.kmpalette.rememberPaletteState
 import com.maxrave.common.Config.MAIN_PLAYER
 import com.maxrave.domain.mediaservice.handler.RepeatState
-import com.axo.etune.Platform
-import com.axo.etune.expect.ui.MediaPlayerView
-import com.axo.etune.expect.ui.MediaPlayerViewWithSubtitle
-import com.axo.etune.expect.ui.toImageBitmap
-import com.axo.etune.extension.LeftToRight
-import com.axo.etune.extension.elapsedLabel
-import com.axo.etune.extension.formatDuration
-import com.axo.etune.extension.lengthLabel
-import com.axo.etune.extension.mouseDragScroll
-import com.axo.etune.extension.getColorFromPalette
-import com.axo.etune.extension.getScreenSizeInfo
-import com.axo.etune.extension.isElementVisible
-import com.axo.etune.extension.parseTimestampToMilliseconds
-import com.axo.etune.extension.smoothScrimBrush
-import com.axo.etune.extension.titleMarquee
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.component.LyricText
-import com.axo.etune.ui.component.AIBadge
-import com.axo.etune.ui.component.DescriptionView
-import com.axo.etune.ui.component.ExplicitBadge
-import com.axo.etune.ui.component.HeartCheckBox
-import com.axo.etune.ui.component.LyricsOffsetBar
-import com.axo.etune.ui.component.LyricsView
-import com.axo.etune.ui.component.PlayPauseButton
-import com.axo.etune.ui.component.PlayerControlLayout
-import com.axo.etune.ui.component.ValueSlider
-import com.axo.etune.ui.component.hasTiming
-import com.axo.etune.ui.component.lyrics.ShareLyricsSheet
-import com.axo.etune.ui.component.lyrics.toShareLyricsLines
-import com.axo.etune.ui.component.rememberHolderPainter
-import com.axo.etune.ui.icon.AvTimer
-import com.axo.etune.ui.icon.CommentOutline
-import com.axo.etune.ui.icon.Forward5
-import com.axo.etune.ui.icon.Fullscreen
-import com.axo.etune.ui.icon.Headphones
-import com.axo.etune.ui.icon.Info
-import com.axo.etune.ui.icon.MoreVert
-import com.axo.etune.ui.icon.PlaylistAdd
-import com.axo.etune.ui.icon.QueueMusic
-import com.axo.etune.ui.icon.Replay5
-import com.axo.etune.ui.icon.Share
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.icon.Subtitles
-import com.axo.etune.ui.icon.SubtitlesOff
-import com.axo.etune.ui.icon.ThumbsUpDown
-import com.axo.etune.ui.screen.player.content.applemusic.AudioOutputSheetHost
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.blackMoreOverlay
-import com.axo.etune.ui.theme.overlay
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.LyricsProvider
-import com.axo.etune.viewModel.UIEvent
+import com.axo.emusic.Platform
+import com.axo.emusic.expect.ui.MediaPlayerView
+import com.axo.emusic.expect.ui.MediaPlayerViewWithSubtitle
+import com.axo.emusic.expect.ui.toImageBitmap
+import com.axo.emusic.extension.LeftToRight
+import com.axo.emusic.extension.elapsedLabel
+import com.axo.emusic.extension.formatDuration
+import com.axo.emusic.extension.lengthLabel
+import com.axo.emusic.extension.mouseDragScroll
+import com.axo.emusic.extension.getColorFromPalette
+import com.axo.emusic.extension.getScreenSizeInfo
+import com.axo.emusic.extension.isElementVisible
+import com.axo.emusic.extension.parseTimestampToMilliseconds
+import com.axo.emusic.extension.smoothScrimBrush
+import com.axo.emusic.extension.titleMarquee
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.component.LyricText
+import com.axo.emusic.ui.component.AIBadge
+import com.axo.emusic.ui.component.DescriptionView
+import com.axo.emusic.ui.component.ExplicitBadge
+import com.axo.emusic.ui.component.HeartCheckBox
+import com.axo.emusic.ui.component.LyricsOffsetBar
+import com.axo.emusic.ui.component.LyricsView
+import com.axo.emusic.ui.component.PlayPauseButton
+import com.axo.emusic.ui.component.PlayerControlLayout
+import com.axo.emusic.ui.component.ValueSlider
+import com.axo.emusic.ui.component.hasTiming
+import com.axo.emusic.ui.component.lyrics.ShareLyricsSheet
+import com.axo.emusic.ui.component.lyrics.toShareLyricsLines
+import com.axo.emusic.ui.component.rememberHolderPainter
+import com.axo.emusic.ui.icon.AvTimer
+import com.axo.emusic.ui.icon.CommentOutline
+import com.axo.emusic.ui.icon.Forward5
+import com.axo.emusic.ui.icon.Fullscreen
+import com.axo.emusic.ui.icon.Headphones
+import com.axo.emusic.ui.icon.Info
+import com.axo.emusic.ui.icon.MoreVert
+import com.axo.emusic.ui.icon.PlaylistAdd
+import com.axo.emusic.ui.icon.QueueMusic
+import com.axo.emusic.ui.icon.Replay5
+import com.axo.emusic.ui.icon.Share
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.icon.Subtitles
+import com.axo.emusic.ui.icon.SubtitlesOff
+import com.axo.emusic.ui.icon.ThumbsUpDown
+import com.axo.emusic.ui.screen.player.content.applemusic.AudioOutputSheetHost
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.blackMoreOverlay
+import com.axo.emusic.ui.theme.overlay
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.LyricsProvider
+import com.axo.emusic.viewModel.UIEvent
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.artists
-import etune.composeapp.generated.resources.audio_output
-import etune.composeapp.generated.resources.comments
-import etune.composeapp.generated.resources.description
-import etune.composeapp.generated.resources.kugou
-import etune.composeapp.generated.resources.like_and_dislike
-import etune.composeapp.generated.resources.line_synced
-import etune.composeapp.generated.resources.lrc_red
-import etune.composeapp.generated.resources.lyrics
-import etune.composeapp.generated.resources.lyrics_offset
-import etune.composeapp.generated.resources.lyrics_provided_by
-import etune.composeapp.generated.resources.lyrics_provider_betterlyrics
-import etune.composeapp.generated.resources.lyrics_provider_lrc
-import etune.composeapp.generated.resources.lyrics_provider_simpmusic
-import etune.composeapp.generated.resources.lyrics_provider_youtube
-import etune.composeapp.generated.resources.netease
-import etune.composeapp.generated.resources.now_playing_upper
-import etune.composeapp.generated.resources.offline_mode
-import etune.composeapp.generated.resources.playing_on_device
-import etune.composeapp.generated.resources.published_at
-import etune.composeapp.generated.resources.radio_mix_upper
-import etune.composeapp.generated.resources.rate_lyrics
-import etune.composeapp.generated.resources.rich_synced
-import etune.composeapp.generated.resources.share_lyrics
-import etune.composeapp.generated.resources.show
-import etune.composeapp.generated.resources.spotify_lyrics_provider
-import etune.composeapp.generated.resources.unsynced
-import etune.composeapp.generated.resources.view_count
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.artists
+import com.axo.emusic.composeapp.generated.resources.audio_output
+import com.axo.emusic.composeapp.generated.resources.comments
+import com.axo.emusic.composeapp.generated.resources.description
+import com.axo.emusic.composeapp.generated.resources.kugou
+import com.axo.emusic.composeapp.generated.resources.like_and_dislike
+import com.axo.emusic.composeapp.generated.resources.line_synced
+import com.axo.emusic.composeapp.generated.resources.lrc_red
+import com.axo.emusic.composeapp.generated.resources.lyrics
+import com.axo.emusic.composeapp.generated.resources.lyrics_offset
+import com.axo.emusic.composeapp.generated.resources.lyrics_provided_by
+import com.axo.emusic.composeapp.generated.resources.lyrics_provider_betterlyrics
+import com.axo.emusic.composeapp.generated.resources.lyrics_provider_lrc
+import com.axo.emusic.composeapp.generated.resources.lyrics_provider_simpmusic
+import com.axo.emusic.composeapp.generated.resources.lyrics_provider_youtube
+import com.axo.emusic.composeapp.generated.resources.netease
+import com.axo.emusic.composeapp.generated.resources.now_playing_upper
+import com.axo.emusic.composeapp.generated.resources.offline_mode
+import com.axo.emusic.composeapp.generated.resources.playing_on_device
+import com.axo.emusic.composeapp.generated.resources.published_at
+import com.axo.emusic.composeapp.generated.resources.radio_mix_upper
+import com.axo.emusic.composeapp.generated.resources.rate_lyrics
+import com.axo.emusic.composeapp.generated.resources.rich_synced
+import com.axo.emusic.composeapp.generated.resources.share_lyrics
+import com.axo.emusic.composeapp.generated.resources.show
+import com.axo.emusic.composeapp.generated.resources.spotify_lyrics_provider
+import com.axo.emusic.composeapp.generated.resources.unsynced
+import com.axo.emusic.composeapp.generated.resources.view_count
 
 // stripRichSyncTimestamps() lives in NowPlayingContentState.kt (same package) so both
 // content styles share one copy.
 
 /**
  * The original Spotify-inspired Now Playing UI, moved verbatim out of
- * [com.axo.etune.ui.screen.player.NowPlayingScreenContent]. Reads only
+ * [com.axo.emusic.ui.screen.player.NowPlayingScreenContent]. Reads only
  * [NowPlayingContentState] and calls back only through [NowPlayingContentActions].
  */
 @OptIn(ExperimentalFoundationApi::class)
@@ -1623,7 +1623,7 @@ fun NowPlayingContentSpotify(
                                         text =
                                             stringResource(
                                                 Res.string.view_count,
-                                                com.axo.etune.extension.formatGroupedNumber(state.screenData.songInfoData?.viewCount),
+                                                com.axo.emusic.extension.formatGroupedNumber(state.screenData.songInfoData?.viewCount),
                                             ),
                                         style = typo().labelMedium,
                                         color = Color.White,

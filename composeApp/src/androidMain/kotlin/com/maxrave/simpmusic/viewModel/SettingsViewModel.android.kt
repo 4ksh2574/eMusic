@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import android.app.usage.StorageStatsManager
 import android.content.Context
@@ -39,10 +39,10 @@ import com.maxrave.domain.repository.CacheRepository
 import com.maxrave.domain.repository.CommonRepository
 import com.maxrave.logger.Logger
 import com.maxrave.media3.di.stopService
-import com.axo.etune.extension.bytesToMB
-import com.axo.etune.extension.getSizeOfFile
-import com.axo.etune.extension.zipInputStream
-import com.axo.etune.extension.zipOutputStream
+import com.axo.emusic.extension.bytesToMB
+import com.axo.emusic.extension.getSizeOfFile
+import com.axo.emusic.extension.zipInputStream
+import com.axo.emusic.extension.zipOutputStream
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
@@ -50,8 +50,8 @@ import multiplatform.network.cmptoast.ToastGravity
 import multiplatform.network.cmptoast.showToast
 import org.jetbrains.compose.resources.getString
 import org.koin.mp.KoinPlatform.getKoin
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.restore_success
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.restore_success
 import java.io.File
 import java.io.FileInputStream
 import java.io.FileOutputStream

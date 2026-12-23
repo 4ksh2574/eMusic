@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -65,26 +65,26 @@ import com.maxrave.domain.data.model.blocked.BlockedSong
 import com.maxrave.domain.data.model.searchResult.songs.Artist
 import com.maxrave.domain.utils.connectArtists
 import com.maxrave.domain.utils.toListName
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.ui.icon.MusicNote
-import com.axo.etune.ui.icon.Person
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.BlockedContentViewModel
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.ui.icon.MusicNote
+import com.axo.emusic.ui.icon.Person
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.BlockedContentViewModel
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.artist
-import etune.composeapp.generated.resources.artists
-import etune.composeapp.generated.resources.block_description
-import etune.composeapp.generated.resources.block_song_or_artist
-import etune.composeapp.generated.resources.blocked_empty
-import etune.composeapp.generated.resources.blocked_songs_and_artists
-import etune.composeapp.generated.resources.song
-import etune.composeapp.generated.resources.songs
-import etune.composeapp.generated.resources.unblock
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.artist
+import com.axo.emusic.composeapp.generated.resources.artists
+import com.axo.emusic.composeapp.generated.resources.block_description
+import com.axo.emusic.composeapp.generated.resources.block_song_or_artist
+import com.axo.emusic.composeapp.generated.resources.blocked_empty
+import com.axo.emusic.composeapp.generated.resources.blocked_songs_and_artists
+import com.axo.emusic.composeapp.generated.resources.song
+import com.axo.emusic.composeapp.generated.resources.songs
+import com.axo.emusic.composeapp.generated.resources.unblock
 
 /** One song's switches: the song itself, then each artist it credits. Opened from the song menu. */
 @OptIn(ExperimentalMaterial3Api::class)

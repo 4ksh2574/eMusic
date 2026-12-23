@@ -822,7 +822,7 @@ internal fun parseNewRelease(
                     )
                 },
             // YouTube still hangs FEmusic_new_releases_albums on this shelf, but that page has answered
-            // 4xx since at least 2026-05-29 (ArchiveTune added a fallback for it that day) and 404s for
+            // 4xx since at least 2026-05-29 (ArchiveMusic added a fallback for it that day) and 404s for
             // every client as of 2026-09-19, so a More there only opens an error. Any other target stays.
             moreEndpoint =
                 explore.releasedMoreEndpoint

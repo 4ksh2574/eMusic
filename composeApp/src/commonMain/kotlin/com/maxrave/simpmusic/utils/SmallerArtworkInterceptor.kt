@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.utils
+package com.axo.emusic.utils
 
 import coil3.intercept.Interceptor
 import coil3.request.CachePolicy

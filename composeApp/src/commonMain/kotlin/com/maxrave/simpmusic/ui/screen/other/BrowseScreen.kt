@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.other
+package com.axo.emusic.ui.screen.other
 
 import com.maxrave.ktorext.getEngine
 import androidx.compose.animation.AnimatedContent
@@ -76,30 +76,30 @@ import com.maxrave.domain.data.model.browse.album.Track
 import com.maxrave.domain.data.model.home.Content
 import com.maxrave.domain.utils.toSongEntity
 import com.maxrave.domain.utils.toTrack
-import com.axo.etune.Platform
-import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.extension.angledGradientBackground
-import com.axo.etune.extension.artworkScrimBrush
-import com.axo.etune.extension.barBlurStyle
-import com.axo.etune.extension.rgbFactor
-import com.axo.etune.extension.titleMarquee
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.component.AmbientGlowHeight
-import com.axo.etune.ui.component.CenterLoadingBox
-import com.axo.etune.ui.component.EndOfPage
-import com.axo.etune.ui.component.HomeContentCard
-import com.axo.etune.ui.component.MoodMomentAndGenreHomeItem
-import com.axo.etune.ui.component.NowPlayingBottomSheet
-import com.axo.etune.ui.component.RippleIconButton
-import com.axo.etune.ui.component.homeCardAspectRatio
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.navigation.destination.home.MoodDestination
-import com.axo.etune.ui.theme.desktopPanelDark
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.BrowseUIState
-import com.axo.etune.viewModel.BrowseViewModel
+import com.axo.emusic.Platform
+import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.extension.angledGradientBackground
+import com.axo.emusic.extension.artworkScrimBrush
+import com.axo.emusic.extension.barBlurStyle
+import com.axo.emusic.extension.rgbFactor
+import com.axo.emusic.extension.titleMarquee
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.component.AmbientGlowHeight
+import com.axo.emusic.ui.component.CenterLoadingBox
+import com.axo.emusic.ui.component.EndOfPage
+import com.axo.emusic.ui.component.HomeContentCard
+import com.axo.emusic.ui.component.MoodMomentAndGenreHomeItem
+import com.axo.emusic.ui.component.NowPlayingBottomSheet
+import com.axo.emusic.ui.component.RippleIconButton
+import com.axo.emusic.ui.component.homeCardAspectRatio
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.navigation.destination.home.MoodDestination
+import com.axo.emusic.ui.theme.desktopPanelDark
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.BrowseUIState
+import com.axo.emusic.viewModel.BrowseViewModel
 import dev.chrisbanes.haze.HazeInput
 import dev.chrisbanes.haze.blur.hazeBlur
 import dev.chrisbanes.haze.hazeSource

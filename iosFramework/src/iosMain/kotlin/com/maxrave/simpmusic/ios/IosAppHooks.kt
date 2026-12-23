@@ -17,28 +17,28 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ios
+package com.axo.emusic.ios
 
-import com.axo.etune.MetricsBridge
-import com.axo.etune.WebViewLinkBridge
-import com.axo.etune.cast.CastBridge
+import com.axo.emusic.MetricsBridge
+import com.axo.emusic.WebViewLinkBridge
+import com.axo.emusic.cast.CastBridge
 
-fun iosAppDidLaunch() = com.axo.etune.iosAppDidLaunch()
+fun iosAppDidLaunch() = com.axo.emusic.iosAppDidLaunch()
 
-fun iosAppDidBecomeActive() = com.axo.etune.iosAppDidBecomeActive()
+fun iosAppDidBecomeActive() = com.axo.emusic.iosAppDidBecomeActive()
 
-fun iosAppDidEnterBackground() = com.axo.etune.iosAppDidEnterBackground()
+fun iosAppDidEnterBackground() = com.axo.emusic.iosAppDidEnterBackground()
 
 fun iosHandleBackgroundSessionEvents(
     identifier: String,
     completion: () -> Unit,
-) = com.axo.etune.iosHandleBackgroundSessionEvents(identifier, completion)
+) = com.axo.emusic.iosHandleBackgroundSessionEvents(identifier, completion)
 
-fun iosSetCastBridge(bridge: CastBridge) = com.axo.etune.iosSetCastBridge(bridge)
+fun iosSetCastBridge(bridge: CastBridge) = com.axo.emusic.iosSetCastBridge(bridge)
 
-fun iosSetMetricsBridge(bridge: MetricsBridge) = com.axo.etune.iosSetMetricsBridge(bridge)
+fun iosSetMetricsBridge(bridge: MetricsBridge) = com.axo.emusic.iosSetMetricsBridge(bridge)
 
-fun iosSetWebViewLinkBridge(bridge: WebViewLinkBridge) = com.axo.etune.iosSetWebViewLinkBridge(bridge)
+fun iosSetWebViewLinkBridge(bridge: WebViewLinkBridge) = com.axo.emusic.iosSetWebViewLinkBridge(bridge)
 
 /** What Swift's GoogleCast listeners report (CastBridge.swift); composeApp's own object is not exported. */
 object CastEvents {
@@ -46,9 +46,9 @@ object CastEvents {
         ids: List<String>,
         names: List<String>,
         connectedId: String?,
-    ) = com.axo.etune.cast.CastEvents.devicesChanged(ids, names, connectedId)
+    ) = com.axo.emusic.cast.CastEvents.devicesChanged(ids, names, connectedId)
 
-    fun sessionChanged(deviceName: String?) = com.axo.etune.cast.CastEvents.sessionChanged(deviceName)
+    fun sessionChanged(deviceName: String?) = com.axo.emusic.cast.CastEvents.sessionChanged(deviceName)
 
     fun statusChanged(
         playing: Boolean,
@@ -56,5 +56,5 @@ object CastEvents {
         positionMs: Long,
         durationMs: Long,
         finished: Boolean,
-    ) = com.axo.etune.cast.CastEvents.statusChanged(playing, buffering, positionMs, durationMs, finished)
+    ) = com.axo.emusic.cast.CastEvents.statusChanged(playing, buffering, positionMs, durationMs, finished)
 }

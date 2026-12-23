@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect
+package com.axo.emusic.expect
 
 import androidx.compose.runtime.Composable
 

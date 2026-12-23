@@ -17,14 +17,14 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.domain.data.entities.AutoEqEntryEntity
 import com.maxrave.domain.data.player.EqualizerSettings
 import com.maxrave.domain.repository.AutoEqRepository
 import com.maxrave.domain.repository.EqualizerRepository
-import com.axo.etune.viewModel.base.BaseViewModel
+import com.axo.emusic.viewModel.base.BaseViewModel
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

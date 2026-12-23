@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect.ui
+package com.axo.emusic.expect.ui
 
 import android.content.Context
 import android.graphics.Color
@@ -65,9 +65,9 @@ import com.maxrave.logger.Logger
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.asExecutor
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.retry
-import etune.composeapp.generated.resources.unavailable
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.retry
+import com.axo.emusic.composeapp.generated.resources.unavailable
 import java.util.concurrent.Executor
 import java.util.concurrent.atomic.AtomicBoolean
 

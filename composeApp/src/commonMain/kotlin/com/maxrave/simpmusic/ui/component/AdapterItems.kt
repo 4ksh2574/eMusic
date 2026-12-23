@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
-import com.axo.etune.ui.component.share.ShareCardItem
+import com.axo.emusic.ui.component.share.ShareCardItem
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateFloatAsState
@@ -126,40 +126,40 @@ import com.maxrave.domain.utils.connectArtists
 import com.maxrave.domain.utils.toListName
 import com.maxrave.domain.utils.toSongEntity
 import com.maxrave.domain.utils.toTrack
-import com.axo.etune.Platform
-import com.axo.etune.expect.ui.HorizontalScrollBar
-import com.axo.etune.extension.getStringBlocking
-import com.axo.etune.extension.mouseDragScroll
-import com.axo.etune.extension.titleMarquee
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.navigation.destination.list.AlbumDestination
-import com.axo.etune.ui.navigation.destination.list.ArtistDestination
-import com.axo.etune.ui.navigation.destination.list.BrowseDestination
-import com.axo.etune.ui.navigation.destination.list.PlaylistDestination
-import com.axo.etune.ui.navigation.destination.list.PodcastDestination
-import com.axo.etune.ui.icon.PlayArrow
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.LocalForceDarkText
-import com.axo.etune.ui.theme.scaledSp
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.HomeViewModel
-import com.axo.etune.viewModel.base.BaseViewModel
+import com.axo.emusic.Platform
+import com.axo.emusic.expect.ui.HorizontalScrollBar
+import com.axo.emusic.extension.getStringBlocking
+import com.axo.emusic.extension.mouseDragScroll
+import com.axo.emusic.extension.titleMarquee
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.navigation.destination.list.AlbumDestination
+import com.axo.emusic.ui.navigation.destination.list.ArtistDestination
+import com.axo.emusic.ui.navigation.destination.list.BrowseDestination
+import com.axo.emusic.ui.navigation.destination.list.PlaylistDestination
+import com.axo.emusic.ui.navigation.destination.list.PodcastDestination
+import com.axo.emusic.ui.icon.PlayArrow
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.LocalForceDarkText
+import com.axo.emusic.ui.theme.scaledSp
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.HomeViewModel
+import com.axo.emusic.viewModel.base.BaseViewModel
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.album
-import etune.composeapp.generated.resources.app_name
-import etune.composeapp.generated.resources.live_badge
-import etune.composeapp.generated.resources.description
-import etune.composeapp.generated.resources.more
-import etune.composeapp.generated.resources.play_all
-import etune.composeapp.generated.resources.playlist
-import etune.composeapp.generated.resources.radio
-import etune.composeapp.generated.resources.subscribers
-import etune.composeapp.generated.resources.wrapped_recap_subtitle
-import etune.composeapp.generated.resources.you
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.album
+import com.axo.emusic.composeapp.generated.resources.app_name
+import com.axo.emusic.composeapp.generated.resources.live_badge
+import com.axo.emusic.composeapp.generated.resources.description
+import com.axo.emusic.composeapp.generated.resources.more
+import com.axo.emusic.composeapp.generated.resources.play_all
+import com.axo.emusic.composeapp.generated.resources.playlist
+import com.axo.emusic.composeapp.generated.resources.radio
+import com.axo.emusic.composeapp.generated.resources.subscribers
+import com.axo.emusic.composeapp.generated.resources.wrapped_recap_subtitle
+import com.axo.emusic.composeapp.generated.resources.you
 
 @Composable
 fun HomeItem(

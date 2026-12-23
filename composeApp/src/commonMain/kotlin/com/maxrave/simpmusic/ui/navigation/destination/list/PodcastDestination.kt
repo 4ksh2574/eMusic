@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.navigation.destination.list
+package com.axo.emusic.ui.navigation.destination.list
 
 import kotlinx.serialization.Serializable
 

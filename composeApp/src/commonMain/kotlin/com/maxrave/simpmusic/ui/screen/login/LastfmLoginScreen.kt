@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.login
+package com.axo.emusic.ui.screen.login
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -60,28 +60,28 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
-import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.ui.component.RippleIconButton
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.LastfmLoginState
-import com.axo.etune.viewModel.LogInViewModel
+import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.ui.component.RippleIconButton
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.LastfmLoginState
+import com.axo.emusic.viewModel.LogInViewModel
 import org.jetbrains.compose.resources.getString
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.lastfm_login_failed
-import etune.composeapp.generated.resources.lastfm_login_step_1
-import etune.composeapp.generated.resources.lastfm_login_step_2
-import etune.composeapp.generated.resources.lastfm_open_authorize_page
-import etune.composeapp.generated.resources.lastfm_paste_callback_confirm
-import etune.composeapp.generated.resources.lastfm_paste_callback_hint
-import etune.composeapp.generated.resources.lastfm_paste_callback_title
-import etune.composeapp.generated.resources.log_in_to_lastfm
-import etune.composeapp.generated.resources.login_success
-import etune.composeapp.generated.resources.scrobbling_info
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.lastfm_login_failed
+import com.axo.emusic.composeapp.generated.resources.lastfm_login_step_1
+import com.axo.emusic.composeapp.generated.resources.lastfm_login_step_2
+import com.axo.emusic.composeapp.generated.resources.lastfm_open_authorize_page
+import com.axo.emusic.composeapp.generated.resources.lastfm_paste_callback_confirm
+import com.axo.emusic.composeapp.generated.resources.lastfm_paste_callback_hint
+import com.axo.emusic.composeapp.generated.resources.lastfm_paste_callback_title
+import com.axo.emusic.composeapp.generated.resources.log_in_to_lastfm
+import com.axo.emusic.composeapp.generated.resources.login_success
+import com.axo.emusic.composeapp.generated.resources.scrobbling_info
 
 /** Desktop is far wider than any reading measure — the column stops here and centres. */
 private val CONTENT_MAX_WIDTH = 420.dp

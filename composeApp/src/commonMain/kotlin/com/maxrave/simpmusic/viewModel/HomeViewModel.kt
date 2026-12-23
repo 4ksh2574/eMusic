@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.common.SELECTED_LANGUAGE
@@ -34,7 +34,7 @@ import com.maxrave.domain.repository.BlockedContentRepository
 import com.maxrave.domain.repository.HomeRepository
 import com.maxrave.domain.utils.Resource
 import com.maxrave.logger.Logger
-import com.axo.etune.viewModel.base.BaseViewModel
+import com.axo.emusic.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableSharedFlow
@@ -49,11 +49,11 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.music_video
-import etune.composeapp.generated.resources.new_release
-import etune.composeapp.generated.resources.song
-import etune.composeapp.generated.resources.view_count
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.music_video
+import com.axo.emusic.composeapp.generated.resources.new_release
+import com.axo.emusic.composeapp.generated.resources.song
+import com.axo.emusic.composeapp.generated.resources.view_count
 import com.maxrave.domain.manager.NetworkPrefs
 import com.maxrave.ktorext.network.AppNetwork
 import kotlinx.coroutines.flow.map

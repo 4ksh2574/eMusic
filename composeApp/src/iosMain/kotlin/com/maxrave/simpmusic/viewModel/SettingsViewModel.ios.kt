@@ -18,7 +18,7 @@
  */
 
 @file:OptIn(kotlinx.cinterop.ExperimentalForeignApi::class, kotlinx.cinterop.UnsafeNumber::class)
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import com.eygraber.uri.Uri
 import com.maxrave.common.Config
@@ -31,13 +31,13 @@ import com.maxrave.data.io.fileDir
 import com.maxrave.domain.repository.CacheRepository
 import com.maxrave.domain.repository.CommonRepository
 import com.maxrave.logger.Logger
-import com.axo.etune.expect.topViewController
-import com.axo.etune.restartIosApp
+import com.axo.emusic.expect.topViewController
+import com.axo.emusic.restartIosApp
 import multiplatform.network.cmptoast.ToastGravity
 import multiplatform.network.cmptoast.showToast
 import org.jetbrains.compose.resources.getString
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.restore_success
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.restore_success
 import kotlinx.cinterop.UByteVar
 import kotlinx.cinterop.addressOf
 import kotlinx.cinterop.convert
@@ -104,7 +104,7 @@ private fun sizeOf(path: Path): Long =
     }.getOrDefault(0L)
 
 actual suspend fun readPickedFile(uri: Uri): ByteArray = withContext(Dispatchers.IO) { fs.read(path(uri)) { readByteArray() } }
-actual fun getPackageName(): String = "com.axo.etune"
+actual fun getPackageName(): String = "com.axo.emusic"
 actual fun getFileDir(): String = fileDir()
 actual fun changeLanguageNative(code: String) {
     NSUserDefaults.standardUserDefaults.setObject(listOf(code), forKey = "AppleLanguages")

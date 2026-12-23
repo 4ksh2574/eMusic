@@ -24,7 +24,7 @@ if not args.device:
                         for device in devices if device["state"] == "Booted"), None)
 if not args.device:
     parser.error("Boot an iOS simulator first")
-container = Path(simctl("get_app_container", args.device, "com.axo.etune", "data"))
+container = Path(simctl("get_app_container", args.device, "com.axo.emusic", "data"))
 report = container / "Documents/SimpMusic/ios-playback-smoke.txt"
 report.unlink(missing_ok=True)
 url = args.url
@@ -36,7 +36,7 @@ if not url:
                                   for i in range(22050 * 30)))
     url = fixture.as_uri()
 simctl("launch", "--terminate-running-process", "--stdout=/tmp/simpmusic-smoke.log",
-       "--stderr=/tmp/simpmusic-smoke-error.log", args.device, "com.axo.etune",
+       "--stderr=/tmp/simpmusic-smoke-error.log", args.device, "com.axo.emusic",
        "--playback-smoke-test", url)
 for _ in range(90):
     if report.exists():

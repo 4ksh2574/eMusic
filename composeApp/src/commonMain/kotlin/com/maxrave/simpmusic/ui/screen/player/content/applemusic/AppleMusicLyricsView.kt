@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.player.content.applemusic
+package com.axo.emusic.ui.screen.player.content.applemusic
 
 import androidx.compose.animation.expandVertically
 import androidx.compose.animation.fadeIn
@@ -63,44 +63,44 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.maxrave.domain.manager.DataStoreManager
-import com.axo.etune.expect.ui.DeviceVolumeController
-import com.axo.etune.expect.ui.isLyricsBlurSupported
-import com.axo.etune.ui.component.AppleMusicLyricPaddingX
-import com.axo.etune.ui.component.LyricsOffsetFloatingControl
-import com.axo.etune.ui.component.LyricsPromoLine
-import com.axo.etune.ui.component.LyricsView
-import com.axo.etune.ui.component.hasTiming
-import com.axo.etune.ui.component.lyrics.ShareLyricsSheet
-import com.axo.etune.ui.component.lyrics.toShareLyricsLines
-import com.axo.etune.ui.icon.OpenInFull
-import com.axo.etune.ui.icon.Share
-import com.axo.etune.ui.icon.AvTimer
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.icon.ThumbsUpDown
-import com.axo.etune.ui.screen.player.content.NowPlayingContentActions
-import com.axo.etune.ui.screen.player.content.NowPlayingContentState
-import com.axo.etune.ui.screen.player.content.canVote
-import com.axo.etune.viewModel.LyricsProvider
-import com.axo.etune.viewModel.NowPlayingScreenData
-import com.axo.etune.viewModel.UIEvent
+import com.axo.emusic.expect.ui.DeviceVolumeController
+import com.axo.emusic.expect.ui.isLyricsBlurSupported
+import com.axo.emusic.ui.component.AppleMusicLyricPaddingX
+import com.axo.emusic.ui.component.LyricsOffsetFloatingControl
+import com.axo.emusic.ui.component.LyricsPromoLine
+import com.axo.emusic.ui.component.LyricsView
+import com.axo.emusic.ui.component.hasTiming
+import com.axo.emusic.ui.component.lyrics.ShareLyricsSheet
+import com.axo.emusic.ui.component.lyrics.toShareLyricsLines
+import com.axo.emusic.ui.icon.OpenInFull
+import com.axo.emusic.ui.icon.Share
+import com.axo.emusic.ui.icon.AvTimer
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.icon.ThumbsUpDown
+import com.axo.emusic.ui.screen.player.content.NowPlayingContentActions
+import com.axo.emusic.ui.screen.player.content.NowPlayingContentState
+import com.axo.emusic.ui.screen.player.content.canVote
+import com.axo.emusic.viewModel.LyricsProvider
+import com.axo.emusic.viewModel.NowPlayingScreenData
+import com.axo.emusic.viewModel.UIEvent
 import kotlinx.coroutines.delay
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.ai_translated
-import etune.composeapp.generated.resources.kugou
-import etune.composeapp.generated.resources.line_synced
-import etune.composeapp.generated.resources.lrc_red
-import etune.composeapp.generated.resources.lyrics_provided_by
-import etune.composeapp.generated.resources.lyrics_provider_betterlyrics
-import etune.composeapp.generated.resources.lyrics_provider_lrc
-import etune.composeapp.generated.resources.lyrics_provider_simpmusic
-import etune.composeapp.generated.resources.lyrics_provider_youtube
-import etune.composeapp.generated.resources.netease
-import etune.composeapp.generated.resources.offline_mode
-import etune.composeapp.generated.resources.rich_synced
-import etune.composeapp.generated.resources.spotify_lyrics_provider
-import etune.composeapp.generated.resources.unsynced
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.ai_translated
+import com.axo.emusic.composeapp.generated.resources.kugou
+import com.axo.emusic.composeapp.generated.resources.line_synced
+import com.axo.emusic.composeapp.generated.resources.lrc_red
+import com.axo.emusic.composeapp.generated.resources.lyrics_provided_by
+import com.axo.emusic.composeapp.generated.resources.lyrics_provider_betterlyrics
+import com.axo.emusic.composeapp.generated.resources.lyrics_provider_lrc
+import com.axo.emusic.composeapp.generated.resources.lyrics_provider_simpmusic
+import com.axo.emusic.composeapp.generated.resources.lyrics_provider_youtube
+import com.axo.emusic.composeapp.generated.resources.netease
+import com.axo.emusic.composeapp.generated.resources.offline_mode
+import com.axo.emusic.composeapp.generated.resources.rich_synced
+import com.axo.emusic.composeapp.generated.resources.spotify_lyrics_provider
+import com.axo.emusic.composeapp.generated.resources.unsynced
 
 /**
  * The LYRICS body: compact header, the app's own [LyricsView] — the SAME renderer the other

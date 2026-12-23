@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.cast
+package com.axo.emusic.cast
 
 import com.maxrave.data.player.GoogleCastRemoteRenderer
 import com.maxrave.data.player.IosCastDevice

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.theme
+package com.axo.emusic.ui.theme
 
 import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.MaterialTheme
@@ -38,8 +38,8 @@ import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.isSpecified
 import androidx.compose.ui.unit.sp
 import org.jetbrains.compose.resources.Font
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.poppins_medium
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.poppins_medium
 
 /** The app's text font: the device's own with "Use system font" on ([LocalSystemFont]), Poppins otherwise. */
 @Composable

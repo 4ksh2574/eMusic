@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.extension
+package com.axo.emusic.extension
 
 import androidx.compose.runtime.Composable
 import com.maxrave.common.SponsorBlockType
@@ -28,7 +28,7 @@ import com.maxrave.domain.utils.FilterState
 import com.maxrave.domain.utils.toTrack
 import kotlin.math.roundToLong
 import com.maxrave.logger.Logger
-import com.axo.etune.viewModel.ArtistScreenData
+import com.axo.emusic.viewModel.ArtistScreenData
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.LocalDateTime
 import kotlinx.datetime.Month
@@ -37,26 +37,26 @@ import kotlinx.datetime.periodUntil
 import kotlinx.datetime.toInstant
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.custom_order
-import etune.composeapp.generated.resources.day_s_ago
-import etune.composeapp.generated.resources.filler
-import etune.composeapp.generated.resources.hour_s_ago
-import etune.composeapp.generated.resources.interaction
-import etune.composeapp.generated.resources.intro
-import etune.composeapp.generated.resources.month_s_ago
-import etune.composeapp.generated.resources.music_off_topic
-import etune.composeapp.generated.resources.live_badge
-import etune.composeapp.generated.resources.na_na
-import etune.composeapp.generated.resources.newer_first
-import etune.composeapp.generated.resources.older_first
-import etune.composeapp.generated.resources.outro
-import etune.composeapp.generated.resources.poi_highlight
-import etune.composeapp.generated.resources.preview
-import etune.composeapp.generated.resources.recently
-import etune.composeapp.generated.resources.self_promotion
-import etune.composeapp.generated.resources.sponsor
-import etune.composeapp.generated.resources.title
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.custom_order
+import com.axo.emusic.composeapp.generated.resources.day_s_ago
+import com.axo.emusic.composeapp.generated.resources.filler
+import com.axo.emusic.composeapp.generated.resources.hour_s_ago
+import com.axo.emusic.composeapp.generated.resources.interaction
+import com.axo.emusic.composeapp.generated.resources.intro
+import com.axo.emusic.composeapp.generated.resources.month_s_ago
+import com.axo.emusic.composeapp.generated.resources.music_off_topic
+import com.axo.emusic.composeapp.generated.resources.live_badge
+import com.axo.emusic.composeapp.generated.resources.na_na
+import com.axo.emusic.composeapp.generated.resources.newer_first
+import com.axo.emusic.composeapp.generated.resources.older_first
+import com.axo.emusic.composeapp.generated.resources.outro
+import com.axo.emusic.composeapp.generated.resources.poi_highlight
+import com.axo.emusic.composeapp.generated.resources.preview
+import com.axo.emusic.composeapp.generated.resources.recently
+import com.axo.emusic.composeapp.generated.resources.self_promotion
+import com.axo.emusic.composeapp.generated.resources.sponsor
+import com.axo.emusic.composeapp.generated.resources.title
 import kotlin.time.ExperimentalTime
 
 fun String?.removeDuplicateWords(): String {

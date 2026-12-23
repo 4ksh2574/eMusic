@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune
+package com.axo.emusic
 
 import android.annotation.SuppressLint
 import android.app.Application
@@ -41,10 +41,10 @@ import com.maxrave.data.di.loader.loadAllModules
 import com.maxrave.domain.manager.DataStoreManager
 import com.maxrave.domain.repository.LibrarySyncPhoneRepository
 import com.maxrave.logger.Logger
-import com.axo.etune.di.viewModelModule
-import com.axo.etune.service.backup.AutoBackupScheduler
-import com.axo.etune.service.sync.LibrarySyncScheduler
-import com.axo.etune.utils.NetworkFirstInterceptor
+import com.axo.emusic.di.viewModelModule
+import com.axo.emusic.service.backup.AutoBackupScheduler
+import com.axo.emusic.service.sync.LibrarySyncScheduler
+import com.axo.emusic.utils.NetworkFirstInterceptor
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -60,14 +60,14 @@ import org.koin.core.component.get
 import org.koin.core.component.inject
 import org.koin.core.context.loadKoinModules
 import org.koin.core.context.startKoin
-import com.axo.etune.carlights.carLightsModule
+import com.axo.emusic.carlights.carLightsModule
 import org.koin.core.logger.Level
 import org.simpmusic.crashlytics.configCrashlytics
 import org.simpmusic.discord.configDiscord
 import org.simpmusic.lastfm.configLastfm
 import java.io.File
 import java.lang.reflect.Field
-import com.axo.etune.utils.SmallerArtworkInterceptor
+import com.axo.emusic.utils.SmallerArtworkInterceptor
 
 class SimpMusicApplication :
     Application(),

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home.wrapped.cards
+package com.axo.emusic.ui.screen.home.wrapped.cards
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -51,16 +51,16 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
-import com.axo.etune.ui.screen.home.analytics.formatListeningTime
-import com.axo.etune.ui.screen.home.wrapped.WrappedTokens
-import com.axo.etune.ui.screen.home.wrapped.formatCount
-import com.axo.etune.viewModel.WrappedArtist
-import com.axo.etune.viewModel.WrappedYear
+import com.axo.emusic.ui.screen.home.analytics.formatListeningTime
+import com.axo.emusic.ui.screen.home.wrapped.WrappedTokens
+import com.axo.emusic.ui.screen.home.wrapped.formatCount
+import com.axo.emusic.viewModel.WrappedArtist
+import com.axo.emusic.viewModel.WrappedYear
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.wrapped_artists_title
-import etune.composeapp.generated.resources.wrapped_artists_two_years
-import etune.composeapp.generated.resources.wrapped_plays
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.wrapped_artists_title
+import com.axo.emusic.composeapp.generated.resources.wrapped_artists_two_years
+import com.axo.emusic.composeapp.generated.resources.wrapped_plays
 
 /**
  * Card 04 — a face, and the name written across it.

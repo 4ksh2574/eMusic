@@ -21,7 +21,7 @@
 
 @file:OptIn(kotlinx.cinterop.ExperimentalForeignApi::class)
 
-package com.axo.etune.recognition
+package com.axo.emusic.recognition
 
 import com.maxrave.ktorext.getEngine
 import com.maxrave.logger.Logger

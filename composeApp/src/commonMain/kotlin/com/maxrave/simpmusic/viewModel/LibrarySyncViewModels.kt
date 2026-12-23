@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope

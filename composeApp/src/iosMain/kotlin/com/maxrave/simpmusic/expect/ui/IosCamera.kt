@@ -19,7 +19,7 @@
 
 @file:OptIn(kotlinx.cinterop.ExperimentalForeignApi::class, kotlinx.cinterop.BetaInteropApi::class)
 
-package com.axo.etune.expect.ui
+package com.axo.emusic.expect.ui
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect

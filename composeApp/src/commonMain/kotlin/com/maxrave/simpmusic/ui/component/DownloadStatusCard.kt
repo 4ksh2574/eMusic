@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -43,22 +43,22 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.unit.dp
-import com.axo.etune.ui.component.taste.libraryCardColor
-import com.axo.etune.ui.icon.Download
-import com.axo.etune.ui.icon.Pause
-import com.axo.etune.ui.icon.PlayArrow
-import com.axo.etune.ui.icon.Refresh
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.typo
+import com.axo.emusic.ui.component.taste.libraryCardColor
+import com.axo.emusic.ui.icon.Download
+import com.axo.emusic.ui.icon.Pause
+import com.axo.emusic.ui.icon.PlayArrow
+import com.axo.emusic.ui.icon.Refresh
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.typo
 import org.jetbrains.compose.resources.pluralStringResource
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.downloading_songs
-import etune.composeapp.generated.resources.downloads_failed
-import etune.composeapp.generated.resources.downloads_paused
-import etune.composeapp.generated.resources.pause_all
-import etune.composeapp.generated.resources.resume_downloads
-import etune.composeapp.generated.resources.retry_failed_downloads
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.downloading_songs
+import com.axo.emusic.composeapp.generated.resources.downloads_failed
+import com.axo.emusic.composeapp.generated.resources.downloads_paused
+import com.axo.emusic.composeapp.generated.resources.pause_all
+import com.axo.emusic.composeapp.generated.resources.resume_downloads
+import com.axo.emusic.composeapp.generated.resources.retry_failed_downloads
 
 /**
  * The card at the top of Library › Downloaded while something is downloading, paused or failed:

@@ -17,6 +17,6 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ios
+package com.axo.emusic.ios
 
-fun startIosPlaybackSmokeTest(url: String) = com.axo.etune.startIosPlaybackSmokeTest(url)
+fun startIosPlaybackSmokeTest(url: String) = com.axo.emusic.startIosPlaybackSmokeTest(url)

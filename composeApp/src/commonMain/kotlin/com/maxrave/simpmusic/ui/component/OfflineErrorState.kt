@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -50,23 +50,23 @@ import androidx.compose.ui.unit.dp
 import com.maxrave.domain.manager.DataStoreManager
 import com.maxrave.domain.manager.NetworkPrefs
 import com.maxrave.ktorext.network.AppNetwork
-import com.axo.etune.ui.icon.CloudOff
-import com.axo.etune.ui.icon.Download
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.typo
+import com.axo.emusic.ui.icon.CloudOff
+import com.axo.emusic.ui.icon.Download
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.typo
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.home_offline_subtitle
-import etune.composeapp.generated.resources.home_offline_title
-import etune.composeapp.generated.resources.listen_to_downloaded
-import etune.composeapp.generated.resources.retry
-import etune.composeapp.generated.resources.offline_only
-import etune.composeapp.generated.resources.offline_only_home_message
-import etune.composeapp.generated.resources.turn_off
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.home_offline_subtitle
+import com.axo.emusic.composeapp.generated.resources.home_offline_title
+import com.axo.emusic.composeapp.generated.resources.listen_to_downloaded
+import com.axo.emusic.composeapp.generated.resources.retry
+import com.axo.emusic.composeapp.generated.resources.offline_only
+import com.axo.emusic.composeapp.generated.resources.offline_only_home_message
+import com.axo.emusic.composeapp.generated.resources.turn_off
 
 /**
  * Spotify-style minimal offline / error state shown on the Home tab when

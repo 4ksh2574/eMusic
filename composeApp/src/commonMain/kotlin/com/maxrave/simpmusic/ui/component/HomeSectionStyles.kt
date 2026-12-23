@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
@@ -61,14 +61,14 @@ import com.maxrave.domain.utils.connectArtists
 import com.maxrave.domain.utils.toListName
 import com.maxrave.domain.utils.toSongEntity
 import com.maxrave.domain.utils.toTrack
-import com.axo.etune.Platform
-import com.axo.etune.expect.ui.HorizontalScrollBar
-import com.axo.etune.extension.mouseDragScroll
-import com.axo.etune.extension.smoothScrimBrush
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.theme.ForceDarkContent
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.HomeViewModel
+import com.axo.emusic.Platform
+import com.axo.emusic.expect.ui.HorizontalScrollBar
+import com.axo.emusic.extension.mouseDragScroll
+import com.axo.emusic.extension.smoothScrimBrush
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.theme.ForceDarkContent
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.HomeViewModel
 import kotlinx.coroutines.launch
 
 // The large card's target width. Fixed rather than a share of the row, so a wider row fits more
@@ -76,7 +76,7 @@ import kotlinx.coroutines.launch
 private val HERO_TARGET_WIDTH = 360.dp
 
 /**
- * "Your daily discover" as ArchiveTune's hero carousel: large cards in the middle, narrow
+ * "Your daily discover" as ArchiveMusic's hero carousel: large cards in the middle, narrow
  * neighbours, and the song's name on the art over a scrim. The carousel fits as many large cards
  * of about [HERO_TARGET_WIDTH] as the row holds (Material's hero keylines pick the count closest to
  * the target), so a phone shows one and a desktop window more as it widens.

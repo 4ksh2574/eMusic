@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect.ui
+package com.axo.emusic.expect.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -66,49 +66,49 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.maxrave.domain.data.model.librarysync.LibrarySyncProblem
 import com.maxrave.domain.data.model.librarysync.LibrarySyncState
-import com.axo.etune.ui.component.rememberSurfaceDarkColors
-import com.axo.etune.ui.icon.Close
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.LibrarySyncPhoneViewModel
-import com.axo.etune.viewModel.LibrarySyncPhoneViewModel.Step
+import com.axo.emusic.ui.component.rememberSurfaceDarkColors
+import com.axo.emusic.ui.icon.Close
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.LibrarySyncPhoneViewModel
+import com.axo.emusic.viewModel.LibrarySyncPhoneViewModel.Step
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
 import org.koin.mp.KoinPlatform.getKoin
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.cancel
-import etune.composeapp.generated.resources.library_sync_allow
-import etune.composeapp.generated.resources.library_sync_computer
-import etune.composeapp.generated.resources.library_sync_failed
-import etune.composeapp.generated.resources.library_sync_first_sync_phone
-import etune.composeapp.generated.resources.library_sync_last_synced
-import etune.composeapp.generated.resources.library_sync_needs_nearby
-import etune.composeapp.generated.resources.library_sync_pair
-import etune.composeapp.generated.resources.library_sync_pair_again
-import etune.composeapp.generated.resources.library_sync_pair_message
-import etune.composeapp.generated.resources.library_sync_pair_title
-import etune.composeapp.generated.resources.library_sync_pairing
-import etune.composeapp.generated.resources.library_sync_revoked
-import etune.composeapp.generated.resources.library_sync_scan_hint
-import etune.composeapp.generated.resources.library_sync_settings_differ_android
-import etune.composeapp.generated.resources.library_sync_sync_now
-import etune.composeapp.generated.resources.library_sync_syncing
-import etune.composeapp.generated.resources.library_sync_syncs
-import etune.composeapp.generated.resources.library_sync_syncs_value
-import etune.composeapp.generated.resources.library_sync_title
-import etune.composeapp.generated.resources.library_sync_unpair
-import etune.composeapp.generated.resources.library_sync_unpair_message
-import etune.composeapp.generated.resources.library_sync_unpair_title
-import etune.composeapp.generated.resources.library_sync_unreachable
-import etune.composeapp.generated.resources.login_sync_allow_camera
-import etune.composeapp.generated.resources.login_sync_camera_blocked
-import etune.composeapp.generated.resources.login_sync_camera_needed
-import etune.composeapp.generated.resources.login_sync_connecting
-import etune.composeapp.generated.resources.login_sync_no_camera
-import etune.composeapp.generated.resources.login_sync_open_settings
-import etune.composeapp.generated.resources.retry
-import com.axo.etune.restartIosApp
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.cancel
+import com.axo.emusic.composeapp.generated.resources.library_sync_allow
+import com.axo.emusic.composeapp.generated.resources.library_sync_computer
+import com.axo.emusic.composeapp.generated.resources.library_sync_failed
+import com.axo.emusic.composeapp.generated.resources.library_sync_first_sync_phone
+import com.axo.emusic.composeapp.generated.resources.library_sync_last_synced
+import com.axo.emusic.composeapp.generated.resources.library_sync_needs_nearby
+import com.axo.emusic.composeapp.generated.resources.library_sync_pair
+import com.axo.emusic.composeapp.generated.resources.library_sync_pair_again
+import com.axo.emusic.composeapp.generated.resources.library_sync_pair_message
+import com.axo.emusic.composeapp.generated.resources.library_sync_pair_title
+import com.axo.emusic.composeapp.generated.resources.library_sync_pairing
+import com.axo.emusic.composeapp.generated.resources.library_sync_revoked
+import com.axo.emusic.composeapp.generated.resources.library_sync_scan_hint
+import com.axo.emusic.composeapp.generated.resources.library_sync_settings_differ_android
+import com.axo.emusic.composeapp.generated.resources.library_sync_sync_now
+import com.axo.emusic.composeapp.generated.resources.library_sync_syncing
+import com.axo.emusic.composeapp.generated.resources.library_sync_syncs
+import com.axo.emusic.composeapp.generated.resources.library_sync_syncs_value
+import com.axo.emusic.composeapp.generated.resources.library_sync_title
+import com.axo.emusic.composeapp.generated.resources.library_sync_unpair
+import com.axo.emusic.composeapp.generated.resources.library_sync_unpair_message
+import com.axo.emusic.composeapp.generated.resources.library_sync_unpair_title
+import com.axo.emusic.composeapp.generated.resources.library_sync_unreachable
+import com.axo.emusic.composeapp.generated.resources.login_sync_allow_camera
+import com.axo.emusic.composeapp.generated.resources.login_sync_camera_blocked
+import com.axo.emusic.composeapp.generated.resources.login_sync_camera_needed
+import com.axo.emusic.composeapp.generated.resources.login_sync_connecting
+import com.axo.emusic.composeapp.generated.resources.login_sync_no_camera
+import com.axo.emusic.composeapp.generated.resources.login_sync_open_settings
+import com.axo.emusic.composeapp.generated.resources.retry
+import com.axo.emusic.restartIosApp
 
 
 @OptIn(ExperimentalMaterial3Api::class)

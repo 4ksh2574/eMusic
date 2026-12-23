@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -35,20 +35,20 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.icon.ThumbDown
-import com.axo.etune.ui.icon.ThumbUp
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.VoteData
-import com.axo.etune.viewModel.VoteState
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.icon.ThumbDown
+import com.axo.emusic.ui.icon.ThumbUp
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.VoteData
+import com.axo.emusic.viewModel.VoteState
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.cancel
-import etune.composeapp.generated.resources.downvote
-import etune.composeapp.generated.resources.rate_lyrics
-import etune.composeapp.generated.resources.rate_translated_lyrics
-import etune.composeapp.generated.resources.upvote
-import etune.composeapp.generated.resources.vote_for_lyrics
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.cancel
+import com.axo.emusic.composeapp.generated.resources.downvote
+import com.axo.emusic.composeapp.generated.resources.rate_lyrics
+import com.axo.emusic.composeapp.generated.resources.rate_translated_lyrics
+import com.axo.emusic.composeapp.generated.resources.upvote
+import com.axo.emusic.composeapp.generated.resources.vote_for_lyrics
 
 @Composable
 fun VoteLyricsDialog(

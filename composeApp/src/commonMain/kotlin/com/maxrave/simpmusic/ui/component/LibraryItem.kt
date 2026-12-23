@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.animation.Crossfade
 import androidx.compose.foundation.MarqueeAnimationMode
@@ -73,30 +73,30 @@ import com.maxrave.domain.data.type.RecentlyType
 import com.maxrave.domain.mediaservice.handler.QueueData
 import com.maxrave.domain.utils.connectArtists
 import com.maxrave.domain.utils.toTrack
-import com.axo.etune.extension.mouseDragScroll
-import com.axo.etune.extension.titleMarquee
-import com.axo.etune.ui.component.selection.SongSelectionState
-import com.axo.etune.ui.navigation.destination.list.AlbumDestination
-import com.axo.etune.ui.navigation.destination.list.ArtistDestination
-import com.axo.etune.ui.navigation.destination.list.LocalPlaylistDestination
-import com.axo.etune.ui.navigation.destination.list.PlaylistDestination
-import com.axo.etune.ui.navigation.destination.list.PodcastDestination
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.LibraryViewModel
-import com.axo.etune.viewModel.SharedViewModel
+import com.axo.emusic.extension.mouseDragScroll
+import com.axo.emusic.extension.titleMarquee
+import com.axo.emusic.ui.component.selection.SongSelectionState
+import com.axo.emusic.ui.navigation.destination.list.AlbumDestination
+import com.axo.emusic.ui.navigation.destination.list.ArtistDestination
+import com.axo.emusic.ui.navigation.destination.list.LocalPlaylistDestination
+import com.axo.emusic.ui.navigation.destination.list.PlaylistDestination
+import com.axo.emusic.ui.navigation.destination.list.PodcastDestination
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.LibraryViewModel
+import com.axo.emusic.viewModel.SharedViewModel
 import kotlinx.coroutines.runBlocking
 import org.jetbrains.compose.resources.getString
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.most_played
-import etune.composeapp.generated.resources.no_favorite_playlists
-import etune.composeapp.generated.resources.no_playlists_downloaded
-import etune.composeapp.generated.resources.radio
-import etune.composeapp.generated.resources.recently_added
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.most_played
+import com.axo.emusic.composeapp.generated.resources.no_favorite_playlists
+import com.axo.emusic.composeapp.generated.resources.no_playlists_downloaded
+import com.axo.emusic.composeapp.generated.resources.radio
+import com.axo.emusic.composeapp.generated.resources.recently_added
 import com.maxrave.domain.mediaservice.handler.PlaylistType as DomainPlaylistType
 
 @OptIn(ExperimentalMaterial3Api::class)

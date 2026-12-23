@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect.ui
+package com.axo.emusic.expect.ui
 
 import androidx.compose.ui.graphics.ImageBitmap
 import coil3.Image

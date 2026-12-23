@@ -17,34 +17,34 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.navigation.graph
+package com.axo.emusic.ui.navigation.graph
 
-import com.axo.etune.ui.navigation.destination.home.AndroidAutoDestination
-import com.axo.etune.ui.screen.home.AndroidAutoScreen
-import com.axo.etune.ui.navigation.destination.home.ScrobblingDestination
-import com.axo.etune.ui.screen.home.ScrobblingScreen
+import com.axo.emusic.ui.navigation.destination.home.AndroidAutoDestination
+import com.axo.emusic.ui.screen.home.AndroidAutoScreen
+import com.axo.emusic.ui.navigation.destination.home.ScrobblingDestination
+import com.axo.emusic.ui.screen.home.ScrobblingScreen
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.navigation.NavController
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.toRoute
-import com.axo.etune.ui.navigation.destination.home.AppLogDestination
-import com.axo.etune.ui.navigation.destination.home.CreditDestination
-import com.axo.etune.ui.navigation.destination.home.ListenTogetherDestination
-import com.axo.etune.ui.navigation.destination.home.ListenTogetherSettingsDestination
-import com.axo.etune.ui.navigation.destination.home.MoodDestination
-import com.axo.etune.ui.navigation.destination.home.NotificationDestination
-import com.axo.etune.ui.navigation.destination.home.RadioBuilderDestination
-import com.axo.etune.ui.navigation.destination.home.SettingsDestination
-import com.axo.etune.ui.screen.home.ListenTogetherScreen
-import com.axo.etune.ui.screen.home.ListenTogetherSettingsScreen
-import com.axo.etune.ui.screen.home.MoodScreen
-import com.axo.etune.ui.screen.home.NotificationScreen
-import com.axo.etune.ui.screen.home.SettingScreen
-import com.axo.etune.ui.screen.other.AppLogScreen
-import com.axo.etune.ui.screen.other.CreditScreen
-import com.axo.etune.ui.screen.other.RadioBuilderScreen
-import com.axo.etune.ui.navigation.destination.home.MediaQualityDestination
-import com.axo.etune.ui.screen.home.MediaQualityScreen
+import com.axo.emusic.ui.navigation.destination.home.AppLogDestination
+import com.axo.emusic.ui.navigation.destination.home.CreditDestination
+import com.axo.emusic.ui.navigation.destination.home.ListenTogetherDestination
+import com.axo.emusic.ui.navigation.destination.home.ListenTogetherSettingsDestination
+import com.axo.emusic.ui.navigation.destination.home.MoodDestination
+import com.axo.emusic.ui.navigation.destination.home.NotificationDestination
+import com.axo.emusic.ui.navigation.destination.home.RadioBuilderDestination
+import com.axo.emusic.ui.navigation.destination.home.SettingsDestination
+import com.axo.emusic.ui.screen.home.ListenTogetherScreen
+import com.axo.emusic.ui.screen.home.ListenTogetherSettingsScreen
+import com.axo.emusic.ui.screen.home.MoodScreen
+import com.axo.emusic.ui.screen.home.NotificationScreen
+import com.axo.emusic.ui.screen.home.SettingScreen
+import com.axo.emusic.ui.screen.other.AppLogScreen
+import com.axo.emusic.ui.screen.other.CreditScreen
+import com.axo.emusic.ui.screen.other.RadioBuilderScreen
+import com.axo.emusic.ui.navigation.destination.home.MediaQualityDestination
+import com.axo.emusic.ui.screen.home.MediaQualityScreen
 
 fun NavGraphBuilder.homeScreenGraph(
     innerPadding: PaddingValues,

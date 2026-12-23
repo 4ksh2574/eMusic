@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.player.content.applemusic
+package com.axo.emusic.ui.screen.player.content.applemusic
 
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.FastOutSlowInEasing
@@ -52,13 +52,13 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
-import com.axo.etune.expect.ui.imageBitmapOf
-import com.axo.etune.expect.ui.toReadableBitmap
-import com.axo.etune.extension.smoothScrimBrush
-import com.axo.etune.ui.component.blurred
-import com.axo.etune.ui.component.drawStretched
-import com.axo.etune.ui.component.softSigmaOf
-import com.axo.etune.ui.component.softSizeOf
+import com.axo.emusic.expect.ui.imageBitmapOf
+import com.axo.emusic.expect.ui.toReadableBitmap
+import com.axo.emusic.extension.smoothScrimBrush
+import com.axo.emusic.ui.component.blurred
+import com.axo.emusic.ui.component.drawStretched
+import com.axo.emusic.ui.component.softSigmaOf
+import com.axo.emusic.ui.component.softSizeOf
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlin.math.abs

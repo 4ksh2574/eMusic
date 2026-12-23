@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel.base
+package com.axo.emusic.viewModel.base
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -45,9 +45,9 @@ import multiplatform.network.cmptoast.showToast
 import org.jetbrains.compose.resources.StringResource
 import org.koin.core.component.KoinComponent
 import org.koin.core.component.inject
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.error
-import etune.composeapp.generated.resources.loading
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.error
+import com.axo.emusic.composeapp.generated.resources.loading
 
 abstract class BaseViewModel :
     ViewModel(),

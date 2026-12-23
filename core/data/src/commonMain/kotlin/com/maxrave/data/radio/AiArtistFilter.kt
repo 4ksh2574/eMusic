@@ -52,11 +52,11 @@ private val UPDATED_AT = longPreferencesKey("updated_at")
 /**
  * Skips songs by AI channels in radios and in the queue Endless queue extends, while
  * [DataStoreManager.skipAiArtists] is on. The list is AiSList's blocklist, the community list
- * Metrolist and ArchiveTune use (github.com/Override92/AiSList, CC BY-NC 4.0): fetched at run
+ * Metrolist and ArchiveMusic use (github.com/Override92/AiSList, CC BY-NC 4.0): fetched at run
  * time, once a day at most and only while the setting is on, never shipped in the app.
  *
  * AiSList names channels by `@handle` only, never by channel id, so a credit matches when its name
- * and a handle agree once both keep letters and digits only, in lower case (ArchiveTune's rule;
+ * and a handle agree once both keep letters and digits only, in lower case (ArchiveMusic's rule;
  * Metrolist's "@" + name never matches a name with a space). Measured against the 4,750 artists
  * in one real listening history: 3 matches, all AI or re-upload channels, no real artist.
  *

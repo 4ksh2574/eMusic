@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.extension
+package com.axo.emusic.extension
 
 /** Locale-independent mm:ss, keeping total minutes for tracks longer than an hour. Rejects negatives. */
 internal expect fun formatPlaybackDuration(milliseconds: Long): String

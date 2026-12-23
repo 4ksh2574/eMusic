@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.player.content.expressive
+package com.axo.emusic.ui.screen.player.content.expressive
 
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -52,7 +52,7 @@ import kotlin.math.roundToInt
  * Seekable wavy progress bar for the M3 Expressive Now Playing style, built on material3's
  * [LinearWavyProgressIndicator] (stable in the pinned material3 1.12.0-alpha01 artifact).
  *
- * Behavior (same pattern as Metrolist / ArchiveTune / PixelPlayer):
+ * Behavior (same pattern as Metrolist / ArchiveMusic / PixelPlayer):
  * - The wave amplitude animates to 1f while playing and flattens to 0f when paused or while
  *   the user is scrubbing, so the line is calm under the finger.
  * - A transparent pointer layer maps taps and horizontal drags to a 0..100 percent scale

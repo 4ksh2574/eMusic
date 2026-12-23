@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home.wrapped
+package com.axo.emusic.ui.screen.home.wrapped
 
 import androidx.compose.ui.unit.dp
 

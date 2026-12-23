@@ -17,10 +17,10 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component.lyrics
+package com.axo.emusic.ui.component.lyrics
 
-import com.axo.etune.ui.screen.player.content.stripRichSyncTimestamps
-import com.axo.etune.viewModel.NowPlayingScreenData
+import com.axo.emusic.ui.screen.player.content.stripRichSyncTimestamps
+import com.axo.emusic.viewModel.NowPlayingScreenData
 
 /**
  * Flattens lyrics into the plain strings [ShareLyricsSheet] takes.

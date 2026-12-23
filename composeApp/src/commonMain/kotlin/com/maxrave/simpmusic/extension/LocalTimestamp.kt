@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.extension
+package com.axo.emusic.extension
 
 /** yyyy-MM-dd HH:mm:ss in the device's time zone: DateTimeFormatter on Android and Desktop, kotlinx-datetime on iOS. */
 internal expect fun formatLocalTimestamp(epochMillis: Long): String

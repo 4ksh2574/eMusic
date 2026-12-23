@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component.taste
+package com.axo.emusic.ui.component.taste
 
 import androidx.compose.animation.animateContentSize
 import androidx.compose.foundation.background
@@ -63,45 +63,45 @@ import androidx.compose.ui.zIndex
 import coil3.compose.AsyncImage
 import com.maxrave.domain.data.model.taste.TasteException
 import com.maxrave.domain.data.model.taste.TasteProfile
-import com.axo.etune.Platform
-import com.axo.etune.expect.copyToClipboard
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.component.RippleIconButton
-import com.axo.etune.ui.icon.ContentCopy
-import com.axo.etune.ui.icon.Error
-import com.axo.etune.ui.icon.Share
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.icon.TipsAndUpdates
-import com.axo.etune.ui.screen.home.analytics.formatChartDay
-import com.axo.etune.ui.theme.LocalIsDarkTheme
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.TasteUiState
+import com.axo.emusic.Platform
+import com.axo.emusic.expect.copyToClipboard
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.component.RippleIconButton
+import com.axo.emusic.ui.icon.ContentCopy
+import com.axo.emusic.ui.icon.Error
+import com.axo.emusic.ui.icon.Share
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.icon.TipsAndUpdates
+import com.axo.emusic.ui.screen.home.analytics.formatChartDay
+import com.axo.emusic.ui.theme.LocalIsDarkTheme
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.TasteUiState
 import multiplatform.network.cmptoast.ToastGravity
 import multiplatform.network.cmptoast.showToast
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.copied_to_clipboard
-import etune.composeapp.generated.resources.retry
-import etune.composeapp.generated.resources.settings
-import etune.composeapp.generated.resources.share
-import etune.composeapp.generated.resources.taste_created_on
-import etune.composeapp.generated.resources.taste_error_generic
-import etune.composeapp.generated.resources.taste_error_title
-import etune.composeapp.generated.resources.taste_error_with_code
-import etune.composeapp.generated.resources.taste_eyebrow
-import etune.composeapp.generated.resources.taste_invite
-import etune.composeapp.generated.resources.taste_loading
-import etune.composeapp.generated.resources.taste_loading_title
-import etune.composeapp.generated.resources.taste_not_configured
-import etune.composeapp.generated.resources.taste_not_configured_title
-import etune.composeapp.generated.resources.taste_not_enough_data
-import etune.composeapp.generated.resources.taste_regenerate
-import etune.composeapp.generated.resources.taste_title
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.copied_to_clipboard
+import com.axo.emusic.composeapp.generated.resources.retry
+import com.axo.emusic.composeapp.generated.resources.settings
+import com.axo.emusic.composeapp.generated.resources.share
+import com.axo.emusic.composeapp.generated.resources.taste_created_on
+import com.axo.emusic.composeapp.generated.resources.taste_error_generic
+import com.axo.emusic.composeapp.generated.resources.taste_error_title
+import com.axo.emusic.composeapp.generated.resources.taste_error_with_code
+import com.axo.emusic.composeapp.generated.resources.taste_eyebrow
+import com.axo.emusic.composeapp.generated.resources.taste_invite
+import com.axo.emusic.composeapp.generated.resources.taste_loading
+import com.axo.emusic.composeapp.generated.resources.taste_loading_title
+import com.axo.emusic.composeapp.generated.resources.taste_not_configured
+import com.axo.emusic.composeapp.generated.resources.taste_not_configured_title
+import com.axo.emusic.composeapp.generated.resources.taste_not_enough_data
+import com.axo.emusic.composeapp.generated.resources.taste_regenerate
+import com.axo.emusic.composeapp.generated.resources.taste_title
 
 /**
  * The "Your music taste" card in Your Library, in every state the reading goes through.
  *
- * Built from the same vocabulary as [com.axo.etune.ui.component.WrappedEntryCard], which it
+ * Built from the same vocabulary as [com.axo.emusic.ui.component.WrappedEntryCard], which it
  * sits a few rows away from: an [ElevatedCard] at row height with a lead image, two lines and a
  * primary disc. Only the finished reading grows past row height, because it is text to read.
  */
@@ -243,7 +243,7 @@ private fun TasteRowCard(
     }
 }
 
-/** The primary disc of [com.axo.etune.ui.component.WrappedEntryCard], with the AI glyph in it. */
+/** The primary disc of [com.axo.emusic.ui.component.WrappedEntryCard], with the AI glyph in it. */
 @Composable
 private fun TasteDisc(
     enabled: Boolean = true,
@@ -412,7 +412,7 @@ internal fun ArtistStack(
 
 /**
  * The container every card on the Your library tab shares — this one and the collection cards above
- * it. [com.axo.etune.ui.component.WrappedEntryCard]'s container, except on a light Desktop:
+ * it. [com.axo.emusic.ui.component.WrappedEntryCard]'s container, except on a light Desktop:
  * there the panel underneath already is a light grey, and the card would only show as a shadow, so
  * it lifts to white — the same rule the grouped Settings cards follow.
  */

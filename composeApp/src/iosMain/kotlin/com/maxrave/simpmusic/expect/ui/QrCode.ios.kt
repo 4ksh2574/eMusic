@@ -19,7 +19,7 @@
 
 @file:OptIn(kotlinx.cinterop.ExperimentalForeignApi::class)
 
-package com.axo.etune.expect.ui
+package com.axo.emusic.expect.ui
 
 import kotlinx.cinterop.addressOf
 import kotlinx.cinterop.convert

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home.wrapped.cards
+package com.axo.emusic.ui.screen.home.wrapped.cards
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -40,15 +40,15 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
-import com.axo.etune.ui.screen.home.wrapped.WrappedTokens
-import com.axo.etune.ui.screen.home.wrapped.formatPercent
-import com.axo.etune.viewModel.WrappedDecadeShare
-import com.axo.etune.viewModel.WrappedYear
+import com.axo.emusic.ui.screen.home.wrapped.WrappedTokens
+import com.axo.emusic.ui.screen.home.wrapped.formatPercent
+import com.axo.emusic.viewModel.WrappedDecadeShare
+import com.axo.emusic.viewModel.WrappedYear
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.analytics_decade_pre
-import etune.composeapp.generated.resources.wrapped_decades_caption
-import etune.composeapp.generated.resources.wrapped_decades_title
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.analytics_decade_pre
+import com.axo.emusic.composeapp.generated.resources.wrapped_decades_caption
+import com.axo.emusic.composeapp.generated.resources.wrapped_decades_title
 
 /**
  * Card 09 — how far back the year reached, as blocks whose height IS the share.

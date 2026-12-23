@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.domain.data.entities.AlbumEntity
@@ -39,7 +39,7 @@ import com.maxrave.domain.repository.SongRepository
 import com.maxrave.domain.manager.DataStoreManager
 import com.maxrave.domain.utils.LocalResource
 import com.maxrave.domain.utils.Resource
-import com.axo.etune.viewModel.base.BaseViewModel
+import com.axo.emusic.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted

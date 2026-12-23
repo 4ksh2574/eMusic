@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
@@ -36,8 +36,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.axo.etune.ui.theme.LocalIsDarkTheme
-import com.axo.etune.ui.theme.scaledSp
+import com.axo.emusic.ui.theme.LocalIsDarkTheme
+import com.axo.emusic.ui.theme.scaledSp
 
 @Composable
 fun SimpMusicChartButton(

@@ -17,13 +17,13 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.Immutable
 import androidx.compose.ui.graphics.Color
-import com.axo.etune.ui.theme.LocalForceDarkText
+import com.axo.emusic.ui.theme.LocalForceDarkText
 
 /**
  * Color set for overlay surfaces (bottom sheets & dialogs).
@@ -31,7 +31,7 @@ import com.axo.etune.ui.theme.LocalForceDarkText
  * Compose renders sheets/dialogs in a Popup that keeps the parent composition's CompositionLocals, so
  * [LocalForceDarkText] flows in from the caller. Dialogs still inherit it: opened from a force-dark
  * screen (Artist/Album/Playlist/LocalPlaylist/NowPlaying/FullscreenPlayer/Podcast) they stay dark.
- * Sheets, and dialogs opened from a sheet, do not: [com.axo.etune.ui.theme.SheetTheme] gives
+ * Sheets, and dialogs opened from a sheet, do not: [com.axo.emusic.ui.theme.SheetTheme] gives
  * them the app theme back, so read these colours inside it.
  *
  * Keep `Color.Transparent` and `scrimColor = Color.Black.copy(...)` as-is — the scrim is a dim over the

@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
-import com.axo.etune.ui.tips.FeatureTip
+import com.axo.emusic.ui.tips.FeatureTip
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -57,27 +57,27 @@ import coil3.request.ImageRequest
 import coil3.request.crossfade
 import com.maxrave.domain.data.model.library.LibraryCollectionPreview
 import com.maxrave.domain.data.model.library.LibraryOverview
-import com.axo.etune.Platform
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.component.taste.libraryCardColor
-import com.axo.etune.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
-import com.axo.etune.ui.screen.library.LibraryDynamicPlaylistType
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.typo
+import com.axo.emusic.Platform
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.component.taste.libraryCardColor
+import com.axo.emusic.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
+import com.axo.emusic.ui.screen.library.LibraryDynamicPlaylistType
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.typo
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.pluralStringResource
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.cached
-import etune.composeapp.generated.resources.downloaded
-import etune.composeapp.generated.resources.favorite
-import etune.composeapp.generated.resources.followed
-import etune.composeapp.generated.resources.library_artist_count
-import etune.composeapp.generated.resources.library_favorite_empty_hint
-import etune.composeapp.generated.resources.liked_songs_count
-import etune.composeapp.generated.resources.most_played
-import etune.composeapp.generated.resources.replay_mix
-import etune.composeapp.generated.resources.replay_mix_subtitle
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.cached
+import com.axo.emusic.composeapp.generated.resources.downloaded
+import com.axo.emusic.composeapp.generated.resources.favorite
+import com.axo.emusic.composeapp.generated.resources.followed
+import com.axo.emusic.composeapp.generated.resources.library_artist_count
+import com.axo.emusic.composeapp.generated.resources.library_favorite_empty_hint
+import com.axo.emusic.composeapp.generated.resources.liked_songs_count
+import com.axo.emusic.composeapp.generated.resources.most_played
+import com.axo.emusic.composeapp.generated.resources.replay_mix
+import com.axo.emusic.composeapp.generated.resources.replay_mix_subtitle
 
 /**
  * The collections at the top of the Your library tab: Favorite as the wide card, Replay Mix as a

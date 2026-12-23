@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
-import com.axo.etune.ui.tips.TipLayer
+import com.axo.emusic.ui.tips.TipLayer
 import androidx.compose.animation.Animatable
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.core.FastOutSlowInEasing
@@ -90,23 +90,23 @@ import com.maxrave.domain.manager.DataStoreManager
 import com.maxrave.domain.data.model.lyrics.RomanizationDictionaryState
 import com.maxrave.domain.data.model.lyrics.RomanizationLanguage
 import com.maxrave.domain.repository.LyricsRomanizerRepository
-import com.axo.etune.expect.ui.isLyricsBlurSupported
+import com.axo.emusic.expect.ui.isLyricsBlurSupported
 import com.maxrave.domain.data.model.metadata.Line
-import com.axo.etune.ui.screen.player.content.NowPlayingContentActions
-import com.axo.etune.ui.screen.player.content.NowPlayingContentState
-import com.axo.etune.ui.screen.player.content.stripRichSyncTimestamps
+import com.axo.emusic.ui.screen.player.content.NowPlayingContentActions
+import com.axo.emusic.ui.screen.player.content.NowPlayingContentState
+import com.axo.emusic.ui.screen.player.content.stripRichSyncTimestamps
 import org.koin.compose.koinInject
 import androidx.navigation.NavController
 import com.maxrave.domain.data.model.streams.TimeLine
-import com.axo.etune.extension.LyricsStagger
-import com.axo.etune.extension.ParsedRichSyncLine
-import com.axo.etune.extension.animateScrollAndAnchorItemTop
-import com.axo.etune.extension.animateScrollAndCentralizeItem
-import com.axo.etune.extension.getScreenSizeInfo
-import com.axo.etune.extension.parseRichSyncWords
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.NowPlayingScreenData
-import com.axo.etune.viewModel.SharedViewModel
+import com.axo.emusic.extension.LyricsStagger
+import com.axo.emusic.extension.ParsedRichSyncLine
+import com.axo.emusic.extension.animateScrollAndAnchorItemTop
+import com.axo.emusic.extension.animateScrollAndCentralizeItem
+import com.axo.emusic.extension.getScreenSizeInfo
+import com.axo.emusic.extension.parseRichSyncWords
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.NowPlayingScreenData
+import com.axo.emusic.viewModel.SharedViewModel
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.painterResource

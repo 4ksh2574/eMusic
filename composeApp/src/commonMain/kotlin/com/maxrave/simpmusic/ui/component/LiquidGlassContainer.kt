@@ -20,7 +20,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.spring
@@ -71,9 +71,9 @@ import com.kyant.backdrop.effects.lens
 import com.kyant.backdrop.effects.vibrancy
 import com.kyant.backdrop.highlight.Highlight
 import com.kyant.backdrop.shadow.InnerShadow
-import com.axo.etune.expect.ui.PlatformBackdrop
-import com.axo.etune.ui.theme.LocalIsDarkTheme
-import com.axo.etune.ui.theme.LocalLiquidGlassEnabled
+import com.axo.emusic.expect.ui.PlatformBackdrop
+import com.axo.emusic.ui.theme.LocalIsDarkTheme
+import com.axo.emusic.ui.theme.LocalLiquidGlassEnabled
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
 import kotlin.math.sign
@@ -89,7 +89,7 @@ import kotlin.math.sign
  * The press gesture is observe-only, so wrapped click handlers keep working.
  *
  * The element MUST be a sibling of the backdrop source (the box carrying
- * [com.axo.etune.expect.ui.layerBackdrop]); nesting it inside the source
+ * [com.axo.emusic.expect.ui.layerBackdrop]); nesting it inside the source
  * creates a render-feedback loop that crashes the RuntimeShader.
  *
  * Runs on Android and desktop alike: Kyant's backdrop is a KMP artifact whose desktop

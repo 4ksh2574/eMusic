@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import com.maxrave.ktorext.getEngine
 import androidx.compose.animation.animateColorAsState
@@ -39,12 +39,12 @@ import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.unit.dp
 import com.kmpalette.loader.rememberNetworkLoader
 import com.kmpalette.rememberDominantColorState
-import com.axo.etune.Platform
-import com.axo.etune.extension.angledGradientBackground
-import com.axo.etune.extension.artworkScrimBrush
-import com.axo.etune.extension.rgbFactor
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.theme.desktopPanelDark
+import com.axo.emusic.Platform
+import com.axo.emusic.extension.angledGradientBackground
+import com.axo.emusic.extension.artworkScrimBrush
+import com.axo.emusic.extension.rgbFactor
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.theme.desktopPanelDark
 import io.ktor.client.HttpClient
 import io.ktor.http.Url
 

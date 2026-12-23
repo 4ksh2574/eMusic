@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.library
+package com.axo.emusic.ui.screen.library
 
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -30,14 +30,14 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
 import com.maxrave.domain.data.type.MonthlyRecapItem
 import com.maxrave.domain.utils.LocalResource
-import com.axo.etune.ui.component.GridLibraryPlaylist
-import com.axo.etune.ui.component.WrappedEntryCard
-import com.axo.etune.ui.navigation.destination.home.WrappedDestination
-import com.axo.etune.viewModel.WrappedUiState
-import com.axo.etune.viewModel.WrappedViewModel
+import com.axo.emusic.ui.component.GridLibraryPlaylist
+import com.axo.emusic.ui.component.WrappedEntryCard
+import com.axo.emusic.ui.navigation.destination.home.WrappedDestination
+import com.axo.emusic.viewModel.WrappedUiState
+import com.axo.emusic.viewModel.WrappedViewModel
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.wrapped_recap_empty
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.wrapped_recap_empty
 
 /** The page margin the card sits in, matching the gutter the playlist tiles below it carry. */
 private val CARD_GUTTER = 10.dp

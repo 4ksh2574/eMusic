@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home.analytics
+package com.axo.emusic.ui.screen.home.analytics
 
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.SizeTransform
@@ -103,14 +103,14 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import com.maxrave.domain.extension.now
-import com.axo.etune.expect.CalendarWeek
-import com.axo.etune.expect.calendarWeek
-import com.axo.etune.ui.icon.ArrowDropDown
-import com.axo.etune.ui.icon.DateRange
-import com.axo.etune.ui.icon.Edit
-import com.axo.etune.ui.icon.KeyboardArrowLeft
-import com.axo.etune.ui.icon.KeyboardArrowRight
-import com.axo.etune.ui.icon.SimpIcons
+import com.axo.emusic.expect.CalendarWeek
+import com.axo.emusic.expect.calendarWeek
+import com.axo.emusic.ui.icon.ArrowDropDown
+import com.axo.emusic.ui.icon.DateRange
+import com.axo.emusic.ui.icon.Edit
+import com.axo.emusic.ui.icon.KeyboardArrowLeft
+import com.axo.emusic.ui.icon.KeyboardArrowRight
+import com.axo.emusic.ui.icon.SimpIcons
 import kotlinx.coroutines.launch
 import kotlinx.datetime.DateTimeUnit
 import kotlinx.datetime.DayOfWeek
@@ -124,10 +124,10 @@ import kotlinx.datetime.number
 import kotlinx.datetime.plus
 import kotlinx.datetime.toLocalDateTime
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.cancel
-import etune.composeapp.generated.resources.edit
-import etune.composeapp.generated.resources.ok
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.cancel
+import com.axo.emusic.composeapp.generated.resources.edit
+import com.axo.emusic.composeapp.generated.resources.ok
 import kotlin.time.ExperimentalTime
 import kotlin.time.Instant
 

@@ -17,14 +17,14 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.other
+package com.axo.emusic.ui.screen.other
 
 import com.maxrave.domain.extension.epochMillisToLocalDateTime
 import com.maxrave.domain.extension.now
 import com.maxrave.logger.Logger
-import com.axo.etune.expect.shareImage
-import com.axo.etune.getPlatform
-import com.axo.etune.utils.VersionManager
+import com.axo.emusic.expect.shareImage
+import com.axo.emusic.getPlatform
+import com.axo.emusic.utils.VersionManager
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO
 import kotlinx.coroutines.withContext

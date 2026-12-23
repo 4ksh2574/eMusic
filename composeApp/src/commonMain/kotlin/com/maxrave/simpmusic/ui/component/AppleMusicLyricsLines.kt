@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.animateFloatAsState
@@ -40,10 +40,10 @@ import androidx.compose.ui.graphics.Shadow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
-import com.axo.etune.Platform
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.theme.scaledSp
-import com.axo.etune.ui.theme.typo
+import com.axo.emusic.Platform
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.theme.scaledSp
+import com.axo.emusic.ui.theme.typo
 import kotlin.math.abs
 
 /**

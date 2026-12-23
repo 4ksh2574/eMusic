@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home.wrapped.cards
+package com.axo.emusic.ui.screen.home.wrapped.cards
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -55,32 +55,32 @@ import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.min
 import androidx.compose.ui.unit.sp
 import com.maxrave.domain.data.model.analytics.ListeningFingerprint
-import com.axo.etune.ui.screen.home.wrapped.WrappedTokens
-import com.axo.etune.ui.screen.home.wrapped.formatCount
-import com.axo.etune.ui.screen.home.wrapped.formatPercent
-import com.axo.etune.viewModel.WrappedArchetype
-import com.axo.etune.viewModel.WrappedYear
+import com.axo.emusic.ui.screen.home.wrapped.WrappedTokens
+import com.axo.emusic.ui.screen.home.wrapped.formatCount
+import com.axo.emusic.ui.screen.home.wrapped.formatPercent
+import com.axo.emusic.viewModel.WrappedArchetype
+import com.axo.emusic.viewModel.WrappedYear
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.analytics_axis_concentration
-import etune.composeapp.generated.resources.analytics_axis_consistency
-import etune.composeapp.generated.resources.analytics_axis_discovery
-import etune.composeapp.generated.resources.analytics_axis_diversity
-import etune.composeapp.generated.resources.analytics_axis_replay
-import etune.composeapp.generated.resources.analytics_no_previous
-import etune.composeapp.generated.resources.wrapped_archetype_deep_diver
-import etune.composeapp.generated.resources.wrapped_archetype_deep_diver_desc
-import etune.composeapp.generated.resources.wrapped_archetype_devotee
-import etune.composeapp.generated.resources.wrapped_archetype_devotee_desc
-import etune.composeapp.generated.resources.wrapped_archetype_explorer
-import etune.composeapp.generated.resources.wrapped_archetype_explorer_desc
-import etune.composeapp.generated.resources.wrapped_archetype_omnivore
-import etune.composeapp.generated.resources.wrapped_archetype_omnivore_desc
-import etune.composeapp.generated.resources.wrapped_archetype_regular
-import etune.composeapp.generated.resources.wrapped_archetype_regular_desc
-import etune.composeapp.generated.resources.wrapped_type_the
-import etune.composeapp.generated.resources.wrapped_type_title
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.analytics_axis_concentration
+import com.axo.emusic.composeapp.generated.resources.analytics_axis_consistency
+import com.axo.emusic.composeapp.generated.resources.analytics_axis_discovery
+import com.axo.emusic.composeapp.generated.resources.analytics_axis_diversity
+import com.axo.emusic.composeapp.generated.resources.analytics_axis_replay
+import com.axo.emusic.composeapp.generated.resources.analytics_no_previous
+import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_deep_diver
+import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_deep_diver_desc
+import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_devotee
+import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_devotee_desc
+import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_explorer
+import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_explorer_desc
+import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_omnivore
+import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_omnivore_desc
+import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_regular
+import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_regular_desc
+import com.axo.emusic.composeapp.generated.resources.wrapped_type_the
+import com.axo.emusic.composeapp.generated.resources.wrapped_type_title
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.roundToInt
@@ -90,7 +90,7 @@ import kotlin.math.sin
  * Card 08 — the five behaviour axes as a radar, and the name that falls out of the highest one.
  *
  * The axis order, the start angle, the clockwise sweep AND the roles the two polygons are drawn in
- * are the same ones [com.axo.etune.ui.screen.home.analytics.FingerprintChart] uses — this
+ * are the same ones [com.axo.emusic.ui.screen.home.analytics.FingerprintChart] uses — this
  * year in `primary` over a fill of it, last year in `onSurfaceVariant` at 55% — and the labels are
  * the same five strings, so a user who has seen both cannot find them disagreeing about which
  * corner is which or what the accent means. It is redrawn rather than called because that chart is

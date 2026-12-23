@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home
+package com.axo.emusic.ui.screen.home
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
@@ -51,22 +51,22 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.axo.etune.ui.icon.DownloadForOffline
-import com.axo.etune.ui.icon.DownloadForOfflineOutlined
-import com.axo.etune.ui.icon.KeyboardArrowDown
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.AutoEqStatus
-import com.axo.etune.viewModel.AutoEqViewModel
+import com.axo.emusic.ui.icon.DownloadForOffline
+import com.axo.emusic.ui.icon.DownloadForOfflineOutlined
+import com.axo.emusic.ui.icon.KeyboardArrowDown
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.AutoEqStatus
+import com.axo.emusic.viewModel.AutoEqViewModel
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.equalizer_autoeq_choose
-import etune.composeapp.generated.resources.equalizer_autoeq_downloading
-import etune.composeapp.generated.resources.equalizer_autoeq_empty
-import etune.composeapp.generated.resources.equalizer_autoeq_failed
-import etune.composeapp.generated.resources.equalizer_autoeq_search
-import etune.composeapp.generated.resources.equalizer_autoeq_unavailable
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.equalizer_autoeq_choose
+import com.axo.emusic.composeapp.generated.resources.equalizer_autoeq_downloading
+import com.axo.emusic.composeapp.generated.resources.equalizer_autoeq_empty
+import com.axo.emusic.composeapp.generated.resources.equalizer_autoeq_failed
+import com.axo.emusic.composeapp.generated.resources.equalizer_autoeq_search
+import com.axo.emusic.composeapp.generated.resources.equalizer_autoeq_unavailable
 
 private val MENU_LIST_MAX_HEIGHT = 280.dp
 

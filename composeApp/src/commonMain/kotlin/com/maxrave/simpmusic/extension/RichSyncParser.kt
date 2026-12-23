@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.extension
+package com.axo.emusic.extension
 
 import com.maxrave.domain.extension.decodeHtmlEntities
 

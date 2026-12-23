@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.player.content.applemusic
+package com.axo.emusic.ui.screen.player.content.applemusic
 
-import com.axo.etune.ui.tips.FeatureTip
+import com.axo.emusic.ui.tips.FeatureTip
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateDpAsState
@@ -92,47 +92,47 @@ import coil3.request.crossfade
 import com.maxrave.domain.mediaservice.handler.ControlState
 import com.maxrave.domain.mediaservice.handler.RepeatState
 import com.maxrave.domain.repository.ListenTogetherRepository
-import com.axo.etune.Platform
-import com.axo.etune.expect.ui.DeviceVolumeController
-import com.axo.etune.extension.LeftToRight
-import com.axo.etune.extension.formatDuration
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.component.ExplicitBadge
-import com.axo.etune.ui.component.ValueSlider
-import com.axo.etune.ui.component.heartBurst
-import com.axo.etune.ui.component.rememberHeartBurstState
-import com.axo.etune.ui.component.rememberHolderPainter
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.CommentOutline
-import com.axo.etune.ui.icon.FastForward
-import com.axo.etune.ui.icon.FastRewind
-import com.axo.etune.ui.icon.Groups
-import com.axo.etune.ui.icon.Headphones
-import com.axo.etune.ui.icon.Lyrics
-import com.axo.etune.ui.icon.MoreVert
-import com.axo.etune.ui.icon.Pause
-import com.axo.etune.ui.icon.PlayArrow
-import com.axo.etune.ui.icon.QueueMusic
-import com.axo.etune.ui.icon.Repeat
-import com.axo.etune.ui.icon.RepeatOne
-import com.axo.etune.ui.icon.Shuffle
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.icon.Star
-import com.axo.etune.ui.icon.StarBorder
-import com.axo.etune.ui.icon.VolumeDown
-import com.axo.etune.ui.icon.VolumeUp
-import com.axo.etune.ui.screen.player.content.CrossfadeLabel
-import com.axo.etune.ui.screen.player.content.HandoverHalo
-import com.axo.etune.ui.screen.player.content.NowPlayingContentActions
-import com.axo.etune.ui.screen.player.content.NowPlayingContentState
-import com.axo.etune.ui.screen.player.content.YouTubeLikedGlyph
-import com.axo.etune.ui.screen.player.content.lineSwapSpec
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.UIEvent
+import com.axo.emusic.Platform
+import com.axo.emusic.expect.ui.DeviceVolumeController
+import com.axo.emusic.extension.LeftToRight
+import com.axo.emusic.extension.formatDuration
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.component.ExplicitBadge
+import com.axo.emusic.ui.component.ValueSlider
+import com.axo.emusic.ui.component.heartBurst
+import com.axo.emusic.ui.component.rememberHeartBurstState
+import com.axo.emusic.ui.component.rememberHolderPainter
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.CommentOutline
+import com.axo.emusic.ui.icon.FastForward
+import com.axo.emusic.ui.icon.FastRewind
+import com.axo.emusic.ui.icon.Groups
+import com.axo.emusic.ui.icon.Headphones
+import com.axo.emusic.ui.icon.Lyrics
+import com.axo.emusic.ui.icon.MoreVert
+import com.axo.emusic.ui.icon.Pause
+import com.axo.emusic.ui.icon.PlayArrow
+import com.axo.emusic.ui.icon.QueueMusic
+import com.axo.emusic.ui.icon.Repeat
+import com.axo.emusic.ui.icon.RepeatOne
+import com.axo.emusic.ui.icon.Shuffle
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.icon.Star
+import com.axo.emusic.ui.icon.StarBorder
+import com.axo.emusic.ui.icon.VolumeDown
+import com.axo.emusic.ui.icon.VolumeUp
+import com.axo.emusic.ui.screen.player.content.CrossfadeLabel
+import com.axo.emusic.ui.screen.player.content.HandoverHalo
+import com.axo.emusic.ui.screen.player.content.NowPlayingContentActions
+import com.axo.emusic.ui.screen.player.content.NowPlayingContentState
+import com.axo.emusic.ui.screen.player.content.YouTubeLikedGlyph
+import com.axo.emusic.ui.screen.player.content.lineSwapSpec
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.UIEvent
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.live_badge
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.live_badge
 import kotlin.math.roundToLong
 import org.koin.compose.koinInject
 
@@ -226,7 +226,7 @@ internal fun rememberAppleMusicTypography(): AppleMusicTypography {
  * into whatever is behind it — the missing "scrim" on the lyrics list's hard-clipped edges —
  * without painting a color and without touching the wrapped component.
  *
- * Both ramps follow smoothstep, the curve [com.axo.etune.extension.smoothScrimBrush] uses and
+ * Both ramps follow smoothstep, the curve [com.axo.emusic.extension.smoothScrimBrush] uses and
  * for the reason it gives: a linear ramp has a corner where it leaves 0, and the eye reads that corner
  * as an edge — on the artwork it was a visible line where the picture started to dissolve.
  */
@@ -333,7 +333,7 @@ internal fun Modifier.appleMusicPressInflate(pressedScale: Float = 1.35f): Modif
 /**
  * One 25dp glyph button with a tight circular ripple — [IconButton] sized and clipped exactly
  * like Classic/M3E's plain icon buttons (Info, PlaylistAdd, Queue, Replay5…), not a custom
- * Box+clickable and not an unconstrained [com.axo.etune.ui.component.RippleIconButton].
+ * Box+clickable and not an unconstrained [com.axo.emusic.ui.component.RippleIconButton].
  */
 @Composable
 internal fun AppleMusicGlyphButton(

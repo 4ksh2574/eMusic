@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.extension
+package com.axo.emusic.extension
 
 internal actual fun formatPlaybackDuration(milliseconds: Long): String {
     require(milliseconds >= 0) { "Playback duration must be non-negative" }

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component.selection
+package com.axo.emusic.ui.component.selection
 
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -29,16 +29,16 @@ import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import com.axo.etune.ui.icon.Close
-import com.axo.etune.ui.icon.MoreVert
-import com.axo.etune.ui.icon.SelectAll
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.typo
+import com.axo.emusic.ui.icon.Close
+import com.axo.emusic.ui.icon.MoreVert
+import com.axo.emusic.ui.icon.SelectAll
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.typo
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.exit_selection
-import etune.composeapp.generated.resources.n_selected
-import etune.composeapp.generated.resources.select_all
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.exit_selection
+import com.axo.emusic.composeapp.generated.resources.n_selected
+import com.axo.emusic.composeapp.generated.resources.select_all
 
 /**
  * Replaces a screen's own top bar while [state] is active.

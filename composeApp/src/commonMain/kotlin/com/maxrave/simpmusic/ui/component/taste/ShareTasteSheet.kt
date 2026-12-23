@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component.taste
+package com.axo.emusic.ui.component.taste
 
 import com.maxrave.ktorext.getEngine
 import androidx.compose.foundation.background
@@ -51,24 +51,24 @@ import androidx.compose.ui.unit.sp
 import com.kmpalette.loader.rememberNetworkLoader
 import com.kmpalette.rememberDominantColorState
 import com.maxrave.domain.data.model.taste.TasteProfile
-import com.axo.etune.ui.component.ShareImageSheet
-import com.axo.etune.ui.component.lyrics.ShareCardSignature
-import com.axo.etune.ui.component.lyrics.ShareLyricsCardMaxWidth
-import com.axo.etune.ui.component.lyrics.ShareLyricsPalette
-import com.axo.etune.ui.component.lyrics.shareCardContentColor
+import com.axo.emusic.ui.component.ShareImageSheet
+import com.axo.emusic.ui.component.lyrics.ShareCardSignature
+import com.axo.emusic.ui.component.lyrics.ShareLyricsCardMaxWidth
+import com.axo.emusic.ui.component.lyrics.ShareLyricsPalette
+import com.axo.emusic.ui.component.lyrics.shareCardContentColor
 import io.ktor.client.HttpClient
 import io.ktor.http.Url
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.taste_card_subtitle
-import etune.composeapp.generated.resources.taste_card_title
-import etune.composeapp.generated.resources.taste_share_title
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.taste_card_subtitle
+import com.axo.emusic.composeapp.generated.resources.taste_card_title
+import com.axo.emusic.composeapp.generated.resources.taste_share_title
 
 /**
  * The taste reading as an image to save or send, in the shared [ShareImageSheet].
  *
  * Same header, palette, pills and capture path as
- * [com.axo.etune.ui.component.lyrics.ShareLyricsSheet], minus the line picker: there is
+ * [com.axo.emusic.ui.component.lyrics.ShareLyricsSheet], minus the line picker: there is
  * nothing to choose, the reading is the card. The surface is tinted from the top artist's picture
  * the way the lyrics sheet is tinted from the song's artwork.
  */

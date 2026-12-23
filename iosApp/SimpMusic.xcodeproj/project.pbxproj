@@ -161,7 +161,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "set -eu\nsource=\"$SRCROOT/../composeApp/build/generated/compose/resourceGenerator/preparedResources/commonMain/composeResources\"\ntarget=\"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/compose-resources/composeResources/etune.composeapp.generated.resources\"\nmkdir -p \"$target\"\ncp -R \"$source\"/. \"$target\"/\n";
+			shellScript = "set -eu\nsource=\"$SRCROOT/../composeApp/build/generated/compose/resourceGenerator/preparedResources/commonMain/composeResources\"\ntarget=\"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/compose-resources/composeResources/com.axo.emusic.composeapp.generated.resources\"\nmkdir -p \"$target\"\ncp -R \"$source\"/. \"$target\"/\n";
 		};
 		000000000000000000000037 /* Set version from catalog */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -245,7 +245,7 @@
 					"-lsqlite3",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.axo.etune;
+				PRODUCT_BUNDLE_IDENTIFIER = com.axo.emusic;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
@@ -283,7 +283,7 @@
 					"-lsqlite3",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.axo.etune;
+				PRODUCT_BUNDLE_IDENTIFIER = com.axo.emusic;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;

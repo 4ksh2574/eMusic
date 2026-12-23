@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.WindowInsets
@@ -32,20 +32,20 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.unit.dp
-import com.axo.etune.ui.icon.BugReport
-import com.axo.etune.ui.icon.Forum
-import com.axo.etune.ui.icon.Groups
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.typo
+import com.axo.emusic.ui.icon.BugReport
+import com.axo.emusic.ui.icon.Forum
+import com.axo.emusic.ui.icon.Groups
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.typo
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.help_and_feedback
-import etune.composeapp.generated.resources.help_discord
-import etune.composeapp.generated.resources.help_discord_description
-import etune.composeapp.generated.resources.help_reddit
-import etune.composeapp.generated.resources.help_reddit_description
-import etune.composeapp.generated.resources.help_report_bug
-import etune.composeapp.generated.resources.help_report_bug_description
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.help_and_feedback
+import com.axo.emusic.composeapp.generated.resources.help_discord
+import com.axo.emusic.composeapp.generated.resources.help_discord_description
+import com.axo.emusic.composeapp.generated.resources.help_reddit
+import com.axo.emusic.composeapp.generated.resources.help_reddit_description
+import com.axo.emusic.composeapp.generated.resources.help_report_bug
+import com.axo.emusic.composeapp.generated.resources.help_report_bug_description
 
 /** Where users get help: the Home avatar menu's Help & feedback sheet and the top group of Settings. */
 object HelpLinks {

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.domain.data.model.blocked.BlockedArtist
@@ -26,7 +26,7 @@ import com.maxrave.domain.data.model.blocked.BlockedSong
 import com.maxrave.domain.mediaservice.handler.dropBlockedFromRadio
 import com.maxrave.domain.repository.ArtistRepository
 import com.maxrave.domain.repository.BlockedContentRepository
-import com.axo.etune.viewModel.base.BaseViewModel
+import com.axo.emusic.viewModel.base.BaseViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.first

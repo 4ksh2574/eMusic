@@ -1429,7 +1429,7 @@ class MpvPlayerAdapter(
             if (!_eightDAvailable.value) {
                 forEachLiveHandle { it.setEightD(null) }
             } else if (normalized != null) {
-                // Switching on fades in, also inside a switch-off's fade; a retune does not.
+                // Switching on fades in, also inside a switch-off's fade; a remusic does not.
                 var refused = false
                 forEachLiveHandle { if (!it.setEightD(eightDOrbit, fadeIn = previous == null)) refused = true }
                 if (refused) markEightDUnavailable()
@@ -2671,7 +2671,7 @@ class MpvPlayerAdapter(
         val wantAutoMixRamp = targetSpeedRatio != 1.0f || targetPitchRatio != 1.0f
         val outgoingPlayer = currentPlayer
 
-        // Arm the filter chains BEFORE the animation starts, so the 50 steps only have to retune
+        // Arm the filter chains BEFORE the animation starts, so the 50 steps only have to remusic
         // live filters (af-command) instead of rebuilding the chain each time. Both are armed at
         // their transparent starting cutoff, so arming is inaudible on its own.
         //

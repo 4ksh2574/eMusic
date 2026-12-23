@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.tween
@@ -42,8 +42,8 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntSize
 import com.maxrave.logger.Logger
-import com.axo.etune.expect.ui.imageBitmapOf
-import com.axo.etune.expect.ui.toReadableBitmap
+import com.axo.emusic.expect.ui.imageBitmapOf
+import com.axo.emusic.expect.ui.toReadableBitmap
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlin.math.floor

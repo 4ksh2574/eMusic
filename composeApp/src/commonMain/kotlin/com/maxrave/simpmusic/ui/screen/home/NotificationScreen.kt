@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home
+package com.axo.emusic.ui.screen.home
 
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.Crossfade
@@ -79,37 +79,37 @@ import coil3.request.CachePolicy
 import coil3.request.ImageRequest
 import coil3.request.crossfade
 import com.maxrave.domain.data.entities.NotificationEntity
-import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.extension.barBlurStyle
-import com.axo.etune.extension.formatTimeAgo
-import com.axo.etune.extension.mouseDragScroll
-import com.axo.etune.extension.titleMarquee
-import com.axo.etune.ui.component.AmbientThemeGlow
-import com.axo.etune.ui.component.CenterLoadingBox
-import com.axo.etune.ui.component.EndOfPage
-import com.axo.etune.ui.component.RippleIconButton
-import com.axo.etune.ui.component.rememberHolderPainter
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.RssFeed
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.navigation.destination.list.AlbumDestination
-import com.axo.etune.ui.navigation.destination.list.ArtistDestination
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.NotificationViewModel
+import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.extension.barBlurStyle
+import com.axo.emusic.extension.formatTimeAgo
+import com.axo.emusic.extension.mouseDragScroll
+import com.axo.emusic.extension.titleMarquee
+import com.axo.emusic.ui.component.AmbientThemeGlow
+import com.axo.emusic.ui.component.CenterLoadingBox
+import com.axo.emusic.ui.component.EndOfPage
+import com.axo.emusic.ui.component.RippleIconButton
+import com.axo.emusic.ui.component.rememberHolderPainter
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.RssFeed
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.navigation.destination.list.AlbumDestination
+import com.axo.emusic.ui.navigation.destination.list.ArtistDestination
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.NotificationViewModel
 import dev.chrisbanes.haze.HazeInput
 import dev.chrisbanes.haze.blur.hazeBlur
 import dev.chrisbanes.haze.hazeSource
 import dev.chrisbanes.haze.rememberHazeState
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.album
-import etune.composeapp.generated.resources.new_release
-import etune.composeapp.generated.resources.no_notification
-import etune.composeapp.generated.resources.notification
-import etune.composeapp.generated.resources.singles
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.album
+import com.axo.emusic.composeapp.generated.resources.new_release
+import com.axo.emusic.composeapp.generated.resources.no_notification
+import com.axo.emusic.composeapp.generated.resources.notification
+import com.axo.emusic.composeapp.generated.resources.singles
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

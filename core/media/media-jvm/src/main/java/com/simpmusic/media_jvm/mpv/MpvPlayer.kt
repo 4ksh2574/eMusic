@@ -146,7 +146,7 @@ class MpvPlayer private constructor(
         /** Scratch buffer for get/set_property with a native format. One per calling thread. */
         private val scratch = ThreadLocal.withInitial { Memory(8) }
 
-        /** `@label:` of the DJ sweep entry, so `af-command` can retune it mid-fade. */
+        /** `@label:` of the DJ sweep entry, so `af-command` can remusic it mid-fade. */
         private const val SWEEP_LABEL = "simpDjSweep"
 
         /** `@label:` of the rubberband entry that carries the AutoMix pitch match. */
@@ -869,7 +869,7 @@ class MpvPlayer private constructor(
      *
      * Rebuilding the `af` chain is the expensive part (mpv drains and re-creates the filter
      * graph), so it happens once here and the per-step updates go through `af-command`
-     * ([setCrossfadeCutoffHz] / [setPitchScale]) which retunes the live filters in place.
+     * ([setCrossfadeCutoffHz] / [setPitchScale]) which remusics the live filters in place.
      *
      * The chain is written as an `af` property string, v0.37.0 options.rst:1941
      * ``--af=<filter1[=parameter1:parameter2:...],filter2,...>``, with `@label:` prefixes per
@@ -1202,9 +1202,9 @@ class MpvPlayer private constructor(
     ): String = "@$label:lavfi=[$graph]"
 
     /**
-     * Retune the live wet/dry balance to [mix] without rebuilding the chain.
+     * Remusic the live wet/dry balance to [mix] without rebuilding the chain.
      *
-     * `weights` is a runtime-settable AVOption of `amix`, so a mix drag retunes the graph in place
+     * `weights` is a runtime-settable AVOption of `amix`, so a mix drag remusics the graph in place
      * instead of tearing down and re-creating a partitioned convolution for every slider frame.
      * Same call shape as [setCrossfadeCutoffHz], including the explicit target: mpv's lavfi graph
      * also holds the `abuffer`/`abuffersink` endpoints, which answer any command with `ENOSYS`.
@@ -1242,7 +1242,7 @@ class MpvPlayer private constructor(
     }
 
     /**
-     * Retune the live sweep to [hz] without rebuilding the chain.
+     * Remusic the live sweep to [hz] without rebuilding the chain.
      *
      * `af-command <label> <command> <argument> [<target>]` (v0.37.0 input.rst:1313). `frequency`
      * is a runtime-settable AVOption of libavfilter's biquad filters, so mpv forwards it straight
@@ -1250,7 +1250,7 @@ class MpvPlayer private constructor(
      *
      * [target][MpvCrossfadeFilter.lavfiName] is passed explicitly rather than defaulting to `all`:
      * mpv's lavfi graph also holds the `abuffer`/`abuffersink` endpoints, which answer any command
-     * with `ENOSYS` and would make an otherwise successful retune report failure.
+     * with `ENOSYS` and would make an otherwise successful remusic report failure.
      */
     fun setCrossfadeCutoffHz(
         sweep: MpvCrossfadeFilter,

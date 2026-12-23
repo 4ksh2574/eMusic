@@ -17,19 +17,19 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.utils
+package com.axo.emusic.utils
 
 import com.maxrave.common.SponsorBlockType
-import com.axo.etune.extension.displayRes
+import com.axo.emusic.extension.displayRes
 import org.jetbrains.compose.resources.getString
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.explicit_content_blocked
-import etune.composeapp.generated.resources.new_albums
-import etune.composeapp.generated.resources.new_singles
-import etune.composeapp.generated.resources.offline_only_not_downloaded
-import etune.composeapp.generated.resources.sponsorblock_skip_segment
-import etune.composeapp.generated.resources.this_app_needs_to_access_your_notification
-import etune.composeapp.generated.resources.time_out_check_internet_connection_or_change_piped_instance_in_settings
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.explicit_content_blocked
+import com.axo.emusic.composeapp.generated.resources.new_albums
+import com.axo.emusic.composeapp.generated.resources.new_singles
+import com.axo.emusic.composeapp.generated.resources.offline_only_not_downloaded
+import com.axo.emusic.composeapp.generated.resources.sponsorblock_skip_segment
+import com.axo.emusic.composeapp.generated.resources.this_app_needs_to_access_your_notification
+import com.axo.emusic.composeapp.generated.resources.time_out_check_internet_connection_or_change_piped_instance_in_settings
 
 object ComposeResUtils {
     suspend fun getResString(

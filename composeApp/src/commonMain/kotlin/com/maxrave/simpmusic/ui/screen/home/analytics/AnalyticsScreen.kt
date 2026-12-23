@@ -17,12 +17,12 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home.analytics
+package com.axo.emusic.ui.screen.home.analytics
 
-import com.axo.etune.ui.tips.FeatureTip
+import com.axo.emusic.ui.tips.FeatureTip
 import kotlinx.datetime.plus
 import kotlinx.datetime.DatePeriod
-import com.axo.etune.viewModel.inclusiveDays
+import com.axo.emusic.viewModel.inclusiveDays
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -73,23 +73,23 @@ import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.Dp
-import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.extension.LeftToRight
-import com.axo.etune.ui.icon.ArrowForwardIos
-import com.axo.etune.ui.theme.ArtworkShape
-import etune.composeapp.generated.resources.analytics_avg_per_day
-import etune.composeapp.generated.resources.analytics_busiest_day
-import etune.composeapp.generated.resources.analytics_by_decade
-import etune.composeapp.generated.resources.analytics_calendar_hint
-import etune.composeapp.generated.resources.analytics_calendar_summary
-import etune.composeapp.generated.resources.analytics_listening_calendar
-import etune.composeapp.generated.resources.analytics_milestones
-import etune.composeapp.generated.resources.analytics_fingerprint
-import etune.composeapp.generated.resources.analytics_listening_clock
-import etune.composeapp.generated.resources.analytics_music_ratio
-import etune.composeapp.generated.resources.analytics_quick_facts
-import etune.composeapp.generated.resources.analytics_vs_previous
+import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.extension.LeftToRight
+import com.axo.emusic.ui.icon.ArrowForwardIos
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.composeapp.generated.resources.analytics_avg_per_day
+import com.axo.emusic.composeapp.generated.resources.analytics_busiest_day
+import com.axo.emusic.composeapp.generated.resources.analytics_by_decade
+import com.axo.emusic.composeapp.generated.resources.analytics_calendar_hint
+import com.axo.emusic.composeapp.generated.resources.analytics_calendar_summary
+import com.axo.emusic.composeapp.generated.resources.analytics_listening_calendar
+import com.axo.emusic.composeapp.generated.resources.analytics_milestones
+import com.axo.emusic.composeapp.generated.resources.analytics_fingerprint
+import com.axo.emusic.composeapp.generated.resources.analytics_listening_clock
+import com.axo.emusic.composeapp.generated.resources.analytics_music_ratio
+import com.axo.emusic.composeapp.generated.resources.analytics_quick_facts
+import com.axo.emusic.composeapp.generated.resources.analytics_vs_previous
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
 import coil3.compose.AsyncImage
@@ -115,77 +115,77 @@ import com.maxrave.domain.utils.LocalResource
 import com.maxrave.domain.utils.connectArtists
 import com.maxrave.domain.utils.toArrayListTrack
 import com.maxrave.domain.utils.toTrack
-import com.axo.etune.expect.ui.PlatformBackdrop
-import com.axo.etune.expect.ui.layerBackdrop
-import com.axo.etune.expect.ui.rememberBackdrop
-import com.axo.etune.expect.ui.toImageBitmap
-import com.axo.etune.extension.getScreenSizeInfo
-import com.axo.etune.extension.getStringBlocking
-import com.axo.etune.extension.smoothScrimBrush
-import com.axo.etune.extension.rememberPaletteColor
-import com.axo.etune.ui.component.AddToPlaylistModalBottomSheet
-import com.axo.etune.ui.component.CenterLoadingBox
-import com.axo.etune.ui.component.EndOfPage
-import com.axo.etune.ui.component.FiveImagesComponent
-import com.axo.etune.ui.component.ImageData
-import com.axo.etune.ui.component.LiquidGlassIconButton
-import com.axo.etune.ui.component.NowPlayingBottomSheet
-import com.axo.etune.ui.component.SectionHeaderButton
-import com.axo.etune.ui.component.SongFullWidthItems
-import com.axo.etune.ui.component.WrappedEntryCard
-import com.axo.etune.ui.component.liquidGlass
-import com.axo.etune.ui.component.selection.SelectedSongsBottomSheet
-import com.axo.etune.ui.component.selection.SongSelectionTopAppBar
-import com.axo.etune.ui.component.selection.rememberSongSelectionState
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.KeyboardArrowDown
-import com.axo.etune.ui.icon.ReceiptLong
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.navigation.destination.home.WrappedDestination
-import com.axo.etune.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
-import com.axo.etune.ui.navigation.destination.list.AlbumDestination
-import com.axo.etune.ui.navigation.destination.list.ArtistDestination
-import com.axo.etune.ui.screen.library.LibraryDynamicPlaylistType
-import com.axo.etune.ui.theme.seed
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.AnalyticsUiState
-import com.axo.etune.viewModel.AnalyticsViewModel
-import com.axo.etune.viewModel.SharedViewModel
-import com.axo.etune.viewModel.SongSelectionViewModel
-import com.axo.etune.viewModel.WrappedUiState
-import com.axo.etune.viewModel.WrappedViewModel
+import com.axo.emusic.expect.ui.PlatformBackdrop
+import com.axo.emusic.expect.ui.layerBackdrop
+import com.axo.emusic.expect.ui.rememberBackdrop
+import com.axo.emusic.expect.ui.toImageBitmap
+import com.axo.emusic.extension.getScreenSizeInfo
+import com.axo.emusic.extension.getStringBlocking
+import com.axo.emusic.extension.smoothScrimBrush
+import com.axo.emusic.extension.rememberPaletteColor
+import com.axo.emusic.ui.component.AddToPlaylistModalBottomSheet
+import com.axo.emusic.ui.component.CenterLoadingBox
+import com.axo.emusic.ui.component.EndOfPage
+import com.axo.emusic.ui.component.FiveImagesComponent
+import com.axo.emusic.ui.component.ImageData
+import com.axo.emusic.ui.component.LiquidGlassIconButton
+import com.axo.emusic.ui.component.NowPlayingBottomSheet
+import com.axo.emusic.ui.component.SectionHeaderButton
+import com.axo.emusic.ui.component.SongFullWidthItems
+import com.axo.emusic.ui.component.WrappedEntryCard
+import com.axo.emusic.ui.component.liquidGlass
+import com.axo.emusic.ui.component.selection.SelectedSongsBottomSheet
+import com.axo.emusic.ui.component.selection.SongSelectionTopAppBar
+import com.axo.emusic.ui.component.selection.rememberSongSelectionState
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.KeyboardArrowDown
+import com.axo.emusic.ui.icon.ReceiptLong
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.navigation.destination.home.WrappedDestination
+import com.axo.emusic.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
+import com.axo.emusic.ui.navigation.destination.list.AlbumDestination
+import com.axo.emusic.ui.navigation.destination.list.ArtistDestination
+import com.axo.emusic.ui.screen.library.LibraryDynamicPlaylistType
+import com.axo.emusic.ui.theme.seed
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.AnalyticsUiState
+import com.axo.emusic.viewModel.AnalyticsViewModel
+import com.axo.emusic.viewModel.SharedViewModel
+import com.axo.emusic.viewModel.SongSelectionViewModel
+import com.axo.emusic.viewModel.WrappedUiState
+import com.axo.emusic.viewModel.WrappedViewModel
 import kotlinx.coroutines.flow.map
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
 import com.maxrave.domain.extension.now
 import kotlinx.datetime.LocalDate
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.custom_range
-import etune.composeapp.generated.resources.analytics_custom
-import etune.composeapp.generated.resources.analytics_top_genres
-import etune.composeapp.generated.resources.analytics_longest_session
-import etune.composeapp.generated.resources.analytics_sessions
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.custom_range
+import com.axo.emusic.composeapp.generated.resources.analytics_custom
+import com.axo.emusic.composeapp.generated.resources.analytics_top_genres
+import com.axo.emusic.composeapp.generated.resources.analytics_longest_session
+import com.axo.emusic.composeapp.generated.resources.analytics_sessions
 import androidx.compose.ui.text.style.TextAlign
-import etune.composeapp.generated.resources.artists
-import etune.composeapp.generated.resources.date_range
-import etune.composeapp.generated.resources.last_30_days
-import etune.composeapp.generated.resources.receipt_open
-import etune.composeapp.generated.resources.last_7_days
-import etune.composeapp.generated.resources.last_90_days
-import etune.composeapp.generated.resources.listened_time
-import etune.composeapp.generated.resources.lower_plays
-import etune.composeapp.generated.resources.more
-import etune.composeapp.generated.resources.analytics_no_data_period
-import etune.composeapp.generated.resources.no_data_analytics
-import etune.composeapp.generated.resources.songs_played
-import etune.composeapp.generated.resources.this_year
-import etune.composeapp.generated.resources.top_song
-import etune.composeapp.generated.resources.total_listened_time
-import etune.composeapp.generated.resources.your_recently_played
-import etune.composeapp.generated.resources.your_top_albums
-import etune.composeapp.generated.resources.your_top_artists
-import etune.composeapp.generated.resources.your_top_tracks
+import com.axo.emusic.composeapp.generated.resources.artists
+import com.axo.emusic.composeapp.generated.resources.date_range
+import com.axo.emusic.composeapp.generated.resources.last_30_days
+import com.axo.emusic.composeapp.generated.resources.receipt_open
+import com.axo.emusic.composeapp.generated.resources.last_7_days
+import com.axo.emusic.composeapp.generated.resources.last_90_days
+import com.axo.emusic.composeapp.generated.resources.listened_time
+import com.axo.emusic.composeapp.generated.resources.lower_plays
+import com.axo.emusic.composeapp.generated.resources.more
+import com.axo.emusic.composeapp.generated.resources.analytics_no_data_period
+import com.axo.emusic.composeapp.generated.resources.no_data_analytics
+import com.axo.emusic.composeapp.generated.resources.songs_played
+import com.axo.emusic.composeapp.generated.resources.this_year
+import com.axo.emusic.composeapp.generated.resources.top_song
+import com.axo.emusic.composeapp.generated.resources.total_listened_time
+import com.axo.emusic.composeapp.generated.resources.your_recently_played
+import com.axo.emusic.composeapp.generated.resources.your_top_albums
+import com.axo.emusic.composeapp.generated.resources.your_top_artists
+import com.axo.emusic.composeapp.generated.resources.your_top_tracks
 
 /**
  * How far a section's own content is inset from the block it sits in.
@@ -1343,7 +1343,7 @@ private fun RecentlyPlayedSection(
     uiState: AnalyticsUiState,
     navController: NavController,
     sharedViewModel: SharedViewModel,
-    selectionState: com.axo.etune.ui.component.selection.SongSelectionState,
+    selectionState: com.axo.emusic.ui.component.selection.SongSelectionState,
     playingTrack: String?,
     onItemMoreClick: (SongEntity) -> Unit,
     gutter: androidx.compose.ui.unit.Dp,
@@ -1456,7 +1456,7 @@ private fun TopTracksSection(
     uiState: AnalyticsUiState,
     navController: NavController,
     sharedViewModel: SharedViewModel,
-    selectionState: com.axo.etune.ui.component.selection.SongSelectionState,
+    selectionState: com.axo.emusic.ui.component.selection.SongSelectionState,
     playingTrack: String?,
     onItemMoreClick: (SongEntity) -> Unit,
     gutter: androidx.compose.ui.unit.Dp,
@@ -1589,7 +1589,7 @@ private fun SongRow(
     playlistName: String,
     playingTrack: String?,
     sharedViewModel: SharedViewModel,
-    selectionState: com.axo.etune.ui.component.selection.SongSelectionState,
+    selectionState: com.axo.emusic.ui.component.selection.SongSelectionState,
     onItemMoreClick: (SongEntity) -> Unit,
     rightView: @Composable () -> Unit,
 ) {

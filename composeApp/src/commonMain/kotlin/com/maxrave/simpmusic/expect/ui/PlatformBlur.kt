@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect.ui
+package com.axo.emusic.expect.ui
 
 /**
  * Whether this platform can actually render `Modifier.blur`.

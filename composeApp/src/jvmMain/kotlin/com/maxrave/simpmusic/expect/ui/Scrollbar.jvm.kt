@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect.ui
+package com.axo.emusic.expect.ui
 
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.HorizontalScrollbar
@@ -51,8 +51,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
-import com.axo.etune.Platform
-import com.axo.etune.getPlatform
+import com.axo.emusic.Platform
+import com.axo.emusic.getPlatform
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component.lyrics
+package com.axo.emusic.ui.component.lyrics
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -51,8 +51,8 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import org.jetbrains.compose.resources.painterResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.mono
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.mono
 
 /**
  * The card's preferred width — a ceiling, not a fixed size.

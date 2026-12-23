@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 
 import androidx.compose.animation.animateContentSize
@@ -42,9 +42,9 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.TextUnit
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.less
-import etune.composeapp.generated.resources.more
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.less
+import com.axo.emusic.composeapp.generated.resources.more
 
 @Composable
 fun ExpandableText(
@@ -92,7 +92,7 @@ fun ExpandableText(
                                 text
                                     .substring(startIndex = 0, endIndex = lastCharIndex)
                                     .dropLast(showMoreText.length)
-                                    .dropLastWhile { com.axo.etune.extension.isTextWhitespace(it) || it == '.' }
+                                    .dropLastWhile { com.axo.emusic.extension.isTextWhitespace(it) || it == '.' }
                             append(adjustText)
                             withStyle(style = showMoreStyle) { append(showMoreText) }
                         }

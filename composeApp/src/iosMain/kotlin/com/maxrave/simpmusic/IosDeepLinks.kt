@@ -17,11 +17,11 @@
  * hosting service or app store.
  */
 
-package com.axo.etune
+package com.axo.emusic
 
 import com.eygraber.uri.Uri
 import com.maxrave.domain.data.model.intent.GenericIntent
-import com.axo.etune.viewModel.SharedViewModel
+import com.axo.emusic.viewModel.SharedViewModel
 import org.koin.mp.KoinPlatform.getKoin
 
 fun handleIosUrl(url: String) {

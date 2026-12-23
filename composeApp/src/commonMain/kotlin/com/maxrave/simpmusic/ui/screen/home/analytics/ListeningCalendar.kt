@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home.analytics
+package com.axo.emusic.ui.screen.home.analytics
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -63,8 +63,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.maxrave.domain.data.model.analytics.ListeningMilestone
 import com.maxrave.domain.data.model.analytics.ListeningYear
-import com.axo.etune.ui.theme.seed
-import com.axo.etune.ui.theme.typo
+import com.axo.emusic.ui.theme.seed
+import com.axo.emusic.ui.theme.typo
 import kotlinx.datetime.DatePeriod
 import kotlinx.datetime.DateTimeUnit
 import kotlinx.datetime.LocalDate
@@ -74,16 +74,16 @@ import kotlinx.datetime.isoDayNumber
 import kotlinx.datetime.minus
 import kotlinx.datetime.plus
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.analytics_calendar_fri
-import etune.composeapp.generated.resources.analytics_calendar_less
-import etune.composeapp.generated.resources.analytics_calendar_mon
-import etune.composeapp.generated.resources.analytics_calendar_more
-import etune.composeapp.generated.resources.analytics_calendar_wed
-import etune.composeapp.generated.resources.analytics_milestone_artists
-import etune.composeapp.generated.resources.analytics_milestone_minutes
-import etune.composeapp.generated.resources.analytics_milestone_next
-import etune.composeapp.generated.resources.analytics_milestone_songs
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.analytics_calendar_fri
+import com.axo.emusic.composeapp.generated.resources.analytics_calendar_less
+import com.axo.emusic.composeapp.generated.resources.analytics_calendar_mon
+import com.axo.emusic.composeapp.generated.resources.analytics_calendar_more
+import com.axo.emusic.composeapp.generated.resources.analytics_calendar_wed
+import com.axo.emusic.composeapp.generated.resources.analytics_milestone_artists
+import com.axo.emusic.composeapp.generated.resources.analytics_milestone_minutes
+import com.axo.emusic.composeapp.generated.resources.analytics_milestone_next
+import com.axo.emusic.composeapp.generated.resources.analytics_milestone_songs
 import kotlin.math.roundToInt
 
 private val CELL = 11.dp

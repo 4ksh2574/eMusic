@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.carlights
+package com.axo.emusic.carlights
 
 import android.content.ComponentCallbacks
 import android.content.Context
@@ -37,8 +37,8 @@ import com.maxrave.domain.manager.DataStoreManager
 import com.maxrave.domain.repository.CarLightDevice
 import com.maxrave.domain.repository.CarLightStatus
 import com.maxrave.domain.repository.CarLightsRepository
-import com.axo.etune.ui.theme.parseThemeColorHex
-import com.axo.etune.ui.theme.seed
+import com.axo.emusic.ui.theme.parseThemeColorHex
+import com.axo.emusic.ui.theme.seed
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob

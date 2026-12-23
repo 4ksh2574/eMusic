@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -48,17 +48,17 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
-import com.axo.etune.ui.icon.PlayArrow
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.screen.home.wrapped.formatCount
-import com.axo.etune.ui.screen.home.wrapped.wholeMinutes
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.WrappedYear
+import com.axo.emusic.ui.icon.PlayArrow
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.screen.home.wrapped.formatCount
+import com.axo.emusic.ui.screen.home.wrapped.wholeMinutes
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.WrappedYear
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.wrapped_entry_subtitle
-import etune.composeapp.generated.resources.wrapped_entry_title
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.wrapped_entry_subtitle
+import com.axo.emusic.composeapp.generated.resources.wrapped_entry_title
 
 /**
  * The one entry point into the Wrapped reel, shown on the Analytics screen and at the top of the

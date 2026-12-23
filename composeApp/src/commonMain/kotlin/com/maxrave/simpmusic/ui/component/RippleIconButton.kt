@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -28,9 +28,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.unit.dp
-import com.axo.etune.ui.icon.Pause
-import com.axo.etune.ui.icon.PlayArrow
-import com.axo.etune.ui.icon.SimpIcons
+import com.axo.emusic.ui.icon.Pause
+import com.axo.emusic.ui.icon.PlayArrow
+import com.axo.emusic.ui.icon.SimpIcons
 
 @Composable
 fun RippleIconButton(

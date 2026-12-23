@@ -17,14 +17,14 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component.share
+package com.axo.emusic.ui.component.share
 
-import com.axo.etune.expect.ui.toImageBitmap
-import com.axo.etune.expect.ui.toReadableBitmap
+import com.axo.emusic.expect.ui.toImageBitmap
+import com.axo.emusic.expect.ui.toReadableBitmap
 import androidx.compose.ui.graphics.ImageBitmap
 import kotlin.coroutines.cancellation.CancellationException
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.ui.component.painterPlaylistThumbnail
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.ui.component.painterPlaylistThumbnail
 import com.maxrave.logger.Logger
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
@@ -55,15 +55,15 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.kmpalette.rememberDominantColorState
-import com.axo.etune.ui.component.ShareImageSheet
-import com.axo.etune.ui.component.lyrics.ShareCardSignature
-import com.axo.etune.ui.component.lyrics.ShareLyricsCardMaxWidth
-import com.axo.etune.ui.component.lyrics.ShareLyricsPalette
-import com.axo.etune.ui.component.lyrics.shareCardContentColor
-import com.axo.etune.ui.theme.ArtworkShape
+import com.axo.emusic.ui.component.ShareImageSheet
+import com.axo.emusic.ui.component.lyrics.ShareCardSignature
+import com.axo.emusic.ui.component.lyrics.ShareLyricsCardMaxWidth
+import com.axo.emusic.ui.component.lyrics.ShareLyricsPalette
+import com.axo.emusic.ui.component.lyrics.shareCardContentColor
+import com.axo.emusic.ui.theme.ArtworkShape
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.share_as_image
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.share_as_image
 
 /**
  * What a share card shows: a song, an album, a playlist or an artist. [circle] draws the picture

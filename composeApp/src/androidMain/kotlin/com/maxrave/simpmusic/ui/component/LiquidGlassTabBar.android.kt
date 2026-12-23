@@ -20,7 +20,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import android.os.SystemClock
 import androidx.compose.animation.core.Animatable
@@ -81,9 +81,9 @@ import com.kyant.backdrop.effects.vibrancy
 import com.kyant.backdrop.highlight.Highlight
 import com.kyant.backdrop.shadow.InnerShadow
 import com.kyant.backdrop.shadow.Shadow
-import com.axo.etune.expect.ui.PlatformBackdrop
-import com.axo.etune.ui.theme.LocalIsDarkTheme
-import com.axo.etune.ui.theme.typo
+import com.axo.emusic.expect.ui.PlatformBackdrop
+import com.axo.emusic.ui.theme.LocalIsDarkTheme
+import com.axo.emusic.ui.theme.typo
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.drop

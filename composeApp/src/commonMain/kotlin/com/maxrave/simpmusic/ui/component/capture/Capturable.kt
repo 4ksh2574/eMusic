@@ -1,4 +1,4 @@
-package com.axo.etune.ui.component.capture
+package com.axo.emusic.ui.component.capture
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember

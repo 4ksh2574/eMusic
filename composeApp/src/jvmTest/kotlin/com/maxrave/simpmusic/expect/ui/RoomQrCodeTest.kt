@@ -17,10 +17,10 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect.ui
+package com.axo.emusic.expect.ui
 
-import com.axo.etune.utils.listenTogetherLink
-import com.axo.etune.utils.roomCodeFromText
+import com.axo.emusic.utils.listenTogetherLink
+import com.axo.emusic.utils.roomCodeFromText
 import java.awt.image.BufferedImage
 import kotlin.test.Test
 import kotlin.test.assertEquals

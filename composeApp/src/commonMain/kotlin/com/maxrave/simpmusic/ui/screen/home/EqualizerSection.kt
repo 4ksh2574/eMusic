@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home
+package com.axo.emusic.ui.screen.home
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.awaitEachGesture
@@ -78,39 +78,39 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.repeatOnLifecycle
 import com.maxrave.domain.data.player.EqualizerSettings
-import com.axo.etune.Platform
-import com.axo.etune.extension.LeftToRight
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.icon.Check
-import com.axo.etune.ui.icon.Close
-import com.axo.etune.ui.icon.KeyboardArrowDown
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.screen.player.content.applemusic.displayName
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.EQUALIZER_BAND_LABELS
-import com.axo.etune.viewModel.SettingsViewModel
-import com.axo.etune.viewModel.allEqualizerBands
+import com.axo.emusic.Platform
+import com.axo.emusic.extension.LeftToRight
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.icon.Check
+import com.axo.emusic.ui.icon.Close
+import com.axo.emusic.ui.icon.KeyboardArrowDown
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.screen.player.content.applemusic.displayName
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.EQUALIZER_BAND_LABELS
+import com.axo.emusic.viewModel.SettingsViewModel
+import com.axo.emusic.viewModel.allEqualizerBands
 import kotlin.math.roundToInt
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.cancel
-import etune.composeapp.generated.resources.delete
-import etune.composeapp.generated.resources.equalizer_autoeq
-import etune.composeapp.generated.resources.equalizer_delete_preset
-import etune.composeapp.generated.resources.equalizer_editing_output
-import etune.composeapp.generated.resources.equalizer_output_unknown
-import etune.composeapp.generated.resources.equalizer_per_output
-import etune.composeapp.generated.resources.equalizer_preamp
-import etune.composeapp.generated.resources.equalizer_preset_custom
-import etune.composeapp.generated.resources.equalizer_preset_name
-import etune.composeapp.generated.resources.equalizer_presets
-import etune.composeapp.generated.resources.equalizer_presets_yours
-import etune.composeapp.generated.resources.equalizer_reset
-import etune.composeapp.generated.resources.equalizer_save_preset
-import etune.composeapp.generated.resources.save
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.cancel
+import com.axo.emusic.composeapp.generated.resources.delete
+import com.axo.emusic.composeapp.generated.resources.equalizer_autoeq
+import com.axo.emusic.composeapp.generated.resources.equalizer_delete_preset
+import com.axo.emusic.composeapp.generated.resources.equalizer_editing_output
+import com.axo.emusic.composeapp.generated.resources.equalizer_output_unknown
+import com.axo.emusic.composeapp.generated.resources.equalizer_per_output
+import com.axo.emusic.composeapp.generated.resources.equalizer_preamp
+import com.axo.emusic.composeapp.generated.resources.equalizer_preset_custom
+import com.axo.emusic.composeapp.generated.resources.equalizer_preset_name
+import com.axo.emusic.composeapp.generated.resources.equalizer_presets
+import com.axo.emusic.composeapp.generated.resources.equalizer_presets_yours
+import com.axo.emusic.composeapp.generated.resources.equalizer_reset
+import com.axo.emusic.composeapp.generated.resources.equalizer_save_preset
+import com.axo.emusic.composeapp.generated.resources.save
 
 /** Gain limits, in dB. Past this it stops being tone shaping and starts being distortion. */
 private const val BAND_RANGE_DB = 12f

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect.ui
+package com.axo.emusic.expect.ui
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -27,7 +27,7 @@ import com.maxrave.domain.data.model.streams.TimeLine
 import com.maxrave.media_jvm_ui.ui.MediaPlayerViewWithSubtitleJvm
 import com.maxrave.media_jvm_ui.ui.MediaPlayerViewWithUrl
 import com.maxrave.media_jvm_ui.ui.rememberVideoAspectRatioJvm
-import com.axo.etune.ui.theme.typo
+import com.axo.emusic.ui.theme.typo
 
 @Composable
 actual fun MediaPlayerView(

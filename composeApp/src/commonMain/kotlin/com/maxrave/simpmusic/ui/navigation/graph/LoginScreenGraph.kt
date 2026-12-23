@@ -17,20 +17,20 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.navigation.graph
+package com.axo.emusic.ui.navigation.graph
 
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.navigation.NavController
 import androidx.navigation.NavGraphBuilder
-import com.axo.etune.ui.navigation.destination.login.DiscordLoginDestination
-import com.axo.etune.ui.navigation.destination.login.LastfmLoginDestination
-import com.axo.etune.ui.navigation.destination.login.LoginDestination
-import com.axo.etune.ui.navigation.destination.login.SpotifyLoginDestination
-import com.axo.etune.ui.screen.login.DiscordLoginScreen
-import com.axo.etune.ui.screen.login.DiscordOAuthLoginScreen
-import com.axo.etune.ui.screen.login.LastfmLoginScreen
-import com.axo.etune.ui.screen.login.LoginScreen
-import com.axo.etune.ui.screen.login.SpotifyLoginScreen
+import com.axo.emusic.ui.navigation.destination.login.DiscordLoginDestination
+import com.axo.emusic.ui.navigation.destination.login.LastfmLoginDestination
+import com.axo.emusic.ui.navigation.destination.login.LoginDestination
+import com.axo.emusic.ui.navigation.destination.login.SpotifyLoginDestination
+import com.axo.emusic.ui.screen.login.DiscordLoginScreen
+import com.axo.emusic.ui.screen.login.DiscordOAuthLoginScreen
+import com.axo.emusic.ui.screen.login.LastfmLoginScreen
+import com.axo.emusic.ui.screen.login.LoginScreen
+import com.axo.emusic.ui.screen.login.SpotifyLoginScreen
 import org.simpmusic.discord.isDiscordOAuthAvailable
 
 fun NavGraphBuilder.loginScreenGraph(

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -47,16 +47,16 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import com.maxrave.domain.data.model.recognition.RecognizedSong
-import com.axo.etune.ui.icon.Close
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.screen.home.analytics.monthShortName
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.typo
+import com.axo.emusic.ui.icon.Close
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.screen.home.analytics.monthShortName
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.typo
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.toLocalDateTime
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.recognize_history_empty
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.recognize_history_empty
 import kotlin.time.Clock
 import kotlin.time.Instant
 

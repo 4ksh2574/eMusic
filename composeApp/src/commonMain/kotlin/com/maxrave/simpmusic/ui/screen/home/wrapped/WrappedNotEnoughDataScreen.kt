@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home.wrapped
+package com.axo.emusic.ui.screen.home.wrapped
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -46,18 +46,18 @@ import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
-import com.axo.etune.ui.component.RippleIconButton
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.viewModel.WrappedUiState
+import com.axo.emusic.ui.component.RippleIconButton
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.viewModel.WrappedUiState
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.wrapped
-import etune.composeapp.generated.resources.wrapped_not_enough_body
-import etune.composeapp.generated.resources.wrapped_not_enough_days
-import etune.composeapp.generated.resources.wrapped_not_enough_progress
-import etune.composeapp.generated.resources.wrapped_not_enough_title
-import etune.composeapp.generated.resources.wrapped_open_analytics
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.wrapped
+import com.axo.emusic.composeapp.generated.resources.wrapped_not_enough_body
+import com.axo.emusic.composeapp.generated.resources.wrapped_not_enough_days
+import com.axo.emusic.composeapp.generated.resources.wrapped_not_enough_progress
+import com.axo.emusic.composeapp.generated.resources.wrapped_not_enough_title
+import com.axo.emusic.composeapp.generated.resources.wrapped_open_analytics
 
 /**
  * What the reel shows when the year is too thin to say anything true.

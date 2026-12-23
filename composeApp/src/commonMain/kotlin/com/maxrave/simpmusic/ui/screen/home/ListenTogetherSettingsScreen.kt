@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home
+package com.axo.emusic.ui.screen.home
 
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.foundation.background
@@ -65,36 +65,36 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
-import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.expect.ui.layerBackdrop
-import com.axo.etune.expect.ui.rememberBackdrop
-import com.axo.etune.extension.angledGradientBackground
-import com.axo.etune.extension.artworkScrimBrush
-import com.axo.etune.extension.rgbFactor
-import com.axo.etune.ui.component.EndOfPage
-import com.axo.etune.ui.component.LiquidGlassIconButton
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.Check
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.ListenTogetherSettingsViewModel
+import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.expect.ui.layerBackdrop
+import com.axo.emusic.expect.ui.rememberBackdrop
+import com.axo.emusic.extension.angledGradientBackground
+import com.axo.emusic.extension.artworkScrimBrush
+import com.axo.emusic.extension.rgbFactor
+import com.axo.emusic.ui.component.EndOfPage
+import com.axo.emusic.ui.component.LiquidGlassIconButton
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.Check
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.ListenTogetherSettingsViewModel
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.listen_together
-import etune.composeapp.generated.resources.lt_as_host
-import etune.composeapp.generated.resources.lt_auto_approve_joins
-import etune.composeapp.generated.resources.lt_auto_approve_joins_desc
-import etune.composeapp.generated.resources.lt_blocked
-import etune.composeapp.generated.resources.lt_blocked_empty
-import etune.composeapp.generated.resources.lt_custom_server
-import etune.composeapp.generated.resources.lt_custom_server_desc
-import etune.composeapp.generated.resources.lt_default_server_location
-import etune.composeapp.generated.resources.lt_default_server_name
-import etune.composeapp.generated.resources.lt_save_server
-import etune.composeapp.generated.resources.lt_server
-import etune.composeapp.generated.resources.lt_unblock
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.listen_together
+import com.axo.emusic.composeapp.generated.resources.lt_as_host
+import com.axo.emusic.composeapp.generated.resources.lt_auto_approve_joins
+import com.axo.emusic.composeapp.generated.resources.lt_auto_approve_joins_desc
+import com.axo.emusic.composeapp.generated.resources.lt_blocked
+import com.axo.emusic.composeapp.generated.resources.lt_blocked_empty
+import com.axo.emusic.composeapp.generated.resources.lt_custom_server
+import com.axo.emusic.composeapp.generated.resources.lt_custom_server_desc
+import com.axo.emusic.composeapp.generated.resources.lt_default_server_location
+import com.axo.emusic.composeapp.generated.resources.lt_default_server_name
+import com.axo.emusic.composeapp.generated.resources.lt_save_server
+import com.axo.emusic.composeapp.generated.resources.lt_server
+import com.axo.emusic.composeapp.generated.resources.lt_unblock
 
 /** Matches ListenTogetherScreen — a phone-width column, centred in a wide window. */
 private const val CONTENT_MAX_WIDTH_DP = 560

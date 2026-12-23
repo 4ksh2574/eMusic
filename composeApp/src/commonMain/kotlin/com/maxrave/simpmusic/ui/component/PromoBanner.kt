@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
@@ -41,10 +41,10 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import coil3.compose.AsyncImage
 import com.kyant.backdrop.highlight.Highlight
-import com.axo.etune.expect.ui.layerBackdrop
-import com.axo.etune.expect.ui.rememberBackdrop
-import com.axo.etune.ui.icon.Close
-import com.axo.etune.ui.icon.SimpIcons
+import com.axo.emusic.expect.ui.layerBackdrop
+import com.axo.emusic.expect.ui.rememberBackdrop
+import com.axo.emusic.ui.icon.Close
+import com.axo.emusic.ui.icon.SimpIcons
 
 /** True while App.kt has a dialog of its own on screen. Home's launch banner waits until it is closed. */
 val LocalAppDialogOpen = compositionLocalOf { false }

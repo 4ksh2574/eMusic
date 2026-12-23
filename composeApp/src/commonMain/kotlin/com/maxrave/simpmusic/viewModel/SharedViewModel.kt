@@ -17,16 +17,16 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import com.maxrave.domain.mediaservice.player.CastFailure
 import com.maxrave.domain.data.player.AppOnScreen
 import com.maxrave.domain.mediaservice.player.RemoteOutputs
-import etune.composeapp.generated.resources.cast_ended_in_background
-import etune.composeapp.generated.resources.cast_incompatible
-import etune.composeapp.generated.resources.cast_no_compatible_stream
-import etune.composeapp.generated.resources.cast_unreachable
-import com.axo.etune.ui.tips.FeatureTipKeys
+import com.axo.emusic.composeapp.generated.resources.cast_ended_in_background
+import com.axo.emusic.composeapp.generated.resources.cast_incompatible
+import com.axo.emusic.composeapp.generated.resources.cast_no_compatible_stream
+import com.axo.emusic.composeapp.generated.resources.cast_unreachable
+import com.axo.emusic.ui.tips.FeatureTipKeys
 import com.maxrave.domain.data.model.genre.SongGenre
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.lifecycle.viewModelScope
@@ -105,22 +105,22 @@ import com.maxrave.domain.utils.toSyncedLyrics
 import com.maxrave.domain.utils.toTrack
 import com.maxrave.logger.LogLevel
 import com.maxrave.logger.Logger
-import com.axo.etune.Platform
-import com.axo.etune.expect.currentAppIcon
-import com.axo.etune.expect.getDownloadFolderPath
-import com.axo.etune.expect.isOnUnmeteredNetwork
-import com.axo.etune.expect.ui.toByteArray
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.theme.TEXT_SIZE_KEY
-import com.axo.etune.ui.theme.TextSize
-import com.axo.etune.ui.theme.toTextSize
-import com.axo.etune.utils.LyricsPromo
-import com.axo.etune.utils.VersionManager
-import com.axo.etune.utils.decodeLyricsPromos
-import com.axo.etune.utils.decodePromos
-import com.axo.etune.utils.shownPromoIds
-import com.axo.etune.utils.withShownPromo
-import com.axo.etune.viewModel.base.BaseViewModel
+import com.axo.emusic.Platform
+import com.axo.emusic.expect.currentAppIcon
+import com.axo.emusic.expect.getDownloadFolderPath
+import com.axo.emusic.expect.isOnUnmeteredNetwork
+import com.axo.emusic.expect.ui.toByteArray
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.theme.TEXT_SIZE_KEY
+import com.axo.emusic.ui.theme.TextSize
+import com.axo.emusic.ui.theme.toTextSize
+import com.axo.emusic.utils.LyricsPromo
+import com.axo.emusic.utils.VersionManager
+import com.axo.emusic.utils.decodeLyricsPromos
+import com.axo.emusic.utils.decodePromos
+import com.axo.emusic.utils.shownPromoIds
+import com.axo.emusic.utils.withShownPromo
+import com.axo.emusic.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.IO
@@ -153,22 +153,22 @@ import kotlinx.coroutines.withTimeoutOrNull
 import org.jetbrains.compose.resources.getString
 import org.koin.core.component.inject
 import org.simpmusic.lastfm.completeLogin
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.added_local_playlist
-import etune.composeapp.generated.resources.added_to_queue
-import etune.composeapp.generated.resources.added_to_youtube_liked
-import etune.composeapp.generated.resources.dislike_removed
-import etune.composeapp.generated.resources.disliked
-import etune.composeapp.generated.resources.error
-import etune.composeapp.generated.resources.discord_login_failed
-import etune.composeapp.generated.resources.lastfm_login_failed
-import etune.composeapp.generated.resources.librefm_login_failed
-import etune.composeapp.generated.resources.login_success
-import etune.composeapp.generated.resources.play_next
-import etune.composeapp.generated.resources.removed_from_youtube_liked
-import etune.composeapp.generated.resources.shared
-import etune.composeapp.generated.resources.updated
-import etune.composeapp.generated.resources.vote_submitted
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.added_local_playlist
+import com.axo.emusic.composeapp.generated.resources.added_to_queue
+import com.axo.emusic.composeapp.generated.resources.added_to_youtube_liked
+import com.axo.emusic.composeapp.generated.resources.dislike_removed
+import com.axo.emusic.composeapp.generated.resources.disliked
+import com.axo.emusic.composeapp.generated.resources.error
+import com.axo.emusic.composeapp.generated.resources.discord_login_failed
+import com.axo.emusic.composeapp.generated.resources.lastfm_login_failed
+import com.axo.emusic.composeapp.generated.resources.librefm_login_failed
+import com.axo.emusic.composeapp.generated.resources.login_success
+import com.axo.emusic.composeapp.generated.resources.play_next
+import com.axo.emusic.composeapp.generated.resources.removed_from_youtube_liked
+import com.axo.emusic.composeapp.generated.resources.shared
+import com.axo.emusic.composeapp.generated.resources.updated
+import com.axo.emusic.composeapp.generated.resources.vote_submitted
 import kotlin.math.abs
 import kotlin.math.roundToInt
 import kotlin.reflect.KClass
@@ -178,7 +178,7 @@ import kotlin.time.Duration.Companion.days
 import kotlin.time.Duration.Companion.seconds
 import kotlin.time.TimeSource
 import com.maxrave.ktorext.network.AppNetwork
-import com.axo.etune.utils.SmallerArtwork
+import com.axo.emusic.utils.SmallerArtwork
 import kotlin.time.Duration.Companion.hours
 import kotlinx.coroutines.delay
 
@@ -1783,7 +1783,7 @@ class SharedViewModel(
             val updateChannel = dataStoreManager.updateChannel.first()
             dataStoreManager.putString(
                 "CheckForUpdateAt",
-                com.axo.etune.extension.currentTimeMillisNow().toString(),
+                com.axo.emusic.extension.currentTimeMillisNow().toString(),
             )
             if (updateChannel == DataStoreManager.GITHUB) {
                 updateRepository.checkForGithubReleaseUpdate().collectLatest { response ->
@@ -2634,7 +2634,7 @@ class SharedViewModel(
             nowPlayingState.value?.track?.let { track ->
                 val bytesArray = bitmap.toByteArray()
                 try {
-                    com.axo.etune.extension.writeBytesToFile("$path.jpg", bytesArray)
+                    com.axo.emusic.extension.writeBytesToFile("$path.jpg", bytesArray)
                     Logger.d(tag, "Thumbnail saved to $path.jpg")
                 } catch (e: Exception) {
                     throw RuntimeException(e)

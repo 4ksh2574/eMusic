@@ -17,14 +17,14 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.eygraber.uri.Uri
 import com.maxrave.domain.repository.ImportProgress
 import com.maxrave.domain.repository.ImportRepository
 import com.maxrave.logger.LogLevel
-import com.axo.etune.viewModel.base.BaseViewModel
+import com.axo.emusic.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO
 import kotlinx.coroutines.Job
@@ -33,8 +33,8 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.import_invalid_file
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.import_invalid_file
 
 /**
  * Drives an import of a file produced by the SimpMusic web converter.

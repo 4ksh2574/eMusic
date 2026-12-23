@@ -18,7 +18,7 @@
  */
 
 @file:OptIn(kotlinx.cinterop.ExperimentalForeignApi::class)
-package com.axo.etune.expect
+package com.axo.emusic.expect
 
 import platform.CoreGraphics.CGRectMake
 import platform.UIKit.*

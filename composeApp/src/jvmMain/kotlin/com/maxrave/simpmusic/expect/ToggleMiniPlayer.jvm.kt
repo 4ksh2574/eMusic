@@ -17,10 +17,10 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect
+package com.axo.emusic.expect
 
 import com.maxrave.logger.Logger
-import com.axo.etune.ui.mini_player.MiniPlayerManager
+import com.axo.emusic.ui.mini_player.MiniPlayerManager
 
 actual fun toggleMiniPlayer() {
     Logger.d("MiniPlayer", "Toggle called, current state: ${MiniPlayerManager.isOpen}")

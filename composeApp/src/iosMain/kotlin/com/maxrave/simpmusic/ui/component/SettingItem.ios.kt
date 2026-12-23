@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import platform.Foundation.NSString
 import platform.Foundation.decomposedStringWithCanonicalMapping

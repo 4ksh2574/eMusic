@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.common.LOCAL_PLAYLIST_ID
@@ -29,12 +29,12 @@ import com.maxrave.domain.repository.CommonRepository
 import com.maxrave.domain.repository.LocalPlaylistRepository
 import com.maxrave.domain.repository.PlaylistRepository
 import com.maxrave.domain.repository.PodcastRepository
-import com.axo.etune.ui.navigation.destination.list.AlbumDestination
-import com.axo.etune.ui.navigation.destination.list.ArtistDestination
-import com.axo.etune.ui.navigation.destination.list.LocalPlaylistDestination
-import com.axo.etune.ui.navigation.destination.list.PlaylistDestination
-import com.axo.etune.ui.navigation.destination.list.PodcastDestination
-import com.axo.etune.viewModel.base.BaseViewModel
+import com.axo.emusic.ui.navigation.destination.list.AlbumDestination
+import com.axo.emusic.ui.navigation.destination.list.ArtistDestination
+import com.axo.emusic.ui.navigation.destination.list.LocalPlaylistDestination
+import com.axo.emusic.ui.navigation.destination.list.PlaylistDestination
+import com.axo.emusic.ui.navigation.destination.list.PodcastDestination
+import com.axo.emusic.viewModel.base.BaseViewModel
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted

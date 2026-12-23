@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.domain.repository.BrowserCookies
@@ -28,7 +28,7 @@ import com.maxrave.domain.repository.BrowserLoginTarget
 import com.maxrave.domain.repository.BrowserProfile
 import com.maxrave.domain.repository.BrowserProfileStatus
 import com.maxrave.logger.LogLevel
-import com.axo.etune.viewModel.base.BaseViewModel
+import com.axo.emusic.viewModel.base.BaseViewModel
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.ensureActive

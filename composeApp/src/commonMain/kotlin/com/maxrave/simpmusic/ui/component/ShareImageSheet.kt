@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -47,33 +47,33 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.unit.dp
-import com.axo.etune.Platform
-import com.axo.etune.expect.saveImageToDevice
-import com.axo.etune.expect.shareImage
-import com.axo.etune.expect.ui.rememberSaveImagePermission
-import com.axo.etune.expect.ui.toPngByteArray
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.component.capture.capturable
-import com.axo.etune.ui.component.capture.rememberCaptureController
-import com.axo.etune.ui.component.lyrics.ShareLyricsPill
-import com.axo.etune.ui.component.lyrics.ShareLyricsSheetHeader
-import com.axo.etune.ui.component.lyrics.shareCardContentColor
-import com.axo.etune.ui.component.lyrics.shareTintOn
-import com.axo.etune.ui.icon.Download
-import com.axo.etune.ui.icon.Share
-import com.axo.etune.ui.icon.SimpIcons
+import com.axo.emusic.Platform
+import com.axo.emusic.expect.saveImageToDevice
+import com.axo.emusic.expect.shareImage
+import com.axo.emusic.expect.ui.rememberSaveImagePermission
+import com.axo.emusic.expect.ui.toPngByteArray
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.component.capture.capturable
+import com.axo.emusic.ui.component.capture.rememberCaptureController
+import com.axo.emusic.ui.component.lyrics.ShareLyricsPill
+import com.axo.emusic.ui.component.lyrics.ShareLyricsSheetHeader
+import com.axo.emusic.ui.component.lyrics.shareCardContentColor
+import com.axo.emusic.ui.component.lyrics.shareTintOn
+import com.axo.emusic.ui.icon.Download
+import com.axo.emusic.ui.icon.Share
+import com.axo.emusic.ui.icon.SimpIcons
 import kotlinx.coroutines.launch
 import multiplatform.network.cmptoast.ToastGravity
 import multiplatform.network.cmptoast.showToast
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.share_lyrics_permission_denied
-import etune.composeapp.generated.resources.share_lyrics_save
-import etune.composeapp.generated.resources.share_lyrics_save_failed
-import etune.composeapp.generated.resources.share_lyrics_saved
-import etune.composeapp.generated.resources.share_lyrics_saved_desktop
-import etune.composeapp.generated.resources.share_lyrics_share_action
-import etune.composeapp.generated.resources.share_lyrics_share_failed
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.share_lyrics_permission_denied
+import com.axo.emusic.composeapp.generated.resources.share_lyrics_save
+import com.axo.emusic.composeapp.generated.resources.share_lyrics_save_failed
+import com.axo.emusic.composeapp.generated.resources.share_lyrics_saved
+import com.axo.emusic.composeapp.generated.resources.share_lyrics_saved_desktop
+import com.axo.emusic.composeapp.generated.resources.share_lyrics_share_action
+import com.axo.emusic.composeapp.generated.resources.share_lyrics_share_failed
 import kotlin.random.Random
 
 /**

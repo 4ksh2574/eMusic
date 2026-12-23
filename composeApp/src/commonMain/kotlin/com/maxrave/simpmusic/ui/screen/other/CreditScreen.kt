@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.other
+package com.axo.emusic.ui.screen.other
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.MarqueeAnimationMode
@@ -60,17 +60,17 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 import com.maxrave.domain.extension.now
-import com.axo.etune.expect.openUrl
-import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.extension.titleMarquee
-import com.axo.etune.extension.ultraThinBarStyle
-import com.axo.etune.ui.component.RippleIconButton
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.scaledSp
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.utils.VersionManager
+import com.axo.emusic.expect.openUrl
+import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.extension.titleMarquee
+import com.axo.emusic.extension.ultraThinBarStyle
+import com.axo.emusic.ui.component.RippleIconButton
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.scaledSp
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.utils.VersionManager
 import com.mikepenz.markdown.m3.Markdown
 import com.mikepenz.markdown.m3.markdownTypography
 import dev.chrisbanes.haze.HazeInput
@@ -79,7 +79,7 @@ import dev.chrisbanes.haze.hazeSource
 import dev.chrisbanes.haze.rememberHazeState
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.*
+import com.axo.emusic.composeapp.generated.resources.*
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -91,38 +91,38 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.maxrave.domain.data.model.comments.CommentLikeState
 import com.maxrave.domain.data.model.comments.YouTubeComment
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.ui.icon.CheckCircle
-import com.axo.etune.ui.icon.Close
-import com.axo.etune.ui.icon.Send
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.icon.ThumbDown
-import com.axo.etune.ui.icon.ThumbDownOutline
-import com.axo.etune.ui.icon.ThumbUp
-import com.axo.etune.ui.icon.ThumbUpOutline
-import com.axo.etune.ui.theme.SheetTheme
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.CommentReplies
-import com.axo.etune.viewModel.CommentsStatus
-import com.axo.etune.viewModel.CommentsUiState
-import com.axo.etune.viewModel.CommentsViewModel
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.ui.icon.CheckCircle
+import com.axo.emusic.ui.icon.Close
+import com.axo.emusic.ui.icon.Send
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.icon.ThumbDown
+import com.axo.emusic.ui.icon.ThumbDownOutline
+import com.axo.emusic.ui.icon.ThumbUp
+import com.axo.emusic.ui.icon.ThumbUpOutline
+import com.axo.emusic.ui.theme.SheetTheme
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.CommentReplies
+import com.axo.emusic.viewModel.CommentsStatus
+import com.axo.emusic.viewModel.CommentsUiState
+import com.axo.emusic.viewModel.CommentsViewModel
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.baseline_favorite_24
-import etune.composeapp.generated.resources.cancel
-import etune.composeapp.generated.resources.comments
-import etune.composeapp.generated.resources.comments_load_error
-import etune.composeapp.generated.resources.comments_log_in_hint
-import etune.composeapp.generated.resources.comments_log_in_message
-import etune.composeapp.generated.resources.comments_turned_off
-import etune.composeapp.generated.resources.go_to_log_in_page
-import etune.composeapp.generated.resources.log_in
-import etune.composeapp.generated.resources.reply
-import etune.composeapp.generated.resources.replying_to
-import etune.composeapp.generated.resources.retry
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.baseline_favorite_24
+import com.axo.emusic.composeapp.generated.resources.cancel
+import com.axo.emusic.composeapp.generated.resources.comments
+import com.axo.emusic.composeapp.generated.resources.comments_load_error
+import com.axo.emusic.composeapp.generated.resources.comments_log_in_hint
+import com.axo.emusic.composeapp.generated.resources.comments_log_in_message
+import com.axo.emusic.composeapp.generated.resources.comments_turned_off
+import com.axo.emusic.composeapp.generated.resources.go_to_log_in_page
+import com.axo.emusic.composeapp.generated.resources.log_in
+import com.axo.emusic.composeapp.generated.resources.reply
+import com.axo.emusic.composeapp.generated.resources.replying_to
+import com.axo.emusic.composeapp.generated.resources.retry
 import kotlin.math.roundToInt
 
 // The colour DescriptionView gives links and timestamps; "N replies" and "Show more replies" are links too.

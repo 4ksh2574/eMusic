@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.animation.animateContentSize
 import androidx.compose.foundation.background
@@ -76,34 +76,34 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.maxrave.domain.data.model.lyrics.LyricsCandidate
 import com.maxrave.domain.extension.decodeHtmlEntities
 import com.maxrave.domain.utils.toSyncedLyrics
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.extension.formatDuration
-import com.axo.etune.ui.icon.Check
-import com.axo.etune.ui.icon.Refresh
-import com.axo.etune.ui.icon.Search
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.scaledSp
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.FindLyricsUiState
-import com.axo.etune.viewModel.FindLyricsViewModel
-import com.axo.etune.viewModel.SharedViewModel
-import com.axo.etune.viewModel.provider
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.extension.formatDuration
+import com.axo.emusic.ui.icon.Check
+import com.axo.emusic.ui.icon.Refresh
+import com.axo.emusic.ui.icon.Search
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.scaledSp
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.FindLyricsUiState
+import com.axo.emusic.viewModel.FindLyricsViewModel
+import com.axo.emusic.viewModel.SharedViewModel
+import com.axo.emusic.viewModel.provider
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.artist
-import etune.composeapp.generated.resources.back_to_automatic_lyrics
-import etune.composeapp.generated.resources.find_lyrics_no_answer
-import etune.composeapp.generated.resources.find_lyrics_nothing
-import etune.composeapp.generated.resources.find_other_lyrics
-import etune.composeapp.generated.resources.line_synced
-import etune.composeapp.generated.resources.lyrics_sources_off
-import etune.composeapp.generated.resources.rich_synced
-import etune.composeapp.generated.resources.search
-import etune.composeapp.generated.resources.title
-import etune.composeapp.generated.resources.unsynced
-import etune.composeapp.generated.resources.use_these_lyrics
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.artist
+import com.axo.emusic.composeapp.generated.resources.back_to_automatic_lyrics
+import com.axo.emusic.composeapp.generated.resources.find_lyrics_no_answer
+import com.axo.emusic.composeapp.generated.resources.find_lyrics_nothing
+import com.axo.emusic.composeapp.generated.resources.find_other_lyrics
+import com.axo.emusic.composeapp.generated.resources.line_synced
+import com.axo.emusic.composeapp.generated.resources.lyrics_sources_off
+import com.axo.emusic.composeapp.generated.resources.rich_synced
+import com.axo.emusic.composeapp.generated.resources.search
+import com.axo.emusic.composeapp.generated.resources.title
+import com.axo.emusic.composeapp.generated.resources.unsynced
+import com.axo.emusic.composeapp.generated.resources.use_these_lyrics
 
 /**
  * Copies of a song's lyrics from every source the user has on, to choose from. It searches for the song as

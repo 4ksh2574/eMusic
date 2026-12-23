@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.animation.Crossfade
 import androidx.compose.foundation.background
@@ -41,19 +41,19 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.maxrave.domain.mediaservice.handler.ControlState
 import com.maxrave.domain.mediaservice.handler.RepeatState
-import com.axo.etune.extension.LeftToRight
-import com.axo.etune.ui.icon.Pause
-import com.axo.etune.ui.icon.PauseCircle
-import com.axo.etune.ui.icon.PlayArrow
-import com.axo.etune.ui.icon.PlayCircle
-import com.axo.etune.ui.icon.Repeat
-import com.axo.etune.ui.icon.RepeatOne
-import com.axo.etune.ui.icon.Shuffle
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.icon.SkipNext
-import com.axo.etune.ui.icon.SkipPrevious
-import com.axo.etune.ui.theme.seed
-import com.axo.etune.viewModel.UIEvent
+import com.axo.emusic.extension.LeftToRight
+import com.axo.emusic.ui.icon.Pause
+import com.axo.emusic.ui.icon.PauseCircle
+import com.axo.emusic.ui.icon.PlayArrow
+import com.axo.emusic.ui.icon.PlayCircle
+import com.axo.emusic.ui.icon.Repeat
+import com.axo.emusic.ui.icon.RepeatOne
+import com.axo.emusic.ui.icon.Shuffle
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.icon.SkipNext
+import com.axo.emusic.ui.icon.SkipPrevious
+import com.axo.emusic.ui.theme.seed
+import com.axo.emusic.viewModel.UIEvent
 
 @Composable
 fun PlayerControlLayout(

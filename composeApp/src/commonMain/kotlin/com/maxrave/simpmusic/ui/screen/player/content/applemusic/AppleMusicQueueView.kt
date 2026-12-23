@@ -19,7 +19,7 @@
 
 @file:OptIn(ExperimentalMaterial3Api::class, ExperimentalFoundationApi::class)
 
-package com.axo.etune.ui.screen.player.content.applemusic
+package com.axo.emusic.ui.screen.player.content.applemusic
 
 import androidx.compose.animation.core.FastOutLinearInEasing
 import androidx.compose.animation.core.tween
@@ -75,37 +75,37 @@ import com.maxrave.domain.manager.DataStoreManager
 import com.maxrave.domain.mediaservice.handler.MediaPlayerHandler
 import com.maxrave.domain.mediaservice.handler.QueueData
 import com.maxrave.domain.mediaservice.handler.RepeatState
-import com.axo.etune.expect.ui.DeviceVolumeController
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.ui.component.DraggableItem
-import com.axo.etune.ui.component.SongFullWidthItems
-import com.axo.etune.ui.component.rememberDragDropState
-import com.axo.etune.ui.icon.Info
-import com.axo.etune.ui.icon.PlaylistAdd
-import com.axo.etune.ui.icon.Repeat
-import com.axo.etune.ui.icon.RepeatOne
-import com.axo.etune.ui.icon.Shuffle
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.screen.player.content.NowPlayingContentActions
-import com.axo.etune.ui.screen.player.content.NowPlayingContentState
-import com.axo.etune.viewModel.UIEvent
+import com.axo.emusic.expect.ui.DeviceVolumeController
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.ui.component.DraggableItem
+import com.axo.emusic.ui.component.SongFullWidthItems
+import com.axo.emusic.ui.component.rememberDragDropState
+import com.axo.emusic.ui.icon.Info
+import com.axo.emusic.ui.icon.PlaylistAdd
+import com.axo.emusic.ui.icon.Repeat
+import com.axo.emusic.ui.icon.RepeatOne
+import com.axo.emusic.ui.icon.Shuffle
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.screen.player.content.NowPlayingContentActions
+import com.axo.emusic.ui.screen.player.content.NowPlayingContentState
+import com.axo.emusic.viewModel.UIEvent
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.continue_playing
-import etune.composeapp.generated.resources.endless_queue
-import etune.composeapp.generated.resources.now_playing
-import etune.composeapp.generated.resources.radio_mix
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.continue_playing
+import com.axo.emusic.composeapp.generated.resources.endless_queue
+import com.axo.emusic.composeapp.generated.resources.now_playing
+import com.axo.emusic.composeapp.generated.resources.radio_mix
 
 /**
  * The QUEUE body: compact header, [Info][PlaylistAdd][Shuffle][Repeat] pills, a "Continue
  * Playing" section (with the endless-queue switch) and the upcoming tracks — the OLD queue
  * sheet's own [SongFullWidthItems] rows with its long-press-drag reorder and its per-item ⋯
  * sheet (the full song sheet plus move up/down/to play next and delete), matching
- * [com.axo.etune.ui.component.QueueBottomSheet] exactly.
+ * [com.axo.emusic.ui.component.QueueBottomSheet] exactly.
  * Ends in the same fixed bottom cluster as MAIN/LYRICS.
  */
 @Composable

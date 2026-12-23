@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import androidx.compose.ui.graphics.Color
 import androidx.lifecycle.viewModelScope
@@ -57,8 +57,8 @@ import com.maxrave.domain.utils.toSongEntity
 import com.maxrave.domain.utils.toTrack
 import com.maxrave.logger.LogLevel
 import com.maxrave.logger.Logger
-import com.axo.etune.pagination.PagingActions
-import com.axo.etune.viewModel.base.BaseViewModel
+import com.axo.emusic.pagination.PagingActions
+import com.axo.emusic.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO
 import kotlinx.coroutines.Job
@@ -83,27 +83,27 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.datetime.LocalDateTime
 import org.koin.core.component.inject
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.add_to_queue
-import etune.composeapp.generated.resources.added_to_playlist
-import etune.composeapp.generated.resources.added_to_queue
-import etune.composeapp.generated.resources.added_to_youtube_playlist
-import etune.composeapp.generated.resources.can_t_add_to_youtube_playlist
-import etune.composeapp.generated.resources.can_t_delete_from_youtube_playlist
-import etune.composeapp.generated.resources.delete
-import etune.composeapp.generated.resources.delete_song_from_playlist
-import etune.composeapp.generated.resources.error
-import etune.composeapp.generated.resources.playlist
-import etune.composeapp.generated.resources.playlist_is_empty
-import etune.composeapp.generated.resources.removed_from_YouTube_playlist
-import etune.composeapp.generated.resources.suggest
-import etune.composeapp.generated.resources.synced
-import etune.composeapp.generated.resources.syncing
-import etune.composeapp.generated.resources.unsynced
-import etune.composeapp.generated.resources.unsyncing
-import etune.composeapp.generated.resources.updated
-import etune.composeapp.generated.resources.updated_to_youtube_playlist
-import etune.composeapp.generated.resources.updating
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.add_to_queue
+import com.axo.emusic.composeapp.generated.resources.added_to_playlist
+import com.axo.emusic.composeapp.generated.resources.added_to_queue
+import com.axo.emusic.composeapp.generated.resources.added_to_youtube_playlist
+import com.axo.emusic.composeapp.generated.resources.can_t_add_to_youtube_playlist
+import com.axo.emusic.composeapp.generated.resources.can_t_delete_from_youtube_playlist
+import com.axo.emusic.composeapp.generated.resources.delete
+import com.axo.emusic.composeapp.generated.resources.delete_song_from_playlist
+import com.axo.emusic.composeapp.generated.resources.error
+import com.axo.emusic.composeapp.generated.resources.playlist
+import com.axo.emusic.composeapp.generated.resources.playlist_is_empty
+import com.axo.emusic.composeapp.generated.resources.removed_from_YouTube_playlist
+import com.axo.emusic.composeapp.generated.resources.suggest
+import com.axo.emusic.composeapp.generated.resources.synced
+import com.axo.emusic.composeapp.generated.resources.syncing
+import com.axo.emusic.composeapp.generated.resources.unsynced
+import com.axo.emusic.composeapp.generated.resources.unsyncing
+import com.axo.emusic.composeapp.generated.resources.updated
+import com.axo.emusic.composeapp.generated.resources.updated_to_youtube_playlist
+import com.axo.emusic.composeapp.generated.resources.updating
 import com.maxrave.ktorext.network.AppNetwork
 
 class LocalPlaylistViewModel(

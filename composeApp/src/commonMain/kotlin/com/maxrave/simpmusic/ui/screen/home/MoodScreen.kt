@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home
+package com.axo.emusic.ui.screen.home
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.layout.Column
@@ -35,19 +35,19 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
-import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.ui.component.CenterLoadingBox
-import com.axo.etune.ui.component.EndOfPage
-import com.axo.etune.ui.component.MoodAndGenresContentItem
-import com.axo.etune.ui.component.NormalAppBar
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.MoodViewModel
+import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.ui.component.CenterLoadingBox
+import com.axo.emusic.ui.component.EndOfPage
+import com.axo.emusic.ui.component.MoodAndGenresContentItem
+import com.axo.emusic.ui.component.NormalAppBar
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.MoodViewModel
 import org.jetbrains.compose.resources.painterResource
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.*
+import com.axo.emusic.composeapp.generated.resources.*
 
 @Composable
 fun MoodScreen(

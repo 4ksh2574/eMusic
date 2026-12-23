@@ -18,10 +18,10 @@
  */
 
 @file:OptIn(kotlinx.cinterop.ExperimentalForeignApi::class)
-package com.axo.etune.expect.ui
+package com.axo.emusic.expect.ui
 
 import androidx.compose.runtime.*
-import com.axo.etune.expect.topViewController
+import com.axo.emusic.expect.topViewController
 import platform.Foundation.*
 import platform.UIKit.*
 import platform.darwin.NSObject

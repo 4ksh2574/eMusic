@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune
+package com.axo.emusic
 
 sealed class Platform {
     object Android : Platform()

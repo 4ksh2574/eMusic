@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect
+package com.axo.emusic.expect
 
 // No-op on iOS - mini player is desktop only
 actual fun toggleMiniPlayer() {

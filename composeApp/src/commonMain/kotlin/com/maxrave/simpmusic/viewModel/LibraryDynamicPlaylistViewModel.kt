@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.common.Config
@@ -36,9 +36,9 @@ import com.maxrave.domain.repository.SongRepository
 import com.maxrave.domain.utils.REPLAY_MIX_PLAYLIST_ID
 import com.maxrave.domain.utils.toArrayListTrack
 import com.maxrave.domain.utils.toTrack
-import com.axo.etune.ui.screen.home.analytics.monthFullNameResource
-import com.axo.etune.ui.screen.library.LibraryDynamicPlaylistType
-import com.axo.etune.viewModel.base.BaseViewModel
+import com.axo.emusic.ui.screen.home.analytics.monthFullNameResource
+import com.axo.emusic.ui.screen.library.LibraryDynamicPlaylistType
+import com.axo.emusic.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO
 import kotlinx.coroutines.Job
@@ -58,11 +58,11 @@ import kotlinx.datetime.atTime
 import kotlinx.datetime.minus
 import kotlinx.datetime.plus
 import org.koin.core.component.inject
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.playlist
-import etune.composeapp.generated.resources.removed_download
-import etune.composeapp.generated.resources.wrapped_recap_month
-import etune.composeapp.generated.resources.wrapped_recap_month_year
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.playlist
+import com.axo.emusic.composeapp.generated.resources.removed_download
+import com.axo.emusic.composeapp.generated.resources.wrapped_recap_month
+import com.axo.emusic.composeapp.generated.resources.wrapped_recap_month_year
 import com.maxrave.domain.data.entities.PendingDownloadEntity
 import kotlinx.coroutines.flow.combine
 

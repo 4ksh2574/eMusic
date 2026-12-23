@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.utils
+package com.axo.emusic.utils
 
 import com.maxrave.domain.data.model.listentogether.RoomConnection
 import kotlinx.coroutines.flow.flowOf

@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen
+package com.axo.emusic.ui.screen
 
-import com.axo.etune.ui.tips.FeatureTip
+import com.axo.emusic.ui.tips.FeatureTip
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.Crossfade
@@ -129,47 +129,47 @@ import com.maxrave.domain.data.entities.SongEntity
 import com.maxrave.domain.manager.DataStoreManager
 import com.maxrave.domain.utils.connectArtists
 import com.maxrave.logger.Logger
-import com.axo.etune.Platform
-import com.axo.etune.expect.toggleMiniPlayer
-import com.axo.etune.expect.ui.PlatformBackdrop
-import com.axo.etune.extension.LeftToRight
-import com.axo.etune.extension.elapsedLabel
-import com.axo.etune.extension.formatDuration
-import com.axo.etune.extension.titleMarquee
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.component.ExplicitBadge
-import com.axo.etune.ui.component.HeartCheckBox
-import com.axo.etune.ui.component.PlayPauseButton
-import com.axo.etune.ui.component.PlayerControlLayout
-import com.axo.etune.ui.component.QueueBottomSheet
-import com.axo.etune.ui.component.ValueSlider
-import com.axo.etune.ui.component.liquidGlass
-import com.axo.etune.ui.component.rememberGlassLuminance
-import com.axo.etune.ui.component.rememberHolderPainter
-import com.axo.etune.ui.icon.Close
-import com.axo.etune.ui.icon.Headphones
-import com.axo.etune.ui.icon.OpenInFull
-import com.axo.etune.ui.icon.PictureInPictureAlt
-import com.axo.etune.ui.icon.QueueMusic
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.icon.VolumeOff
-import com.axo.etune.ui.icon.VolumeUp
-import com.axo.etune.ui.screen.player.content.toAudioQualityLabel
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.LocalIsDarkTheme
-import com.axo.etune.ui.theme.scaledSp
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.SharedViewModel
-import com.axo.etune.viewModel.UIEvent
+import com.axo.emusic.Platform
+import com.axo.emusic.expect.toggleMiniPlayer
+import com.axo.emusic.expect.ui.PlatformBackdrop
+import com.axo.emusic.extension.LeftToRight
+import com.axo.emusic.extension.elapsedLabel
+import com.axo.emusic.extension.formatDuration
+import com.axo.emusic.extension.titleMarquee
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.component.ExplicitBadge
+import com.axo.emusic.ui.component.HeartCheckBox
+import com.axo.emusic.ui.component.PlayPauseButton
+import com.axo.emusic.ui.component.PlayerControlLayout
+import com.axo.emusic.ui.component.QueueBottomSheet
+import com.axo.emusic.ui.component.ValueSlider
+import com.axo.emusic.ui.component.liquidGlass
+import com.axo.emusic.ui.component.rememberGlassLuminance
+import com.axo.emusic.ui.component.rememberHolderPainter
+import com.axo.emusic.ui.icon.Close
+import com.axo.emusic.ui.icon.Headphones
+import com.axo.emusic.ui.icon.OpenInFull
+import com.axo.emusic.ui.icon.PictureInPictureAlt
+import com.axo.emusic.ui.icon.QueueMusic
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.icon.VolumeOff
+import com.axo.emusic.ui.icon.VolumeUp
+import com.axo.emusic.ui.screen.player.content.toAudioQualityLabel
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.LocalIsDarkTheme
+import com.axo.emusic.ui.theme.scaledSp
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.SharedViewModel
+import com.axo.emusic.viewModel.UIEvent
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.crossfading
-import etune.composeapp.generated.resources.live_badge
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.crossfading
+import com.axo.emusic.composeapp.generated.resources.live_badge
 import kotlin.math.roundToInt
 import kotlin.math.roundToLong
 
@@ -701,7 +701,7 @@ fun MiniPlayer(
                         horizontalPadding = 0.dp,
                         // Dark keeps the familiar seed; light needs the darker seed-derived
                         // primary or the active state washes out on the light glass.
-                        activeColor = if (isDarkTheme) com.axo.etune.ui.theme.seed else MaterialTheme.colorScheme.primary,
+                        activeColor = if (isDarkTheme) com.axo.emusic.ui.theme.seed else MaterialTheme.colorScheme.primary,
                         contentColor = textColor,
                     ) {
                         sharedViewModel.onUIEvent(it)

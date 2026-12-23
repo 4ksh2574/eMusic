@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.axo.etune
+package com.axo.emusic
 
-import com.axo.etune.utils.VersionManager
+import com.axo.emusic.utils.VersionManager
 import io.sentry.Sentry
 import java.awt.BorderLayout
 import java.awt.Color

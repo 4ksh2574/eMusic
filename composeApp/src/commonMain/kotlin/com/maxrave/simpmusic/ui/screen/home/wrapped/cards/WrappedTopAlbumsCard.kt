@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home.wrapped.cards
+package com.axo.emusic.ui.screen.home.wrapped.cards
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -41,14 +41,14 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import com.maxrave.domain.utils.connectArtists
-import com.axo.etune.ui.screen.home.wrapped.WrappedTokens
-import com.axo.etune.ui.screen.home.wrapped.formatCount
-import com.axo.etune.viewModel.WrappedAlbum
-import com.axo.etune.viewModel.WrappedYear
+import com.axo.emusic.ui.screen.home.wrapped.WrappedTokens
+import com.axo.emusic.ui.screen.home.wrapped.formatCount
+import com.axo.emusic.viewModel.WrappedAlbum
+import com.axo.emusic.viewModel.WrappedYear
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.wrapped_albums_title
-import etune.composeapp.generated.resources.wrapped_plays
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.wrapped_albums_title
+import com.axo.emusic.composeapp.generated.resources.wrapped_plays
 
 /**
  * Card 05 — the records, as one block of sleeve art.

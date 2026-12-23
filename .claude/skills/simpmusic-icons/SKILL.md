@@ -31,7 +31,7 @@ the on state and the distinction is lost.
 
 Then edit the downloaded file:
 
-1. `package com.example.test` → `package com.axo.etune.ui.icon`
+1. `package com.example.test` → `package com.axo.emusic.ui.icon`
 2. `public val <symbol_name>: ImageVector` → `val SimpIcons.<PascalName>: ImageVector`
 3. Rename the backing field `_<symbol_name>` → `_<PascalName>`, and `name = "<symbol_name>"` → `"<PascalName>"`
 4. Never add `autoMirror = true` to `ImageVector.Builder(...)`: in right-to-left languages only text
@@ -44,8 +44,8 @@ Then edit the downloaded file:
 ## Using an icon
 
 ```kotlin
-import com.axo.etune.ui.icon.PlayArrow   // per-icon import, required
-import com.axo.etune.ui.icon.SimpIcons
+import com.axo.emusic.ui.icon.PlayArrow   // per-icon import, required
+import com.axo.emusic.ui.icon.SimpIcons
 
 Icon(SimpIcons.PlayArrow, contentDescription = null)
 ```

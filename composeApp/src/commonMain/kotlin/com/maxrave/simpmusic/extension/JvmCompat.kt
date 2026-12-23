@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.extension
+package com.axo.emusic.extension
 
 // JVM calls that shared code makes on Android and Desktop, kept as they were in JvmCompat.android.kt /
 // JvmCompat.jvm.kt; iOS has no java.*, so it gets its own actual.

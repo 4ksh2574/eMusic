@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.widget
+package com.axo.emusic.ui.widget
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -70,11 +70,11 @@ import coil3.request.placeholder
 import coil3.toBitmap
 import com.kmpalette.rememberPaletteState
 import com.maxrave.common.Config
-import com.axo.etune.MainActivity
-import com.axo.etune.R
-import com.axo.etune.extension.getColorFromPalette
-import com.axo.etune.viewModel.SharedViewModel
-import com.axo.etune.viewModel.UIEvent
+import com.axo.emusic.MainActivity
+import com.axo.emusic.R
+import com.axo.emusic.extension.getColorFromPalette
+import com.axo.emusic.viewModel.SharedViewModel
+import com.axo.emusic.viewModel.UIEvent
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.distinctUntilChanged

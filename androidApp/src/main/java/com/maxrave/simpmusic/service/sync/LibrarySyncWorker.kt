@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.service.sync
+package com.axo.emusic.service.sync
 
 import android.content.Context
 import androidx.work.CoroutineWorker

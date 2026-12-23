@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune
+package com.axo.emusic
 
 import com.maxrave.ktorext.getEngine
 import androidx.compose.ui.window.ComposeUIViewController
@@ -38,7 +38,7 @@ import coil3.compose.preferEndFirstIntrinsicSize
 import coil3.disk.DiskCache
 import coil3.request.CachePolicy
 import coil3.request.crossfade
-import com.axo.etune.utils.NetworkFirstInterceptor
+import com.axo.emusic.utils.NetworkFirstInterceptor
 import okio.Path.Companion.toPath
 import org.simpmusic.discord.configDiscord
 import org.simpmusic.lastfm.configLastfm
@@ -55,8 +55,8 @@ import com.maxrave.common.AppIdentity
 import com.maxrave.data.di.loader.loadAllModules
 import com.maxrave.data.io.fileDir
 import com.maxrave.logger.Logger
-import com.axo.etune.di.viewModelModule
-import com.axo.etune.utils.VersionManager
+import com.axo.emusic.di.viewModelModule
+import com.axo.emusic.utils.VersionManager
 import io.ktor.client.HttpClient
 import io.sentry.kotlin.multiplatform.Scope
 import io.sentry.kotlin.multiplatform.Sentry
@@ -71,18 +71,18 @@ import com.maxrave.data.dataStore.closeIosDataStores
 import com.maxrave.domain.mediaservice.handler.MediaPlayerHandler
 import com.maxrave.domain.mediaservice.player.MediaPlayerInterface
 import com.maxrave.domain.mediaservice.handler.ToastType
-import com.axo.etune.utils.ComposeResUtils
+import com.axo.emusic.utils.ComposeResUtils
 import kotlinx.coroutines.MainScope
 import kotlinx.coroutines.launch
 import multiplatform.network.cmptoast.ToastGravity
 import multiplatform.network.cmptoast.showToast
 import org.jetbrains.compose.resources.getString
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.explicit_content_blocked
-import etune.composeapp.generated.resources.time_out_check_internet_connection_or_change_piped_instance_in_settings
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.explicit_content_blocked
+import com.axo.emusic.composeapp.generated.resources.time_out_check_internet_connection_or_change_piped_instance_in_settings
 import org.koin.core.context.loadKoinModules
 import platform.UIKit.UIDevice
-import com.axo.etune.utils.SmallerArtworkInterceptor
+import com.axo.emusic.utils.SmallerArtworkInterceptor
 
 private var initialized = false
 
@@ -90,13 +90,13 @@ private fun initializeIosApp() {
     if (initialized) return
     // Already done by iosAppDidLaunch on a normal launch; it runs once per process, so this is free.
     com.maxrave.data.io.migrateIosStorage()
-    com.axo.etune.viewModel.applyPendingIosRestore()
+    com.axo.emusic.viewModel.applyPendingIosRestore()
     Logger.enableFileLogging(fileDir() + "/logs")
     // Crash reporting with iOS's own DSN, empty (off) when local.properties has none.
     if (BuildKonfig.sentryDsnIos.isNotEmpty()) {
         Sentry.init { options ->
             options.dsn = BuildKonfig.sentryDsnIos
-            options.release = "com.axo.etune@${BuildKonfig.versionName}"
+            options.release = "com.axo.emusic@${BuildKonfig.versionName}"
             // As on Android and Desktop, so a Debug run's crashes and metrics stay out of production numbers.
             options.environment = if (isDebugBinary()) "development" else "production"
             options.sendDefaultPii = true
@@ -115,7 +115,7 @@ private fun initializeIosApp() {
 private fun startIosKoin() {
     startKoin {
         loadAllModules(AppIdentity(
-            applicationId = "com.axo.etune",
+            applicationId = "com.axo.emusic",
             versionName = BuildKonfig.versionName,
             platform = "iOS " + UIDevice.currentDevice.systemVersion,
             // A Debug framework reads remote-config-dev.json and the _dev keys, like an Android debug build.

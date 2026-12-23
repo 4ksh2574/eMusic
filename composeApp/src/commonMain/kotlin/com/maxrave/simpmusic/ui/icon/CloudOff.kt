@@ -1,4 +1,4 @@
-package com.axo.etune.ui.icon
+package com.axo.emusic.ui.icon
 
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.PathFillType

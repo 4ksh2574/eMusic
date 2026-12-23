@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.utils
+package com.axo.emusic.utils
 
-import com.axo.etune.utils.UserLrcProblem.Kind
+import com.axo.emusic.utils.UserLrcProblem.Kind
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNull

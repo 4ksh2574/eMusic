@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.navigation.graph
+package com.axo.emusic.ui.navigation.graph
 
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.layout.PaddingValues
@@ -25,21 +25,21 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.navigation.NavController
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.toRoute
-import com.axo.etune.ui.navigation.destination.list.AlbumDestination
-import com.axo.etune.ui.navigation.destination.list.ArtistDestination
-import com.axo.etune.ui.navigation.destination.list.BrowseDestination
-import com.axo.etune.ui.navigation.destination.list.LocalPlaylistDestination
-import com.axo.etune.ui.navigation.destination.list.MoreAlbumsDestination
-import com.axo.etune.ui.navigation.destination.list.PlaylistDestination
-import com.axo.etune.ui.navigation.destination.list.PodcastDestination
-import com.axo.etune.ui.screen.library.LocalPlaylistScreen
-import com.axo.etune.ui.screen.other.AlbumScreen
-import com.axo.etune.ui.screen.other.ArtistScreen
-import com.axo.etune.ui.screen.other.BrowseScreen
-import com.axo.etune.ui.screen.other.MoreAlbumsScreen
-import com.axo.etune.ui.screen.other.PlaylistScreen
-import com.axo.etune.ui.screen.other.PodcastScreen
-import com.axo.etune.ui.theme.ForceDarkContent
+import com.axo.emusic.ui.navigation.destination.list.AlbumDestination
+import com.axo.emusic.ui.navigation.destination.list.ArtistDestination
+import com.axo.emusic.ui.navigation.destination.list.BrowseDestination
+import com.axo.emusic.ui.navigation.destination.list.LocalPlaylistDestination
+import com.axo.emusic.ui.navigation.destination.list.MoreAlbumsDestination
+import com.axo.emusic.ui.navigation.destination.list.PlaylistDestination
+import com.axo.emusic.ui.navigation.destination.list.PodcastDestination
+import com.axo.emusic.ui.screen.library.LocalPlaylistScreen
+import com.axo.emusic.ui.screen.other.AlbumScreen
+import com.axo.emusic.ui.screen.other.ArtistScreen
+import com.axo.emusic.ui.screen.other.BrowseScreen
+import com.axo.emusic.ui.screen.other.MoreAlbumsScreen
+import com.axo.emusic.ui.screen.other.PlaylistScreen
+import com.axo.emusic.ui.screen.other.PodcastScreen
+import com.axo.emusic.ui.theme.ForceDarkContent
 
 @ExperimentalMaterial3Api
 @ExperimentalFoundationApi

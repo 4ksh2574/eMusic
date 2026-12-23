@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.mini_player
+package com.axo.emusic.ui.mini_player
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateContentSize
@@ -79,28 +79,28 @@ import coil3.compose.AsyncImage
 import com.maxrave.domain.data.model.streams.TimeLine
 import com.maxrave.domain.manager.DataStoreManager
 import com.maxrave.domain.mediaservice.handler.ControlState
-import com.axo.etune.extension.LeftToRight
-import com.axo.etune.extension.titleMarquee
-import com.axo.etune.ui.component.rememberHolderPainter
-import com.axo.etune.extension.parseRichSyncWords
-import com.axo.etune.ui.component.PlayPauseButton
-import com.axo.etune.ui.component.RichSyncLyricsLineItem
-import com.axo.etune.ui.component.RippleIconButton
-import com.axo.etune.ui.icon.Favorite
-import com.axo.etune.ui.icon.FavoriteBorder
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.icon.SkipNext
-import com.axo.etune.ui.icon.SkipPrevious
-import com.axo.etune.ui.icon.VolumeOff
-import com.axo.etune.ui.icon.VolumeUp
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.scaledSp
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.NowPlayingScreenData
-import com.axo.etune.viewModel.UIEvent
+import com.axo.emusic.extension.LeftToRight
+import com.axo.emusic.extension.titleMarquee
+import com.axo.emusic.ui.component.rememberHolderPainter
+import com.axo.emusic.extension.parseRichSyncWords
+import com.axo.emusic.ui.component.PlayPauseButton
+import com.axo.emusic.ui.component.RichSyncLyricsLineItem
+import com.axo.emusic.ui.component.RippleIconButton
+import com.axo.emusic.ui.icon.Favorite
+import com.axo.emusic.ui.icon.FavoriteBorder
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.icon.SkipNext
+import com.axo.emusic.ui.icon.SkipPrevious
+import com.axo.emusic.ui.icon.VolumeOff
+import com.axo.emusic.ui.icon.VolumeUp
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.scaledSp
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.NowPlayingScreenData
+import com.axo.emusic.viewModel.UIEvent
 import org.jetbrains.compose.resources.painterResource
 import org.koin.compose.koinInject
-import etune.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.Res
 
 @Composable
 private fun MiniPlayerSeekBar(

@@ -17,14 +17,14 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect.ui
+package com.axo.emusic.expect.ui
 
 import androidx.compose.runtime.*
 import androidx.compose.material3.ColorScheme
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import com.maxrave.data.player.IosCastHub
-import com.axo.etune.expect.photoWritePermission
+import com.axo.emusic.expect.photoWritePermission
 import kotlinx.coroutines.launch
 
 actual fun isLyricsBlurSupported(): Boolean = true
@@ -32,7 +32,7 @@ actual fun isWallpaperDynamicColorSupported(): Boolean = false
 @Composable actual fun platformDynamicColorScheme(isDark: Boolean): ColorScheme? = null
 @Composable actual fun SystemBarAppearanceEffect(isDark: Boolean) {
     SideEffect {
-        com.axo.etune.expect.activeWindow()?.overrideUserInterfaceStyle =
+        com.axo.emusic.expect.activeWindow()?.overrideUserInterfaceStyle =
             if (isDark) platform.UIKit.UIUserInterfaceStyle.UIUserInterfaceStyleDark
             else platform.UIKit.UIUserInterfaceStyle.UIUserInterfaceStyleLight
     }

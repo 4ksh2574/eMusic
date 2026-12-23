@@ -17,11 +17,11 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home.wrapped
+package com.axo.emusic.ui.screen.home.wrapped
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.text.intl.Locale
-import com.axo.etune.viewModel.WrappedListeningBand
+import com.axo.emusic.viewModel.WrappedListeningBand
 import kotlin.math.roundToInt
 
 /**
@@ -33,7 +33,7 @@ import kotlin.math.roundToInt
  * which is also what spares translators from format specifiers.
  *
  * Anything the Analytics screen already formats is reused from
- * [com.axo.etune.ui.screen.home.analytics.AnalyticsFormat] rather than reimplemented — a
+ * [com.axo.emusic.ui.screen.home.analytics.AnalyticsFormat] rather than reimplemented — a
  * duration printed two ways in one app is a bug the user can see.
  */
 

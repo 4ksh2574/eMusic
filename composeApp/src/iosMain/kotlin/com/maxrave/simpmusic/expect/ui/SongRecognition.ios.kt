@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect.ui
+package com.axo.emusic.expect.ui
 
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.animateFloat
@@ -77,47 +77,47 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
-import com.axo.etune.recognition.Recognition
-import com.axo.etune.recognition.SongRecognizer
-import com.axo.etune.ui.component.RecognitionHistoryList
-import com.axo.etune.ui.component.SurfaceDarkColors
-import com.axo.etune.ui.component.rememberSurfaceDarkColors
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.Close
-import com.axo.etune.ui.icon.CloudOff
-import com.axo.etune.ui.icon.GraphicEq
-import com.axo.etune.ui.icon.History
-import com.axo.etune.ui.icon.MicOff
-import com.axo.etune.ui.icon.MusicNote
-import com.axo.etune.ui.icon.MusicOff
-import com.axo.etune.ui.icon.Refresh
-import com.axo.etune.ui.icon.Replay
-import com.axo.etune.ui.icon.Search
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.RecognitionHistoryViewModel
+import com.axo.emusic.recognition.Recognition
+import com.axo.emusic.recognition.SongRecognizer
+import com.axo.emusic.ui.component.RecognitionHistoryList
+import com.axo.emusic.ui.component.SurfaceDarkColors
+import com.axo.emusic.ui.component.rememberSurfaceDarkColors
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.Close
+import com.axo.emusic.ui.icon.CloudOff
+import com.axo.emusic.ui.icon.GraphicEq
+import com.axo.emusic.ui.icon.History
+import com.axo.emusic.ui.icon.MicOff
+import com.axo.emusic.ui.icon.MusicNote
+import com.axo.emusic.ui.icon.MusicOff
+import com.axo.emusic.ui.icon.Refresh
+import com.axo.emusic.ui.icon.Replay
+import com.axo.emusic.ui.icon.Search
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.RecognitionHistoryViewModel
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.clear
-import etune.composeapp.generated.resources.login_sync_open_settings
-import etune.composeapp.generated.resources.recognize_allow_mic
-import etune.composeapp.generated.resources.recognize_failed
-import etune.composeapp.generated.resources.recognize_failed_hint
-import etune.composeapp.generated.resources.recognize_find
-import etune.composeapp.generated.resources.recognize_history
-import etune.composeapp.generated.resources.recognize_identifying
-import etune.composeapp.generated.resources.recognize_listen_again
-import etune.composeapp.generated.resources.recognize_listening
-import etune.composeapp.generated.resources.recognize_listening_hint
-import etune.composeapp.generated.resources.recognize_mic_hint
-import etune.composeapp.generated.resources.recognize_mic_needed
-import etune.composeapp.generated.resources.recognize_no_match
-import etune.composeapp.generated.resources.recognize_no_match_hint
-import etune.composeapp.generated.resources.recognize_song
-import etune.composeapp.generated.resources.recognize_try_again
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.clear
+import com.axo.emusic.composeapp.generated.resources.login_sync_open_settings
+import com.axo.emusic.composeapp.generated.resources.recognize_allow_mic
+import com.axo.emusic.composeapp.generated.resources.recognize_failed
+import com.axo.emusic.composeapp.generated.resources.recognize_failed_hint
+import com.axo.emusic.composeapp.generated.resources.recognize_find
+import com.axo.emusic.composeapp.generated.resources.recognize_history
+import com.axo.emusic.composeapp.generated.resources.recognize_identifying
+import com.axo.emusic.composeapp.generated.resources.recognize_listen_again
+import com.axo.emusic.composeapp.generated.resources.recognize_listening
+import com.axo.emusic.composeapp.generated.resources.recognize_listening_hint
+import com.axo.emusic.composeapp.generated.resources.recognize_mic_hint
+import com.axo.emusic.composeapp.generated.resources.recognize_mic_needed
+import com.axo.emusic.composeapp.generated.resources.recognize_no_match
+import com.axo.emusic.composeapp.generated.resources.recognize_no_match_hint
+import com.axo.emusic.composeapp.generated.resources.recognize_song
+import com.axo.emusic.composeapp.generated.resources.recognize_try_again
 
 private val OrbSize = 236.dp
 private val CoreSize = 118.dp

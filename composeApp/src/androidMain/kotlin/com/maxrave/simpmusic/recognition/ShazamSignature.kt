@@ -1,4 +1,4 @@
-package com.axo.etune.recognition
+package com.axo.emusic.recognition
 
 import android.util.Base64
 import java.io.ByteArrayOutputStream

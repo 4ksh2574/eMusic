@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home.wrapped.cards
+package com.axo.emusic.ui.screen.home.wrapped.cards
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -41,16 +41,16 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import com.maxrave.domain.data.entities.SongEntity
-import com.axo.etune.ui.screen.home.analytics.monthShortName
-import com.axo.etune.ui.screen.home.wrapped.WrappedTokens
-import com.axo.etune.ui.screen.home.wrapped.formatCount
-import com.axo.etune.viewModel.WrappedBiggestDay
-import com.axo.etune.viewModel.WrappedYear
+import com.axo.emusic.ui.screen.home.analytics.monthShortName
+import com.axo.emusic.ui.screen.home.wrapped.WrappedTokens
+import com.axo.emusic.ui.screen.home.wrapped.formatCount
+import com.axo.emusic.viewModel.WrappedBiggestDay
+import com.axo.emusic.viewModel.WrappedYear
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.wrapped_biggest_day_caption
-import etune.composeapp.generated.resources.wrapped_biggest_day_plays
-import etune.composeapp.generated.resources.wrapped_biggest_day_title
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.wrapped_biggest_day_caption
+import com.axo.emusic.composeapp.generated.resources.wrapped_biggest_day_plays
+import com.axo.emusic.composeapp.generated.resources.wrapped_biggest_day_title
 
 /**
  * Card 07 — the one day of the year that beat every other one.

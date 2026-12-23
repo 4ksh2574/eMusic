@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect
+package com.axo.emusic.expect
 
 import android.content.ComponentName
 import android.content.Context
@@ -29,11 +29,11 @@ import org.koin.mp.KoinPlatform.getKoin
 // strands every install that has it enabled.
 private fun AppIconStyle.aliasName(): String =
     when (this) {
-        AppIconStyle.LIQUID_GLASS -> "com.axo.etune.AppIconLiquidGlass"
-        AppIconStyle.OLD_SCHOOL -> "com.axo.etune.AppIconOldSchool"
-        AppIconStyle.MINIMALISM_LIGHT -> "com.axo.etune.AppIconMinimalismLight"
-        AppIconStyle.MINIMALISM_DARK -> "com.axo.etune.AppIconMinimalismDark"
-        AppIconStyle.PIXEL -> "com.axo.etune.AppIconPixel"
+        AppIconStyle.LIQUID_GLASS -> "com.axo.emusic.AppIconLiquidGlass"
+        AppIconStyle.OLD_SCHOOL -> "com.axo.emusic.AppIconOldSchool"
+        AppIconStyle.MINIMALISM_LIGHT -> "com.axo.emusic.AppIconMinimalismLight"
+        AppIconStyle.MINIMALISM_DARK -> "com.axo.emusic.AppIconMinimalismDark"
+        AppIconStyle.PIXEL -> "com.axo.emusic.AppIconPixel"
     }
 
 actual fun currentAppIcon(): AppIconStyle? {

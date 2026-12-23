@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.pagination
+package com.axo.emusic.pagination
 
 sealed class PagingActions<T> {
     data class Insert<T>(

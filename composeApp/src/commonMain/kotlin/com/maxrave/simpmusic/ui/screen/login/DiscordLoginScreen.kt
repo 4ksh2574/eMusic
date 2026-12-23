@@ -17,11 +17,11 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.login
+package com.axo.emusic.ui.screen.login
 
-import com.axo.etune.ui.component.OfflineOnlyGate
-import com.axo.etune.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
-import com.axo.etune.ui.screen.library.LibraryDynamicPlaylistType
+import com.axo.emusic.ui.component.OfflineOnlyGate
+import com.axo.emusic.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
+import com.axo.emusic.ui.screen.library.LibraryDynamicPlaylistType
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -48,22 +48,22 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
-import com.axo.etune.expect.ui.DiscordWebView
-import com.axo.etune.expect.ui.rememberWebViewState
-import com.axo.etune.extension.getStringBlocking
-import com.axo.etune.ui.component.DevLogInBottomSheet
-import com.axo.etune.ui.component.DevLogInType
-import com.axo.etune.ui.component.RippleIconButton
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.LogoDev
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.LogInViewModel
+import com.axo.emusic.expect.ui.DiscordWebView
+import com.axo.emusic.expect.ui.rememberWebViewState
+import com.axo.emusic.extension.getStringBlocking
+import com.axo.emusic.ui.component.DevLogInBottomSheet
+import com.axo.emusic.ui.component.DevLogInType
+import com.axo.emusic.ui.component.RippleIconButton
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.LogoDev
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.LogInViewModel
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.log_in_to_discord
-import etune.composeapp.generated.resources.login_success
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.log_in_to_discord
+import com.axo.emusic.composeapp.generated.resources.login_success
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

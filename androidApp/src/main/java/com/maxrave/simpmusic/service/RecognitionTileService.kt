@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.service
+package com.axo.emusic.service
 
 import android.app.PendingIntent
 import android.content.Intent
@@ -25,7 +25,7 @@ import android.os.Build
 import android.service.quicksettings.Tile
 import android.service.quicksettings.TileService
 import androidx.core.net.toUri
-import com.axo.etune.MainActivity
+import com.axo.emusic.MainActivity
 
 /**
  * Quick Settings tile for song recognition, a shortcut into the app: it opens

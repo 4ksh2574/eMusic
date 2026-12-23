@@ -152,7 +152,7 @@ internal fun convolutionReverbGraph(
  * `amix`'s `weights` value for a wet/dry blend of [mix], as `"<dry> <wet>"`.
  *
  * Shared by [convolutionReverbGraph] and [MpvPlayer.setReverbMix] on purpose. A preset change
- * rebuilds the graph while dragging the mix slider retunes the live one through `af-command`, and
+ * rebuilds the graph while dragging the mix slider remusics the live one through `af-command`, and
  * if those two paths ever computed the balance differently the sound would jump the moment a
  * rebuild happened to win.
  */

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.library
+package com.axo.emusic.ui.screen.library
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.layout.Arrangement
@@ -69,45 +69,45 @@ import com.maxrave.domain.mediaservice.handler.QueueData
 import com.maxrave.domain.utils.LocalResource
 import com.maxrave.domain.utils.toArrayListTrack
 import com.maxrave.domain.utils.toTrack
-import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.extension.getStringBlocking
-import com.axo.etune.extension.ultraThinBarStyle
-import com.axo.etune.ui.component.SearchBarExit
-import com.axo.etune.ui.component.SearchBarEnter
-import com.axo.etune.ui.component.AddToPlaylistModalBottomSheet
-import com.axo.etune.ui.component.ArtistFullWidthItems
-import com.axo.etune.ui.component.EndOfPage
-import com.axo.etune.ui.component.NowPlayingBottomSheet
-import com.axo.etune.ui.component.PlaylistFullWidthItems
-import com.axo.etune.ui.component.RippleIconButton
-import com.axo.etune.ui.component.SongFullWidthItems
-import com.axo.etune.ui.component.selection.SelectedSongsBottomSheet
-import com.axo.etune.ui.component.selection.SongSelectionAction
-import com.axo.etune.ui.component.selection.SongSelectionTopAppBar
-import com.axo.etune.ui.component.selection.rememberSongSelectionState
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.Close
-import com.axo.etune.ui.icon.Delete
-import com.axo.etune.ui.icon.PlayCircle
-import com.axo.etune.ui.icon.Search
-import com.axo.etune.ui.icon.Shuffle
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.navigation.destination.list.AlbumDestination
-import com.axo.etune.ui.navigation.destination.list.ArtistDestination
-import com.axo.etune.ui.screen.home.analytics.monthFullName
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.AnalyticsUiState
-import com.axo.etune.viewModel.AnalyticsViewModel
-import com.axo.etune.viewModel.LibraryDynamicPlaylistViewModel
-import com.axo.etune.viewModel.SongSelectionViewModel
-import com.axo.etune.viewModel.SharedViewModel
+import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.extension.getStringBlocking
+import com.axo.emusic.extension.ultraThinBarStyle
+import com.axo.emusic.ui.component.SearchBarExit
+import com.axo.emusic.ui.component.SearchBarEnter
+import com.axo.emusic.ui.component.AddToPlaylistModalBottomSheet
+import com.axo.emusic.ui.component.ArtistFullWidthItems
+import com.axo.emusic.ui.component.EndOfPage
+import com.axo.emusic.ui.component.NowPlayingBottomSheet
+import com.axo.emusic.ui.component.PlaylistFullWidthItems
+import com.axo.emusic.ui.component.RippleIconButton
+import com.axo.emusic.ui.component.SongFullWidthItems
+import com.axo.emusic.ui.component.selection.SelectedSongsBottomSheet
+import com.axo.emusic.ui.component.selection.SongSelectionAction
+import com.axo.emusic.ui.component.selection.SongSelectionTopAppBar
+import com.axo.emusic.ui.component.selection.rememberSongSelectionState
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.Close
+import com.axo.emusic.ui.icon.Delete
+import com.axo.emusic.ui.icon.PlayCircle
+import com.axo.emusic.ui.icon.Search
+import com.axo.emusic.ui.icon.Shuffle
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.navigation.destination.list.AlbumDestination
+import com.axo.emusic.ui.navigation.destination.list.ArtistDestination
+import com.axo.emusic.ui.screen.home.analytics.monthFullName
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.AnalyticsUiState
+import com.axo.emusic.viewModel.AnalyticsViewModel
+import com.axo.emusic.viewModel.LibraryDynamicPlaylistViewModel
+import com.axo.emusic.viewModel.SongSelectionViewModel
+import com.axo.emusic.viewModel.SharedViewModel
 import dev.chrisbanes.haze.HazeInput
 import dev.chrisbanes.haze.blur.hazeBlur
 import dev.chrisbanes.haze.hazeSource
 import dev.chrisbanes.haze.rememberHazeState
-import com.axo.etune.ui.screen.home.analytics.formatNumericSpan
-import com.axo.etune.ui.screen.home.analytics.labelRes
+import com.axo.emusic.ui.screen.home.analytics.formatNumericSpan
+import com.axo.emusic.ui.screen.home.analytics.labelRes
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.Month
 import org.jetbrains.compose.resources.StringResource
@@ -115,30 +115,30 @@ import org.jetbrains.compose.resources.pluralStringResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.album_length
-import etune.composeapp.generated.resources.artists
-import etune.composeapp.generated.resources.cached
-import etune.composeapp.generated.resources.downloaded
-import etune.composeapp.generated.resources.favorite
-import etune.composeapp.generated.resources.followed
-import etune.composeapp.generated.resources.liked_songs
-import etune.composeapp.generated.resources.liked_songs_count
-import etune.composeapp.generated.resources.lower_plays
-import etune.composeapp.generated.resources.most_played
-import etune.composeapp.generated.resources.remove_download
-import etune.composeapp.generated.resources.replay_mix
-import etune.composeapp.generated.resources.replay_mix_subtitle
-import etune.composeapp.generated.resources.search
-import etune.composeapp.generated.resources.seconds
-import etune.composeapp.generated.resources.wrapped
-import etune.composeapp.generated.resources.wrapped_recap_month
-import etune.composeapp.generated.resources.wrapped_recap_month_year
-import etune.composeapp.generated.resources.wrapped_recap_subtitle
-import etune.composeapp.generated.resources.your_top_albums
-import etune.composeapp.generated.resources.your_top_artists
-import etune.composeapp.generated.resources.your_top_tracks
-import com.axo.etune.ui.component.DownloadStatusCard
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.album_length
+import com.axo.emusic.composeapp.generated.resources.artists
+import com.axo.emusic.composeapp.generated.resources.cached
+import com.axo.emusic.composeapp.generated.resources.downloaded
+import com.axo.emusic.composeapp.generated.resources.favorite
+import com.axo.emusic.composeapp.generated.resources.followed
+import com.axo.emusic.composeapp.generated.resources.liked_songs
+import com.axo.emusic.composeapp.generated.resources.liked_songs_count
+import com.axo.emusic.composeapp.generated.resources.lower_plays
+import com.axo.emusic.composeapp.generated.resources.most_played
+import com.axo.emusic.composeapp.generated.resources.remove_download
+import com.axo.emusic.composeapp.generated.resources.replay_mix
+import com.axo.emusic.composeapp.generated.resources.replay_mix_subtitle
+import com.axo.emusic.composeapp.generated.resources.search
+import com.axo.emusic.composeapp.generated.resources.seconds
+import com.axo.emusic.composeapp.generated.resources.wrapped
+import com.axo.emusic.composeapp.generated.resources.wrapped_recap_month
+import com.axo.emusic.composeapp.generated.resources.wrapped_recap_month_year
+import com.axo.emusic.composeapp.generated.resources.wrapped_recap_subtitle
+import com.axo.emusic.composeapp.generated.resources.your_top_albums
+import com.axo.emusic.composeapp.generated.resources.your_top_artists
+import com.axo.emusic.composeapp.generated.resources.your_top_tracks
+import com.axo.emusic.ui.component.DownloadStatusCard
 
 @Composable
 @ExperimentalMaterial3Api
@@ -932,7 +932,7 @@ sealed class LibraryDynamicPlaylistType {
      * a year — so it falls back to the tab it belongs to. Nothing renders that fallback as a
      * heading: the screen prints [title], which knows the month. It exists because the `when` must
      * cover the sealed hierarchy, and because
-     * [com.axo.etune.viewModel.LibraryDynamicPlaylistViewModel] still needs *some* answer
+     * [com.axo.emusic.viewModel.LibraryDynamicPlaylistViewModel] still needs *some* answer
      * on the path where it names a queue — that view model resolves the recap's real name itself.
      */
     fun name(): StringResource =

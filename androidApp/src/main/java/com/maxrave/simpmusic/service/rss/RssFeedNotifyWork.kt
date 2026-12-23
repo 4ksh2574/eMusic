@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.service.rss
+package com.axo.emusic.service.rss
 
 import android.content.Context
 import android.util.Xml
@@ -36,7 +36,7 @@ import io.ktor.client.request.get
 import io.ktor.client.request.header
 import io.ktor.client.statement.bodyAsText
 import io.ktor.http.HttpHeaders
-import com.axo.etune.service.test.notification.NotificationHandler
+import com.axo.emusic.service.test.notification.NotificationHandler
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.koin.core.component.KoinComponent

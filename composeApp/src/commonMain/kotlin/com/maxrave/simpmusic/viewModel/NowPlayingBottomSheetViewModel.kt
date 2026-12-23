@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.common.Config
@@ -41,8 +41,8 @@ import com.maxrave.domain.utils.collectLatestResource
 import com.maxrave.domain.utils.isLive
 import com.maxrave.domain.utils.toTrack
 import com.maxrave.logger.LogLevel
-import com.axo.etune.expect.shareUrl
-import com.axo.etune.viewModel.base.BaseViewModel
+import com.axo.emusic.expect.shareUrl
+import com.axo.emusic.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -53,16 +53,16 @@ import kotlinx.coroutines.flow.singleOrNull
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import org.koin.core.component.inject
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.added_to_playlist
-import etune.composeapp.generated.resources.added_to_queue
-import etune.composeapp.generated.resources.added_to_youtube_playlist
-import etune.composeapp.generated.resources.downloading
-import etune.composeapp.generated.resources.error
-import etune.composeapp.generated.resources.play_next
-import etune.composeapp.generated.resources.removed_download
-import etune.composeapp.generated.resources.share_url
-import etune.composeapp.generated.resources.sleep_timer_off_done
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.added_to_playlist
+import com.axo.emusic.composeapp.generated.resources.added_to_queue
+import com.axo.emusic.composeapp.generated.resources.added_to_youtube_playlist
+import com.axo.emusic.composeapp.generated.resources.downloading
+import com.axo.emusic.composeapp.generated.resources.error
+import com.axo.emusic.composeapp.generated.resources.play_next
+import com.axo.emusic.composeapp.generated.resources.removed_download
+import com.axo.emusic.composeapp.generated.resources.share_url
+import com.axo.emusic.composeapp.generated.resources.sleep_timer_off_done
 
 class NowPlayingBottomSheetViewModel(
     private val dataStoreManager: DataStoreManager,

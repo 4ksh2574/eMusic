@@ -17,6 +17,6 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect
+package com.axo.emusic.expect
 
 actual fun currentOrientation(): Orientation = Orientation.LANDSCAPE

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.utils
+package com.axo.emusic.utils
 
 private val LIBRARY_LISTS = setOf("favorite", "followed", "most_played", "downloaded", "cached", "replay_mix")
 

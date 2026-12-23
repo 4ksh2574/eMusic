@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.other
+package com.axo.emusic.ui.screen.other
 
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.animateColorAsState
@@ -91,30 +91,30 @@ import com.maxrave.domain.data.model.radiobuilder.RadioSeed
 import com.maxrave.domain.data.model.radiobuilder.RadioSeedKind
 import com.maxrave.domain.data.model.radiobuilder.RadioTuningSection
 import com.maxrave.domain.data.model.radiobuilder.RadioTuningStyle
-import com.axo.etune.Platform
-import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
-import com.axo.etune.expect.ui.PlatformBackHandler
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.component.CenterLoadingBox
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.Check
-import com.axo.etune.ui.icon.Close
-import com.axo.etune.ui.icon.GraphicEq
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.icon.Tune
-import com.axo.etune.ui.navigation.destination.home.RadioBuilderDestination
-import com.axo.etune.ui.navigation.destination.list.PlaylistDestination
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.RadioBuilderUIState
-import com.axo.etune.viewModel.RadioBuilderViewModel
-import com.axo.etune.viewModel.groups
+import com.axo.emusic.Platform
+import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
+import com.axo.emusic.expect.ui.PlatformBackHandler
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.component.CenterLoadingBox
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.Check
+import com.axo.emusic.ui.icon.Close
+import com.axo.emusic.ui.icon.GraphicEq
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.icon.Tune
+import com.axo.emusic.ui.navigation.destination.home.RadioBuilderDestination
+import com.axo.emusic.ui.navigation.destination.list.PlaylistDestination
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.RadioBuilderUIState
+import com.axo.emusic.viewModel.RadioBuilderViewModel
+import com.axo.emusic.viewModel.groups
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.cancel
-import etune.composeapp.generated.resources.retry
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.cancel
+import com.axo.emusic.composeapp.generated.resources.retry
 
 /**
  * YouTube Music's radio builder, laid out like the official app: "Pick music" (a grid of seeds),

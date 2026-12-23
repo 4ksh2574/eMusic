@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component.selection
+package com.axo.emusic.ui.component.selection
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.Stable
@@ -29,8 +29,8 @@ import androidx.compose.runtime.setValue
 import multiplatform.network.cmptoast.ToastGravity
 import multiplatform.network.cmptoast.showToast
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.max_selection_reached
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.max_selection_reached
 
 /**
  * Hard cap on how many songs can be selected at once. Anything that acts on the selection
@@ -40,7 +40,7 @@ import etune.composeapp.generated.resources.max_selection_reached
 const val MAX_SONG_SELECTION = 25
 
 /**
- * Selection state for a list of songs. Held by the screen, read by [com.axo.etune.ui.component.SongFullWidthItems].
+ * Selection state for a list of songs. Held by the screen, read by [com.axo.emusic.ui.component.SongFullWidthItems].
  *
  * Items are tracked by videoId rather than by list index: the lists this drives are paged and
  * reorderable, so an index stops pointing at the same song after a drag or a page load.

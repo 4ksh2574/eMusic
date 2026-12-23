@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home.wrapped.cards
+package com.axo.emusic.ui.screen.home.wrapped.cards
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -55,35 +55,35 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.min
 import androidx.compose.ui.unit.sp
-import com.axo.etune.ui.icon.Download
-import com.axo.etune.ui.icon.Share
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.screen.home.wrapped.WrappedTokens
-import com.axo.etune.ui.screen.home.wrapped.formatCount
-import com.axo.etune.ui.screen.home.wrapped.wholeMinutes
-import com.axo.etune.viewModel.WrappedArchetype
-import com.axo.etune.viewModel.WrappedYear
+import com.axo.emusic.ui.icon.Download
+import com.axo.emusic.ui.icon.Share
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.screen.home.wrapped.WrappedTokens
+import com.axo.emusic.ui.screen.home.wrapped.formatCount
+import com.axo.emusic.ui.screen.home.wrapped.wholeMinutes
+import com.axo.emusic.viewModel.WrappedArchetype
+import com.axo.emusic.viewModel.WrappedYear
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.mono
-import etune.composeapp.generated.resources.wrapped_archetype_deep_diver
-import etune.composeapp.generated.resources.wrapped_archetype_devotee
-import etune.composeapp.generated.resources.wrapped_archetype_explorer
-import etune.composeapp.generated.resources.wrapped_archetype_omnivore
-import etune.composeapp.generated.resources.wrapped_archetype_regular
-import etune.composeapp.generated.resources.wrapped_save
-import etune.composeapp.generated.resources.wrapped_share
-import etune.composeapp.generated.resources.wrapped_share_artists
-import etune.composeapp.generated.resources.wrapped_share_card_title
-import etune.composeapp.generated.resources.wrapped_share_days
-import etune.composeapp.generated.resources.wrapped_share_minutes
-import etune.composeapp.generated.resources.wrapped_share_title
-import etune.composeapp.generated.resources.wrapped_share_top_album
-import etune.composeapp.generated.resources.wrapped_share_top_artists
-import etune.composeapp.generated.resources.wrapped_share_top_tracks
-import etune.composeapp.generated.resources.wrapped_type_the
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.mono
+import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_deep_diver
+import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_devotee
+import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_explorer
+import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_omnivore
+import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_regular
+import com.axo.emusic.composeapp.generated.resources.wrapped_save
+import com.axo.emusic.composeapp.generated.resources.wrapped_share
+import com.axo.emusic.composeapp.generated.resources.wrapped_share_artists
+import com.axo.emusic.composeapp.generated.resources.wrapped_share_card_title
+import com.axo.emusic.composeapp.generated.resources.wrapped_share_days
+import com.axo.emusic.composeapp.generated.resources.wrapped_share_minutes
+import com.axo.emusic.composeapp.generated.resources.wrapped_share_title
+import com.axo.emusic.composeapp.generated.resources.wrapped_share_top_album
+import com.axo.emusic.composeapp.generated.resources.wrapped_share_top_artists
+import com.axo.emusic.composeapp.generated.resources.wrapped_share_top_tracks
+import com.axo.emusic.composeapp.generated.resources.wrapped_type_the
 import kotlin.math.ceil
 
 /**

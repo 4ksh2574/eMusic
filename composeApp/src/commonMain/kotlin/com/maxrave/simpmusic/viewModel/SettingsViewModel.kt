@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import androidx.lifecycle.viewModelScope
 import coil3.PlatformContext
@@ -63,12 +63,12 @@ import com.maxrave.domain.repository.SongRepository
 import com.maxrave.domain.utils.LocalResource
 import com.maxrave.logger.LogLevel
 import com.maxrave.logger.Logger
-import com.axo.etune.expect.isOnUnmeteredNetwork
-import com.axo.etune.ui.component.LiquidGlassLook
-import com.axo.etune.ui.theme.TEXT_SIZE_KEY
-import com.axo.etune.ui.theme.TextSize
-import com.axo.etune.ui.theme.toTextSize
-import com.axo.etune.viewModel.base.BaseViewModel
+import com.axo.emusic.expect.isOnUnmeteredNetwork
+import com.axo.emusic.ui.component.LiquidGlassLook
+import com.axo.emusic.ui.theme.TEXT_SIZE_KEY
+import com.axo.emusic.ui.theme.TextSize
+import com.axo.emusic.ui.theme.toTextSize
+import com.axo.emusic.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO
 import kotlinx.coroutines.Job
@@ -97,38 +97,38 @@ import org.simpmusic.teal.TealOutcome
 import org.simpmusic.teal.checkTealLogin
 import org.simpmusic.teal.resolveTealAccount
 import com.maxrave.domain.manager.TealSessionData
-import com.axo.etune.expect.openUrl
-import etune.composeapp.generated.resources.librefm_login_failed
-import etune.composeapp.generated.resources.listenbrainz_server_invalid
-import etune.composeapp.generated.resources.teal_handle_not_found
-import etune.composeapp.generated.resources.teal_login_failed
+import com.axo.emusic.expect.openUrl
+import com.axo.emusic.composeapp.generated.resources.librefm_login_failed
+import com.axo.emusic.composeapp.generated.resources.listenbrainz_server_invalid
+import com.axo.emusic.composeapp.generated.resources.teal_handle_not_found
+import com.axo.emusic.composeapp.generated.resources.teal_login_failed
 import org.simpmusic.listenbrainz.validateToken as validateListenBrainzToken
 import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.getString as formatString
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.backup_create_failed
-import etune.composeapp.generated.resources.backup_create_success
-import etune.composeapp.generated.resources.backup_in_progress
-import etune.composeapp.generated.resources.cancel
-import etune.composeapp.generated.resources.clear_canvas_cache
-import etune.composeapp.generated.resources.clear_listening_history
-import etune.composeapp.generated.resources.clear_downloaded_cache
-import etune.composeapp.generated.resources.clear_listening_history_done
-import etune.composeapp.generated.resources.clear_player_cache
-import etune.composeapp.generated.resources.clear_thumbnail_cache
-import etune.composeapp.generated.resources.downloading_liked_songs
-import etune.composeapp.generated.resources.error
-import etune.composeapp.generated.resources.listenbrainz_token_check_failed
-import etune.composeapp.generated.resources.listenbrainz_token_invalid
-import etune.composeapp.generated.resources.log_out_confirm_message
-import etune.composeapp.generated.resources.logged_in_as
-import etune.composeapp.generated.resources.restore_failed
-import etune.composeapp.generated.resources.restore_in_progress
-import etune.composeapp.generated.resources.romanization_japanese_dict_failed
-import etune.composeapp.generated.resources.romanization_japanese_dict_ready
-import etune.composeapp.generated.resources.smart_downloads_downloading
-import etune.composeapp.generated.resources.smart_downloads_waiting_for_wifi
-import etune.composeapp.generated.resources.warning
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.backup_create_failed
+import com.axo.emusic.composeapp.generated.resources.backup_create_success
+import com.axo.emusic.composeapp.generated.resources.backup_in_progress
+import com.axo.emusic.composeapp.generated.resources.cancel
+import com.axo.emusic.composeapp.generated.resources.clear_canvas_cache
+import com.axo.emusic.composeapp.generated.resources.clear_listening_history
+import com.axo.emusic.composeapp.generated.resources.clear_downloaded_cache
+import com.axo.emusic.composeapp.generated.resources.clear_listening_history_done
+import com.axo.emusic.composeapp.generated.resources.clear_player_cache
+import com.axo.emusic.composeapp.generated.resources.clear_thumbnail_cache
+import com.axo.emusic.composeapp.generated.resources.downloading_liked_songs
+import com.axo.emusic.composeapp.generated.resources.error
+import com.axo.emusic.composeapp.generated.resources.listenbrainz_token_check_failed
+import com.axo.emusic.composeapp.generated.resources.listenbrainz_token_invalid
+import com.axo.emusic.composeapp.generated.resources.log_out_confirm_message
+import com.axo.emusic.composeapp.generated.resources.logged_in_as
+import com.axo.emusic.composeapp.generated.resources.restore_failed
+import com.axo.emusic.composeapp.generated.resources.restore_in_progress
+import com.axo.emusic.composeapp.generated.resources.romanization_japanese_dict_failed
+import com.axo.emusic.composeapp.generated.resources.romanization_japanese_dict_ready
+import com.axo.emusic.composeapp.generated.resources.smart_downloads_downloading
+import com.axo.emusic.composeapp.generated.resources.smart_downloads_waiting_for_wifi
+import com.axo.emusic.composeapp.generated.resources.warning
 import kotlin.coroutines.cancellation.CancellationException
 import kotlin.time.Clock
 

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.animation.Crossfade
 import androidx.compose.foundation.MarqueeAnimationMode
@@ -70,25 +70,25 @@ import com.maxrave.domain.data.type.MonthlyRecapItem
 import com.maxrave.domain.data.type.PlaylistType
 import com.maxrave.domain.utils.LocalResource
 import com.maxrave.logger.Logger
-import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.extension.angledGradientBackground
-import com.axo.etune.extension.isScrollingUp
-import com.axo.etune.extension.titleMarquee
-import com.axo.etune.ui.icon.Add
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.navigation.destination.list.AlbumDestination
-import com.axo.etune.ui.navigation.destination.list.LocalPlaylistDestination
-import com.axo.etune.ui.navigation.destination.list.PlaylistDestination
-import com.axo.etune.ui.navigation.destination.list.PodcastDestination
-import com.axo.etune.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
-import com.axo.etune.ui.screen.library.LibraryDynamicPlaylistType
-import com.axo.etune.ui.theme.seed
-import com.axo.etune.ui.theme.typo
+import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.extension.angledGradientBackground
+import com.axo.emusic.extension.isScrollingUp
+import com.axo.emusic.extension.titleMarquee
+import com.axo.emusic.ui.icon.Add
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.navigation.destination.list.AlbumDestination
+import com.axo.emusic.ui.navigation.destination.list.LocalPlaylistDestination
+import com.axo.emusic.ui.navigation.destination.list.PlaylistDestination
+import com.axo.emusic.ui.navigation.destination.list.PodcastDestination
+import com.axo.emusic.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
+import com.axo.emusic.ui.screen.library.LibraryDynamicPlaylistType
+import com.axo.emusic.ui.theme.seed
+import com.axo.emusic.ui.theme.typo
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.create
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.create
 import kotlin.math.roundToInt
 
 /**

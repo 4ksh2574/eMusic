@@ -17,11 +17,11 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.login
+package com.axo.emusic.ui.screen.login
 
-import com.axo.etune.ui.component.OfflineOnlyGate
-import com.axo.etune.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
-import com.axo.etune.ui.screen.library.LibraryDynamicPlaylistType
+import com.axo.emusic.ui.component.OfflineOnlyGate
+import com.axo.emusic.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
+import com.axo.emusic.ui.screen.library.LibraryDynamicPlaylistType
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Arrangement
@@ -68,30 +68,30 @@ import com.maxrave.domain.repository.BrowserLoginTarget
 import com.maxrave.domain.repository.BrowserProfile
 import com.maxrave.domain.repository.BrowserProfileStatus
 import com.maxrave.logger.Logger
-import com.axo.etune.Platform
-import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.getPlatform
-import com.axo.etune.expect.openUrl
-import com.axo.etune.expect.ui.PlatformWebView
-import com.axo.etune.expect.ui.createWebViewCookieManager
-import com.axo.etune.expect.ui.rememberWebViewState
-import com.axo.etune.extension.ultraThinBarStyle
-import com.axo.etune.ui.component.DevLogInBottomSheet
-import com.axo.etune.ui.component.DevLogInType
-import com.axo.etune.ui.component.EndOfPage
-import com.axo.etune.ui.component.RippleIconButton
-import com.axo.etune.ui.component.SettingGroup
-import com.axo.etune.ui.component.SettingItem
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.LogoDev
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.LogInViewModel
-import com.axo.etune.viewModel.SettingsViewModel
-import com.axo.etune.viewModel.BrowserLoginViewModel
-import com.axo.etune.viewModel.BrowserLoginUiState
-import com.axo.etune.viewModel.requiresFileAccess
+import com.axo.emusic.Platform
+import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.getPlatform
+import com.axo.emusic.expect.openUrl
+import com.axo.emusic.expect.ui.PlatformWebView
+import com.axo.emusic.expect.ui.createWebViewCookieManager
+import com.axo.emusic.expect.ui.rememberWebViewState
+import com.axo.emusic.extension.ultraThinBarStyle
+import com.axo.emusic.ui.component.DevLogInBottomSheet
+import com.axo.emusic.ui.component.DevLogInType
+import com.axo.emusic.ui.component.EndOfPage
+import com.axo.emusic.ui.component.RippleIconButton
+import com.axo.emusic.ui.component.SettingGroup
+import com.axo.emusic.ui.component.SettingItem
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.LogoDev
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.LogInViewModel
+import com.axo.emusic.viewModel.SettingsViewModel
+import com.axo.emusic.viewModel.BrowserLoginViewModel
+import com.axo.emusic.viewModel.BrowserLoginUiState
+import com.axo.emusic.viewModel.requiresFileAccess
 import dev.chrisbanes.haze.HazeInput
 import dev.chrisbanes.haze.blur.hazeBlur
 import dev.chrisbanes.haze.hazeSource
@@ -100,26 +100,26 @@ import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.getString
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.browser_login_busy
-import etune.composeapp.generated.resources.browser_login_description
-import etune.composeapp.generated.resources.browser_login_found
-import etune.composeapp.generated.resources.browser_login_full_disk_access
-import etune.composeapp.generated.resources.browser_login_importing
-import etune.composeapp.generated.resources.browser_login_key_unavailable
-import etune.composeapp.generated.resources.browser_login_missing
-import etune.composeapp.generated.resources.browser_login_permission
-import etune.composeapp.generated.resources.browser_login_open_settings
-import etune.composeapp.generated.resources.browser_login_refresh
-import etune.composeapp.generated.resources.browser_login_rejected
-import etune.composeapp.generated.resources.browser_login_unreadable
-import etune.composeapp.generated.resources.browser_login_unsupported
-import etune.composeapp.generated.resources.browser_login_youtube
-import etune.composeapp.generated.resources.spotify
-import etune.composeapp.generated.resources.loading
-import etune.composeapp.generated.resources.log_in
-import etune.composeapp.generated.resources.login_failed
-import etune.composeapp.generated.resources.login_success
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.browser_login_busy
+import com.axo.emusic.composeapp.generated.resources.browser_login_description
+import com.axo.emusic.composeapp.generated.resources.browser_login_found
+import com.axo.emusic.composeapp.generated.resources.browser_login_full_disk_access
+import com.axo.emusic.composeapp.generated.resources.browser_login_importing
+import com.axo.emusic.composeapp.generated.resources.browser_login_key_unavailable
+import com.axo.emusic.composeapp.generated.resources.browser_login_missing
+import com.axo.emusic.composeapp.generated.resources.browser_login_permission
+import com.axo.emusic.composeapp.generated.resources.browser_login_open_settings
+import com.axo.emusic.composeapp.generated.resources.browser_login_refresh
+import com.axo.emusic.composeapp.generated.resources.browser_login_rejected
+import com.axo.emusic.composeapp.generated.resources.browser_login_unreadable
+import com.axo.emusic.composeapp.generated.resources.browser_login_unsupported
+import com.axo.emusic.composeapp.generated.resources.browser_login_youtube
+import com.axo.emusic.composeapp.generated.resources.spotify
+import com.axo.emusic.composeapp.generated.resources.loading
+import com.axo.emusic.composeapp.generated.resources.log_in
+import com.axo.emusic.composeapp.generated.resources.login_failed
+import com.axo.emusic.composeapp.generated.resources.login_success
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -187,8 +187,8 @@ fun LoginScreen(
                 "LogInScreen",
                 "WebViewState: ${
                     when (it) {
-                        is com.axo.etune.expect.ui.WebViewState.Finished -> "Finished"
-                        is com.axo.etune.expect.ui.WebViewState.Loading -> "Loading ${it.progress}%"
+                        is com.axo.emusic.expect.ui.WebViewState.Finished -> "Finished"
+                        is com.axo.emusic.expect.ui.WebViewState.Loading -> "Loading ${it.progress}%"
                     }
                 }",
             )

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.other
+package com.axo.emusic.ui.screen.other
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.Crossfade
@@ -68,11 +68,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
-import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
-import com.axo.etune.expect.ui.VerticalScrollBar
-import com.axo.etune.extension.titleMarquee
-import com.axo.etune.ui.component.rememberHolderPainter
-import com.axo.etune.expect.ui.toImageBitmap
+import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
+import com.axo.emusic.expect.ui.VerticalScrollBar
+import com.axo.emusic.extension.titleMarquee
+import com.axo.emusic.ui.component.rememberHolderPainter
+import com.axo.emusic.expect.ui.toImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.unit.Dp
@@ -89,35 +89,35 @@ import com.kmpalette.rememberPaletteState
 import com.maxrave.domain.data.model.browse.album.Track
 import com.maxrave.domain.utils.toSongEntity
 import com.maxrave.domain.utils.toTrack
-import com.axo.etune.extension.angledGradientBackground
-import com.axo.etune.extension.artworkScrimBrush
-import com.axo.etune.extension.getColorFromPalette
-import com.axo.etune.extension.rememberPaletteColor
-import com.axo.etune.ui.component.CenterLoadingBox
-import com.axo.etune.ui.component.DescriptionView
-import com.axo.etune.ui.component.EndOfPage
-import com.axo.etune.ui.component.HeartCheckBox
-import com.axo.etune.ui.component.NowPlayingBottomSheet
-import com.axo.etune.ui.component.PodcastEpisodeFullWidthItem
-import com.axo.etune.ui.component.RippleIconButton
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.PlayCircle
-import com.axo.etune.ui.icon.Share
-import com.axo.etune.ui.icon.Shuffle
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.navigation.destination.list.ArtistDestination
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.PodcastUIEvent
-import com.axo.etune.viewModel.PodcastUIState
-import com.axo.etune.viewModel.PodcastViewModel
+import com.axo.emusic.extension.angledGradientBackground
+import com.axo.emusic.extension.artworkScrimBrush
+import com.axo.emusic.extension.getColorFromPalette
+import com.axo.emusic.extension.rememberPaletteColor
+import com.axo.emusic.ui.component.CenterLoadingBox
+import com.axo.emusic.ui.component.DescriptionView
+import com.axo.emusic.ui.component.EndOfPage
+import com.axo.emusic.ui.component.HeartCheckBox
+import com.axo.emusic.ui.component.NowPlayingBottomSheet
+import com.axo.emusic.ui.component.PodcastEpisodeFullWidthItem
+import com.axo.emusic.ui.component.RippleIconButton
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.PlayCircle
+import com.axo.emusic.ui.icon.Share
+import com.axo.emusic.ui.icon.Shuffle
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.navigation.destination.list.ArtistDestination
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.PodcastUIEvent
+import com.axo.emusic.viewModel.PodcastUIState
+import com.axo.emusic.viewModel.PodcastViewModel
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.album_length
-import etune.composeapp.generated.resources.no_description
-import etune.composeapp.generated.resources.podcasts
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.album_length
+import com.axo.emusic.composeapp.generated.resources.no_description
+import com.axo.emusic.composeapp.generated.resources.podcasts
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

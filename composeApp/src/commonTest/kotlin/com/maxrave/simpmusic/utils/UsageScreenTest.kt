@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.utils
+package com.axo.emusic.utils
 
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -26,9 +26,9 @@ import kotlin.test.assertNull
 class UsageScreenTest {
     @Test
     fun aDestinationCountsAsItsClassNameWithoutArguments() {
-        assertEquals("wrapped", usageScreenName("com.axo.etune.ui.navigation.destination.home.WrappedDestination"))
-        assertEquals("radio_builder", usageScreenName("com.axo.etune.ui.navigation.destination.home.RadioBuilderDestination"))
-        assertEquals("playlist", usageScreenName("com.axo.etune.ui.navigation.destination.list.PlaylistDestination/{playlistId}?isYourYouTubePlaylist={isYourYouTubePlaylist}"))
+        assertEquals("wrapped", usageScreenName("com.axo.emusic.ui.navigation.destination.home.WrappedDestination"))
+        assertEquals("radio_builder", usageScreenName("com.axo.emusic.ui.navigation.destination.home.RadioBuilderDestination"))
+        assertEquals("playlist", usageScreenName("com.axo.emusic.ui.navigation.destination.list.PlaylistDestination/{playlistId}?isYourYouTubePlaylist={isYourYouTubePlaylist}"))
         assertNull(usageScreenName(null))
     }
 

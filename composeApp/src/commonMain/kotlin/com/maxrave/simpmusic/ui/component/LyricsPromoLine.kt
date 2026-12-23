@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -48,19 +48,19 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
 import com.maxrave.domain.utils.Telemetry
-import com.axo.etune.expect.openUrl
-import com.axo.etune.expect.ui.PlatformBackdrop
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.icon.ArrowOutward
-import com.axo.etune.ui.icon.Close
-import com.axo.etune.ui.icon.MicOff
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.utils.LyricsPromo
-import com.axo.etune.utils.VersionManager
-import com.axo.etune.utils.lyricsPromo
-import com.axo.etune.utils.osRequirementOf
-import com.axo.etune.viewModel.SharedViewModel
+import com.axo.emusic.expect.openUrl
+import com.axo.emusic.expect.ui.PlatformBackdrop
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.icon.ArrowOutward
+import com.axo.emusic.ui.icon.Close
+import com.axo.emusic.ui.icon.MicOff
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.utils.LyricsPromo
+import com.axo.emusic.utils.VersionManager
+import com.axo.emusic.utils.lyricsPromo
+import com.axo.emusic.utils.osRequirementOf
+import com.axo.emusic.viewModel.SharedViewModel
 import kotlinx.coroutines.flow.first
 import org.koin.compose.koinInject
 

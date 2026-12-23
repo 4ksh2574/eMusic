@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 internal actual fun Throwable.browserLoginSite(): String {
     val site = stackTrace.firstOrNull { it.className.startsWith("com.maxrave.data.browserlogin.") }

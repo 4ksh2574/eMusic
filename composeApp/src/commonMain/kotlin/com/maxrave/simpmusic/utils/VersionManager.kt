@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.utils
+package com.axo.emusic.utils
 
-import com.axo.etune.BuildKonfig
+import com.axo.emusic.BuildKonfig
 
 object VersionManager {
     private var versionName: String? = null

@@ -17,12 +17,12 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavController
-import com.axo.etune.expect.ui.PlatformBackdrop
-import com.axo.etune.viewModel.SharedViewModel
+import com.axo.emusic.expect.ui.PlatformBackdrop
+import com.axo.emusic.viewModel.SharedViewModel
 import kotlin.reflect.KClass
 
 @Composable

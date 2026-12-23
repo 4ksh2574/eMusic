@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.tween
@@ -84,19 +84,19 @@ import coil3.request.crossfade
 import coil3.toBitmap
 import com.kmpalette.rememberPaletteState
 import com.maxrave.logger.Logger
-import com.axo.etune.expect.ui.toImageBitmap
-import com.axo.etune.extension.getColorFromPalette
-import com.axo.etune.extension.getScreenSizeInfo
-import com.axo.etune.extension.rgbFactor
-import com.axo.etune.extension.smoothScrimBrush
-import com.axo.etune.extension.toSquareThumbnailUrl
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.scaledSp
+import com.axo.emusic.expect.ui.toImageBitmap
+import com.axo.emusic.extension.getColorFromPalette
+import com.axo.emusic.extension.getScreenSizeInfo
+import com.axo.emusic.extension.rgbFactor
+import com.axo.emusic.extension.smoothScrimBrush
+import com.axo.emusic.extension.toSquareThumbnailUrl
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.scaledSp
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.distinctUntilChanged
 import org.jetbrains.compose.resources.painterResource
-import etune.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.Res
 
 private val paddingMedium = 0.dp
 

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.service.backup
+package com.axo.emusic.service.backup
 
 import android.content.ContentValues
 import android.content.Context

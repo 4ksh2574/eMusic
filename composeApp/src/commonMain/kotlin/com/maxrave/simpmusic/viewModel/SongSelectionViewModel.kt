@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.domain.data.entities.DownloadState
@@ -28,26 +28,26 @@ import com.maxrave.domain.repository.LocalPlaylistRepository
 import com.maxrave.domain.repository.SongRepository
 import com.maxrave.domain.utils.collectResource
 import com.maxrave.domain.utils.toTrack
-import com.axo.etune.viewModel.base.BaseViewModel
+import com.axo.emusic.viewModel.base.BaseViewModel
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.firstOrNull
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import org.koin.core.component.inject
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.added_to_playlist
-import etune.composeapp.generated.resources.added_to_queue
-import etune.composeapp.generated.resources.delete_song_from_playlist
-import etune.composeapp.generated.resources.downloading
-import etune.composeapp.generated.resources.error
-import etune.composeapp.generated.resources.error_occurred
-import etune.composeapp.generated.resources.play_next
-import etune.composeapp.generated.resources.removed_from_YouTube_playlist
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.added_to_playlist
+import com.axo.emusic.composeapp.generated.resources.added_to_queue
+import com.axo.emusic.composeapp.generated.resources.delete_song_from_playlist
+import com.axo.emusic.composeapp.generated.resources.downloading
+import com.axo.emusic.composeapp.generated.resources.error
+import com.axo.emusic.composeapp.generated.resources.error_occurred
+import com.axo.emusic.composeapp.generated.resources.play_next
+import com.axo.emusic.composeapp.generated.resources.removed_from_YouTube_playlist
 
 /**
  * Runs the bulk actions offered by
- * [com.axo.etune.ui.component.selection.SelectedSongsBottomSheet].
+ * [com.axo.emusic.ui.component.selection.SelectedSongsBottomSheet].
  *
  * Shared by every screen that offers multi-selection: the actions only ever need videoIds, so
  * they do not depend on which screen the selection was made on. The one exception is removing

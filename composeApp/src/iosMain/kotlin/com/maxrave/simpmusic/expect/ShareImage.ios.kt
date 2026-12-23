@@ -18,7 +18,7 @@
  */
 
 @file:OptIn(kotlinx.cinterop.ExperimentalForeignApi::class)
-package com.axo.etune.expect
+package com.axo.emusic.expect
 
 import com.maxrave.data.io.fileSystem
 import kotlinx.cinterop.*

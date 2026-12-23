@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.player
+package com.axo.emusic.ui.screen.player
 
 import android.content.pm.ActivityInfo
 import android.content.res.Configuration
@@ -33,7 +33,7 @@ import androidx.compose.ui.platform.LocalResources
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
-import com.axo.etune.extension.findActivity
+import com.axo.emusic.extension.findActivity
 
 @Composable
 actual fun FullScreenRotationImmersive(

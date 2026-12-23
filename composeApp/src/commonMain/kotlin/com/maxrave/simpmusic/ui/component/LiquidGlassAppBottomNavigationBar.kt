@@ -17,31 +17,31 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.material3.Icon
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavController
-import com.axo.etune.expect.ui.PlatformBackdrop
-import com.axo.etune.ui.icon.AutoGraph
-import com.axo.etune.ui.icon.Home
-import com.axo.etune.ui.icon.LibraryMusic
-import com.axo.etune.ui.icon.Search
-import com.axo.etune.ui.icon.Sensors
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.navigation.destination.home.AnalyticsDestination
-import com.axo.etune.ui.navigation.destination.home.HomeDestination
-import com.axo.etune.ui.navigation.destination.library.LibraryDestination
-import com.axo.etune.ui.navigation.destination.library.MixForYouDestination
-import com.axo.etune.ui.navigation.destination.search.SearchDestination
-import com.axo.etune.viewModel.SharedViewModel
+import com.axo.emusic.expect.ui.PlatformBackdrop
+import com.axo.emusic.ui.icon.AutoGraph
+import com.axo.emusic.ui.icon.Home
+import com.axo.emusic.ui.icon.LibraryMusic
+import com.axo.emusic.ui.icon.Search
+import com.axo.emusic.ui.icon.Sensors
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.navigation.destination.home.AnalyticsDestination
+import com.axo.emusic.ui.navigation.destination.home.HomeDestination
+import com.axo.emusic.ui.navigation.destination.library.LibraryDestination
+import com.axo.emusic.ui.navigation.destination.library.MixForYouDestination
+import com.axo.emusic.ui.navigation.destination.search.SearchDestination
+import com.axo.emusic.viewModel.SharedViewModel
 import org.jetbrains.compose.resources.StringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.analytics
-import etune.composeapp.generated.resources.home
-import etune.composeapp.generated.resources.library
-import etune.composeapp.generated.resources.mix
-import etune.composeapp.generated.resources.search
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.analytics
+import com.axo.emusic.composeapp.generated.resources.home
+import com.axo.emusic.composeapp.generated.resources.library
+import com.axo.emusic.composeapp.generated.resources.mix
+import com.axo.emusic.composeapp.generated.resources.search
 import kotlin.reflect.KClass
 
 @Composable

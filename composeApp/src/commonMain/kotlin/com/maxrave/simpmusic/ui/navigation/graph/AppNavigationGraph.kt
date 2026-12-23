@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.navigation.graph
+package com.axo.emusic.ui.navigation.graph
 
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -37,23 +37,23 @@ import androidx.navigation.NavGraphBuilder
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
-import com.axo.etune.Platform
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.navigation.destination.home.AnalyticsDestination
-import com.axo.etune.ui.navigation.destination.home.HomeDestination
-import com.axo.etune.ui.navigation.destination.home.WrappedDestination
-import com.axo.etune.ui.theme.ForceDarkContent
-import com.axo.etune.ui.navigation.destination.library.LibraryDestination
-import com.axo.etune.ui.navigation.destination.library.MixForYouDestination
-import com.axo.etune.ui.navigation.destination.player.FullscreenDestination
-import com.axo.etune.ui.navigation.destination.search.SearchDestination
-import com.axo.etune.ui.screen.home.HomeScreen
-import com.axo.etune.ui.screen.home.analytics.AnalyticsScreen
-import com.axo.etune.ui.screen.home.wrapped.WrappedScreen
-import com.axo.etune.ui.screen.library.LibraryScreen
-import com.axo.etune.ui.screen.library.MixForYouScreen
-import com.axo.etune.ui.screen.other.SearchScreen
-import com.axo.etune.ui.screen.player.FullscreenPlayer
+import com.axo.emusic.Platform
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.navigation.destination.home.AnalyticsDestination
+import com.axo.emusic.ui.navigation.destination.home.HomeDestination
+import com.axo.emusic.ui.navigation.destination.home.WrappedDestination
+import com.axo.emusic.ui.theme.ForceDarkContent
+import com.axo.emusic.ui.navigation.destination.library.LibraryDestination
+import com.axo.emusic.ui.navigation.destination.library.MixForYouDestination
+import com.axo.emusic.ui.navigation.destination.player.FullscreenDestination
+import com.axo.emusic.ui.navigation.destination.search.SearchDestination
+import com.axo.emusic.ui.screen.home.HomeScreen
+import com.axo.emusic.ui.screen.home.analytics.AnalyticsScreen
+import com.axo.emusic.ui.screen.home.wrapped.WrappedScreen
+import com.axo.emusic.ui.screen.library.LibraryScreen
+import com.axo.emusic.ui.screen.library.MixForYouScreen
+import com.axo.emusic.ui.screen.other.SearchScreen
+import com.axo.emusic.ui.screen.player.FullscreenPlayer
 
 internal inline fun <reified T : Any> NavGraphBuilder.screen(
     crossinline content: @Composable (NavBackStackEntry) -> Unit,

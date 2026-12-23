@@ -34,8 +34,8 @@ object Config {
      */
     val OFFICIAL_PACKAGE_NAMES =
         setOf(
-            "com.axo.etune",
-            "com.axo.etune.dev",
+            "com.axo.emusic",
+            "com.axo.emusic.dev",
             "com.spotify.music",
         )
 

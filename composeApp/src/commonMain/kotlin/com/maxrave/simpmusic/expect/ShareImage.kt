@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect
+package com.axo.emusic.expect
 
 /**
  * Writes [bytes] somewhere the user can find it later: the system gallery on Android, the

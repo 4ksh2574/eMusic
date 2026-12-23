@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -66,35 +66,35 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import com.maxrave.domain.data.model.metadata.Lyrics
-import com.axo.etune.ui.icon.Check
-import com.axo.etune.ui.icon.Close
-import com.axo.etune.ui.icon.Error
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.SheetTheme
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.utils.UserLrcMark
-import com.axo.etune.utils.UserLrcProblem
-import com.axo.etune.utils.checkUserLrc
+import com.axo.emusic.ui.icon.Check
+import com.axo.emusic.ui.icon.Close
+import com.axo.emusic.ui.icon.Error
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.SheetTheme
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.utils.UserLrcMark
+import com.axo.emusic.utils.UserLrcProblem
+import com.axo.emusic.utils.checkUserLrc
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.pluralStringResource
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.add_lyrics
-import etune.composeapp.generated.resources.add_lyrics_bad_offset
-import etune.composeapp.generated.resources.add_lyrics_bad_time
-import etune.composeapp.generated.resources.add_lyrics_bad_word_time
-import etune.composeapp.generated.resources.add_lyrics_hint
-import etune.composeapp.generated.resources.add_lyrics_line
-import etune.composeapp.generated.resources.add_lyrics_lines
-import etune.composeapp.generated.resources.add_lyrics_no_time
-import etune.composeapp.generated.resources.add_lyrics_no_timed_lines
-import etune.composeapp.generated.resources.add_lyrics_placeholder
-import etune.composeapp.generated.resources.add_lyrics_problems
-import etune.composeapp.generated.resources.add_lyrics_repeated_word_line
-import etune.composeapp.generated.resources.add_lyrics_word_time_backwards
-import etune.composeapp.generated.resources.line_synced
-import etune.composeapp.generated.resources.rich_synced
-import etune.composeapp.generated.resources.save
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.add_lyrics
+import com.axo.emusic.composeapp.generated.resources.add_lyrics_bad_offset
+import com.axo.emusic.composeapp.generated.resources.add_lyrics_bad_time
+import com.axo.emusic.composeapp.generated.resources.add_lyrics_bad_word_time
+import com.axo.emusic.composeapp.generated.resources.add_lyrics_hint
+import com.axo.emusic.composeapp.generated.resources.add_lyrics_line
+import com.axo.emusic.composeapp.generated.resources.add_lyrics_lines
+import com.axo.emusic.composeapp.generated.resources.add_lyrics_no_time
+import com.axo.emusic.composeapp.generated.resources.add_lyrics_no_timed_lines
+import com.axo.emusic.composeapp.generated.resources.add_lyrics_placeholder
+import com.axo.emusic.composeapp.generated.resources.add_lyrics_problems
+import com.axo.emusic.composeapp.generated.resources.add_lyrics_repeated_word_line
+import com.axo.emusic.composeapp.generated.resources.add_lyrics_word_time_backwards
+import com.axo.emusic.composeapp.generated.resources.line_synced
+import com.axo.emusic.composeapp.generated.resources.rich_synced
+import com.axo.emusic.composeapp.generated.resources.save
 
 /**
  * Lyrics typed or pasted by hand for a song no provider has lyrics for: plain LRC, or eLRC timed

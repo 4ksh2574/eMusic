@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune
+package com.axo.emusic
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -57,21 +57,21 @@ import com.maxrave.domain.notification.DesktopNotificationManager
 import com.maxrave.domain.repository.LibrarySyncHostRepository
 import com.maxrave.data.io.getHomeFolderPath
 import com.maxrave.logger.Logger
-import com.axo.etune.di.viewModelModule
-import com.axo.etune.expect.DesktopFullscreen
-import com.axo.etune.expect.ui.LibrarySyncLoginPrompt
-import com.axo.etune.ui.component.MacAppearance
-import com.axo.etune.ui.mini_player.MiniPlayerManager
-import com.axo.etune.ui.mini_player.MiniPlayerWindow
-import com.axo.etune.ui.theme.isDarkTheme
-import com.axo.etune.utils.ComposeResUtils
-import com.axo.etune.utils.NetworkFirstInterceptor
-import com.axo.etune.utils.VersionManager
+import com.axo.emusic.di.viewModelModule
+import com.axo.emusic.expect.DesktopFullscreen
+import com.axo.emusic.expect.ui.LibrarySyncLoginPrompt
+import com.axo.emusic.ui.component.MacAppearance
+import com.axo.emusic.ui.mini_player.MiniPlayerManager
+import com.axo.emusic.ui.mini_player.MiniPlayerWindow
+import com.axo.emusic.ui.theme.isDarkTheme
+import com.axo.emusic.utils.ComposeResUtils
+import com.axo.emusic.utils.NetworkFirstInterceptor
+import com.axo.emusic.utils.VersionManager
 import com.maxrave.domain.utils.Telemetry
 import com.maxrave.domain.utils.TelemetrySink
 import io.sentry.metrics.SentryMetricsParameters
-import com.axo.etune.viewModel.SharedViewModel
-import com.axo.etune.viewModel.changeLanguageNative
+import com.axo.emusic.viewModel.SharedViewModel
+import com.axo.emusic.viewModel.changeLanguageNative
 import dev.nucleusframework.composenativetray.tray.api.Tray
 import dev.nucleusframework.core.runtime.SingleInstanceManager
 import io.sentry.ScopeCallback
@@ -103,15 +103,15 @@ import org.koin.java.KoinJavaComponent.inject
 import org.koin.mp.KoinPlatform.getKoin
 import org.simpmusic.discord.configDiscord
 import org.simpmusic.lastfm.configLastfm
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.app_name
-import etune.composeapp.generated.resources.circle_app_icon
-import etune.composeapp.generated.resources.close_miniplayer
-import etune.composeapp.generated.resources.explicit_content_blocked
-import etune.composeapp.generated.resources.open_app
-import etune.composeapp.generated.resources.open_miniplayer
-import etune.composeapp.generated.resources.quit_app
-import etune.composeapp.generated.resources.time_out_check_internet_connection_or_change_piped_instance_in_settings
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.app_name
+import com.axo.emusic.composeapp.generated.resources.circle_app_icon
+import com.axo.emusic.composeapp.generated.resources.close_miniplayer
+import com.axo.emusic.composeapp.generated.resources.explicit_content_blocked
+import com.axo.emusic.composeapp.generated.resources.open_app
+import com.axo.emusic.composeapp.generated.resources.open_miniplayer
+import com.axo.emusic.composeapp.generated.resources.quit_app
+import com.axo.emusic.composeapp.generated.resources.time_out_check_internet_connection_or_change_piped_instance_in_settings
 import java.awt.Canvas
 import java.awt.Container
 import java.awt.event.ComponentAdapter
@@ -265,7 +265,7 @@ fun runDesktopApp(args: Array<String> = emptyArray()) {
     startKoin {
         loadAllModules(
             AppIdentity(
-                applicationId = "com.axo.etune",
+                applicationId = "com.axo.emusic",
                 versionName = BuildKonfig.versionName,
                 platform = "${System.getProperty("os.name")} ${System.getProperty("os.version")}",
                 // Set by desktopApp's JavaExec tasks (run, hotRunJvm); a packaged install never has it.

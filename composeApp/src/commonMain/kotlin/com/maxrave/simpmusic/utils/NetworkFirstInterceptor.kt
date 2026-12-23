@@ -17,10 +17,10 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.utils
+package com.axo.emusic.utils
 
-import com.axo.etune.extension.currentTimeMillisNow
-import com.axo.etune.extension.randomUuidString
+import com.axo.emusic.extension.currentTimeMillisNow
+import com.axo.emusic.extension.randomUuidString
 import coil3.ImageLoader
 import coil3.annotation.InternalCoilApi
 import coil3.disk.DiskCache

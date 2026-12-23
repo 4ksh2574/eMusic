@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.material3.AlertDialog
@@ -36,12 +36,12 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.withLink
 import androidx.compose.ui.window.DialogProperties
-import com.axo.etune.expect.openUrl
-import com.axo.etune.ui.theme.seed
-import com.axo.etune.ui.theme.typo
+import com.axo.emusic.expect.openUrl
+import com.axo.emusic.ui.theme.seed
+import com.axo.emusic.ui.theme.typo
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.*
+import com.axo.emusic.composeapp.generated.resources.*
 
 @Composable
 @ExperimentalMaterial3Api

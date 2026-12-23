@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -34,8 +34,8 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.maxrave.domain.repository.ListenTogetherRepository
-import com.axo.etune.ui.icon.Groups
-import com.axo.etune.ui.icon.SimpIcons
+import com.axo.emusic.ui.icon.Groups
+import com.axo.emusic.ui.icon.SimpIcons
 import org.koin.compose.koinInject
 
 /**

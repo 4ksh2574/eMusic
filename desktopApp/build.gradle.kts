@@ -15,7 +15,7 @@ import java.time.Instant
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 
-// desktopApp — JVM application module for eTune Desktop.
+// desktopApp — JVM application module for eMusic Desktop.
 //
 // Per JetBrains 2026 KMP guidance (AGP 9 + new default structure), the
 // platform-app entry points live in dedicated modules separate from the
@@ -132,7 +132,7 @@ dependencies {
     windowsAmd64(libs.compose.windows.x64)
 }
 
-// Append eTune-specific keys to Conveyor's generated config file and
+// Append eMusic-specific keys to Conveyor's generated config file and
 // — crucially — replace the auto-detected `app.inputs` classpath with
 // ProGuard's shrunk jar directory so the packaged AppImage carries
 // obfuscated + size-reduced bytecode instead of raw Gradle output.
@@ -143,9 +143,9 @@ tasks.named<hydraulic.conveyor.gradle.WriteConveyorConfigTask>("writeConveyorCon
     doLast {
         destination.get().asFile.appendText(
             """
-            |app.fsname = etune
-            |app.display-name = eTune
-            |app.rdns-name = com.axo.etune
+            |app.fsname = emusic
+            |app.display-name = eMusic
+            |app.rdns-name = com.axo.emusic
             |
             |// Override the Gradle-detected classpath with the ProGuard'd
             |// jar directory. Conveyor expands a directory entry to every
@@ -270,7 +270,7 @@ tasks.withType<AbstractProguardTask>().configureEach {
 
 compose.desktop {
     application {
-        mainClass = "com.axo.etune.MainKt"
+        mainClass = "com.axo.emusic.MainKt"
         jvmArgs += "--add-opens=java.base/java.nio=ALL-UNNAMED"
 
         nativeDistributions {
@@ -290,7 +290,7 @@ compose.desktop {
             }
             targetFormats(*listTarget.toTypedArray())
             modules("jdk.unsupported")
-            packageName = "eTune"
+            packageName = "eMusic"
             macOS {
                 val formatedDate =
                     Instant.now().let {
@@ -318,10 +318,10 @@ compose.desktop {
                             <key>CFBundleTypeRole</key>
                             <string>Viewer</string>
                             <key>CFBundleURLName</key>
-                            <string>com.axo.etune.deeplink</string>
+                            <string>com.axo.emusic.deeplink</string>
                             <key>CFBundleURLSchemes</key>
                             <array>
-                                <string>etune</string>
+                                <string>emusic</string>
                             </array>
                         </dict>
                     </array>
@@ -377,7 +377,7 @@ afterEvaluate {
         jvmArgs("-XX:ErrorFile=${rootProject.layout.buildDirectory.get().asFile}/hs_err_pid%p.log")
 
         // Marks a dev run, so the app reads remote-config-dev.json instead of the one real users get.
-        systemProperty("etune.dev", "true")
+        systemProperty("emusic.dev", "true")
 
         // Skiko's frame counter: prints "[timestamp] FPS avg (min-max)" to the console every 2 s.
         // Temporary, to measure what liquid glass costs per frame on Desktop.
@@ -422,7 +422,7 @@ afterEvaluate {
             jvmArgs("--add-opens", "java.desktop/sun.lwawt.macosx=ALL-UNNAMED")
         }
 
-        // forceLinuxWmClass() in Main.kt needs this to rename the window "eTune"; without it
+        // forceLinuxWmClass() in Main.kt needs this to rename the window "eMusic"; without it
         // the dock falls back to the class name. Packaged builds get it from conveyor.conf.
         if (System.getProperty("os.name").contains("Linux")) {
             jvmArgs("--add-opens", "java.desktop/sun.awt.X11=ALL-UNNAMED")
@@ -474,7 +474,7 @@ tasks.register("packageConveyorAppImage") {
     )
 
     doLast {
-        val appName = "eTune"
+        val appName = "eMusic"
         val conveyorOutput = rootDir.resolve("output")
         if (!conveyorOutput.exists()) {
             throw GradleException(
@@ -519,7 +519,7 @@ tasks.register("packageConveyorAppImage") {
 
         // Ensure top-level PNG icon expected by appimagetool exists.
         val iconSrc = rootDir.resolve("composeApp/icon/circle_app_icon.png")
-        val iconDst = appDir.resolve("etune.png")
+        val iconDst = appDir.resolve("emusic.png")
         if (!iconDst.exists() && iconSrc.exists()) {
             FileUtils.copyFile(iconSrc, iconDst)
         }
@@ -527,7 +527,7 @@ tasks.register("packageConveyorAppImage") {
         val versionName =
             libs.versions.version.name
                 .get()
-        val desktopFile = appDir.resolve("etune.desktop")
+        val desktopFile = appDir.resolve("emusic.desktop")
         // This file, not Conveyor's, is what actually reaches the user: AppRun installs it into
         // ~/.local/share/applications and runs update-desktop-database. So every scheme listed in
         // `app.url-schemes` in conveyor.conf has to be repeated here as an x-scheme-handler MIME
@@ -538,14 +538,14 @@ tasks.register("packageConveyorAppImage") {
             """[Desktop Entry]
             |Type=Application
             |Version=1.0
-            |Name=eTune
-            |Comment=eTune v$versionName - FOSS YouTube Music Client
-            |Exec=bin/etune %u
-            |Icon=etune
+            |Name=eMusic
+            |Comment=eMusic v$versionName - FOSS YouTube Music Client
+            |Exec=bin/emusic %u
+            |Icon=emusic
             |Terminal=false
             |Categories=Audio;AudioVideo;
-            |StartupWMClass=eTune
-            |MimeType=x-scheme-handler/etune;x-scheme-handler/wordbyword;
+            |StartupWMClass=eMusic
+            |MimeType=x-scheme-handler/emusic;x-scheme-handler/wordbyword;
             |
             """.trimMargin(),
         )
@@ -559,9 +559,9 @@ tasks.register("packageConveyorAppImage") {
             |
             |# Install icon into XDG dirs so GNOME/KDE pick it up the first time.
             |ICON_DIR="${'$'}HOME/.local/share/icons/hicolor/256x256/apps"
-            |if [ ! -f "${'$'}ICON_DIR/etune.png" ] || [ "${'$'}HERE/etune.png" -nt "${'$'}ICON_DIR/etune.png" ]; then
+            |if [ ! -f "${'$'}ICON_DIR/emusic.png" ] || [ "${'$'}HERE/emusic.png" -nt "${'$'}ICON_DIR/emusic.png" ]; then
             |    mkdir -p "${'$'}ICON_DIR"
-            |    cp "${'$'}HERE/etune.png" "${'$'}ICON_DIR/etune.png"
+            |    cp "${'$'}HERE/emusic.png" "${'$'}ICON_DIR/emusic.png"
             |    gtk-update-icon-cache -f -t "${'$'}HOME/.local/share/icons/hicolor" 2>/dev/null || true
             |fi
             |
@@ -569,13 +569,13 @@ tasks.register("packageConveyorAppImage") {
             |DESKTOP_DIR="${'$'}HOME/.local/share/applications"
             |mkdir -p "${'$'}DESKTOP_DIR"
             |APPIMAGE_PATH="${'$'}{APPIMAGE:-${'$'}SELF}"
-            |sed "s|Exec=bin/etune|Exec=${'$'}APPIMAGE_PATH|" "${'$'}HERE/etune.desktop" > "${'$'}DESKTOP_DIR/com-maxrave-etune-MainKt.desktop"
+            |sed "s|Exec=bin/emusic|Exec=${'$'}APPIMAGE_PATH|" "${'$'}HERE/emusic.desktop" > "${'$'}DESKTOP_DIR/com-maxrave-emusic-MainKt.desktop"
             |update-desktop-database "${'$'}DESKTOP_DIR" 2>/dev/null || true
             |# Make this entry, which now points at this AppImage, the one that opens our links. With
             |# several versions integrated (AppImageLauncher writes an entry per AppImage, each claiming
             |# the schemes), xdg-open took the first entry by name, an old version: it lost the Discord
             |# and Last.fm callbacks, since it hands links to the running app the old way (#2894).
-            |xdg-mime default com-maxrave-etune-MainKt.desktop x-scheme-handler/etune x-scheme-handler/wordbyword 2>/dev/null || true
+            |xdg-mime default com-maxrave-emusic-MainKt.desktop x-scheme-handler/emusic x-scheme-handler/wordbyword 2>/dev/null || true
             |
             |# Cap glibc's per-thread malloc arenas.
             |#
@@ -591,14 +591,14 @@ tasks.register("packageConveyorAppImage") {
             |export MALLOC_ARENA_MAX=2
             |
             |cd "${'$'}HERE"
-            |exec bin/etune "${'$'}@"
+            |exec bin/emusic "${'$'}@"
             |
             """.trimMargin(),
         )
         appRun.setExecutable(true, false)
 
-        // Conveyor's launcher lives at output/bin/etune (lowercase).
-        val appExecutable = appDir.resolve("bin/etune")
+        // Conveyor's launcher lives at output/bin/emusic (lowercase).
+        val appExecutable = appDir.resolve("bin/emusic")
         if (appExecutable.exists() && !appExecutable.canExecute()) {
             appExecutable.setExecutable(true)
         }
@@ -626,7 +626,7 @@ tasks.register("packageConveyorAppImage") {
 // Single command for users: `./gradlew :desktopApp:buildLinuxAppImage --no-configuration-cache`
 tasks.register("buildLinuxAppImage") {
     group = "distribution"
-    description = "Full eTune Desktop Linux AppImage build pipeline (mpvSetupAll → conveyor → AppImage)."
+    description = "Full eMusic Desktop Linux AppImage build pipeline (mpvSetupAll → conveyor → AppImage)."
     dependsOn(conveyorMakeLinuxApp)
     finalizedBy("packageConveyorAppImage")
 }
@@ -670,13 +670,13 @@ val conveyorMakeMacZipAarch64 =
 
 tasks.register("buildMacZipAmd64") {
     group = "distribution"
-    description = "Full eTune Desktop macOS Intel .zip pipeline (mpvSetupAll → conveyor)."
+    description = "Full eMusic Desktop macOS Intel .zip pipeline (mpvSetupAll → conveyor)."
     dependsOn(conveyorMakeMacZipAmd64)
 }
 
 tasks.register("buildMacZipAarch64") {
     group = "distribution"
-    description = "Full eTune Desktop macOS Apple Silicon .zip pipeline (mpvSetupAll → conveyor)."
+    description = "Full eMusic Desktop macOS Apple Silicon .zip pipeline (mpvSetupAll → conveyor)."
     dependsOn(conveyorMakeMacZipAarch64)
 }
 
@@ -702,7 +702,7 @@ val conveyorMakeWindowsMsix =
 
 tasks.register("buildWindowsMsix") {
     group = "distribution"
-    description = "Full eTune Desktop Windows .msix pipeline (mpvSetupAll → conveyor)."
+    description = "Full eMusic Desktop Windows .msix pipeline (mpvSetupAll → conveyor)."
     dependsOn(conveyorMakeWindowsMsix)
 }
 

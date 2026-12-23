@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 import androidx.compose.foundation.MarqueeAnimationMode
 import androidx.compose.foundation.background
@@ -48,10 +48,10 @@ import coil3.compose.LocalPlatformContext
 import coil3.request.CachePolicy
 import coil3.request.ImageRequest
 import coil3.request.crossfade
-import com.axo.etune.extension.artworkScrimBrush
-import com.axo.etune.extension.titleMarquee
-import com.axo.etune.ui.theme.ArtworkShape
-import com.axo.etune.ui.theme.typo
+import com.axo.emusic.extension.artworkScrimBrush
+import com.axo.emusic.extension.titleMarquee
+import com.axo.emusic.ui.theme.ArtworkShape
+import com.axo.emusic.ui.theme.typo
 
 /**
  * The top five, as one mosaic rather than a row of equal cards.

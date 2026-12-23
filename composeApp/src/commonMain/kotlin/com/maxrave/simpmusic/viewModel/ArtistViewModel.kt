@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.viewModel
+package com.axo.emusic.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.common.Config
@@ -48,23 +48,23 @@ import com.maxrave.domain.repository.ArtistRepository
 import com.maxrave.domain.repository.LyricsCanvasRepository
 import com.maxrave.domain.repository.SongRepository
 import com.maxrave.domain.utils.Resource
-import com.axo.etune.extension.toArtistScreenData
-import com.axo.etune.viewModel.ArtistScreenState.Error
-import com.axo.etune.viewModel.ArtistScreenState.Loading
-import com.axo.etune.viewModel.ArtistScreenState.Success
-import com.axo.etune.viewModel.base.BaseViewModel
+import com.axo.emusic.extension.toArtistScreenData
+import com.axo.emusic.viewModel.ArtistScreenState.Error
+import com.axo.emusic.viewModel.ArtistScreenState.Loading
+import com.axo.emusic.viewModel.ArtistScreenState.Success
+import com.axo.emusic.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.radio
-import etune.composeapp.generated.resources.shuffle
-import etune.composeapp.generated.resources.sync_follow_failed
-import etune.composeapp.generated.resources.subscribed_on_youtube
-import etune.composeapp.generated.resources.unsubscribed_on_youtube
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.radio
+import com.axo.emusic.composeapp.generated.resources.shuffle
+import com.axo.emusic.composeapp.generated.resources.sync_follow_failed
+import com.axo.emusic.composeapp.generated.resources.subscribed_on_youtube
+import com.axo.emusic.composeapp.generated.resources.unsubscribed_on_youtube
 import org.jetbrains.compose.resources.getString
 
 class ArtistViewModel(

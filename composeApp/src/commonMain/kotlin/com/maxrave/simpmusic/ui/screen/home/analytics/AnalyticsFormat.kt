@@ -17,10 +17,10 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home.analytics
+package com.axo.emusic.ui.screen.home.analytics
 
 import androidx.compose.runtime.Composable
-import com.axo.etune.viewModel.AnalyticsUiState
+import com.axo.emusic.viewModel.AnalyticsUiState
 import kotlinx.datetime.DayOfWeek
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.LocalDateTime
@@ -28,45 +28,45 @@ import kotlinx.datetime.Month
 import kotlinx.datetime.number
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.stringResource
-import com.axo.emusic.composeapp.generated.resources.Res
-import com.axo.emusic.composeapp.generated.resources.last_30_days
-import com.axo.emusic.composeapp.generated.resources.last_7_days
-import com.axo.emusic.composeapp.generated.resources.last_90_days
-import com.axo.emusic.composeapp.generated.resources.listening_time_hours_minutes
-import com.axo.emusic.composeapp.generated.resources.listening_time_minutes
-import com.axo.emusic.composeapp.generated.resources.listening_time_seconds
-import com.axo.emusic.composeapp.generated.resources.month_full_apr
-import com.axo.emusic.composeapp.generated.resources.month_full_aug
-import com.axo.emusic.composeapp.generated.resources.month_full_dec
-import com.axo.emusic.composeapp.generated.resources.month_full_feb
-import com.axo.emusic.composeapp.generated.resources.month_full_jan
-import com.axo.emusic.composeapp.generated.resources.month_full_jul
-import com.axo.emusic.composeapp.generated.resources.month_full_jun
-import com.axo.emusic.composeapp.generated.resources.month_full_mar
-import com.axo.emusic.composeapp.generated.resources.month_full_may
-import com.axo.emusic.composeapp.generated.resources.month_full_nov
-import com.axo.emusic.composeapp.generated.resources.month_full_oct
-import com.axo.emusic.composeapp.generated.resources.month_full_sep
-import com.axo.emusic.composeapp.generated.resources.month_short_apr
-import com.axo.emusic.composeapp.generated.resources.month_short_aug
-import com.axo.emusic.composeapp.generated.resources.month_short_dec
-import com.axo.emusic.composeapp.generated.resources.month_short_feb
-import com.axo.emusic.composeapp.generated.resources.month_short_jan
-import com.axo.emusic.composeapp.generated.resources.month_short_jul
-import com.axo.emusic.composeapp.generated.resources.month_short_jun
-import com.axo.emusic.composeapp.generated.resources.month_short_mar
-import com.axo.emusic.composeapp.generated.resources.month_short_may
-import com.axo.emusic.composeapp.generated.resources.month_short_nov
-import com.axo.emusic.composeapp.generated.resources.month_short_oct
-import com.axo.emusic.composeapp.generated.resources.month_short_sep
-import com.axo.emusic.composeapp.generated.resources.this_year
-import com.axo.emusic.composeapp.generated.resources.weekday_friday
-import com.axo.emusic.composeapp.generated.resources.weekday_monday
-import com.axo.emusic.composeapp.generated.resources.weekday_saturday
-import com.axo.emusic.composeapp.generated.resources.weekday_sunday
-import com.axo.emusic.composeapp.generated.resources.weekday_thursday
-import com.axo.emusic.composeapp.generated.resources.weekday_tuesday
-import com.axo.emusic.composeapp.generated.resources.weekday_wednesday
+import com.axo.com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.com.axo.emusic.composeapp.generated.resources.last_30_days
+import com.axo.com.axo.emusic.composeapp.generated.resources.last_7_days
+import com.axo.com.axo.emusic.composeapp.generated.resources.last_90_days
+import com.axo.com.axo.emusic.composeapp.generated.resources.listening_time_hours_minutes
+import com.axo.com.axo.emusic.composeapp.generated.resources.listening_time_minutes
+import com.axo.com.axo.emusic.composeapp.generated.resources.listening_time_seconds
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_full_apr
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_full_aug
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_full_dec
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_full_feb
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_full_jan
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_full_jul
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_full_jun
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_full_mar
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_full_may
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_full_nov
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_full_oct
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_full_sep
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_short_apr
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_short_aug
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_short_dec
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_short_feb
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_short_jan
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_short_jul
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_short_jun
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_short_mar
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_short_may
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_short_nov
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_short_oct
+import com.axo.com.axo.emusic.composeapp.generated.resources.month_short_sep
+import com.axo.com.axo.emusic.composeapp.generated.resources.this_year
+import com.axo.com.axo.emusic.composeapp.generated.resources.weekday_friday
+import com.axo.com.axo.emusic.composeapp.generated.resources.weekday_monday
+import com.axo.com.axo.emusic.composeapp.generated.resources.weekday_saturday
+import com.axo.com.axo.emusic.composeapp.generated.resources.weekday_sunday
+import com.axo.com.axo.emusic.composeapp.generated.resources.weekday_thursday
+import com.axo.com.axo.emusic.composeapp.generated.resources.weekday_tuesday
+import com.axo.com.axo.emusic.composeapp.generated.resources.weekday_wednesday
 
 /**
  * A listening total in units a person reads, rather than the raw second count.
@@ -121,7 +121,7 @@ fun monthShortName(month: Month): String =
  *
  * Returned unresolved rather than as a `String` because the two callers read it from opposite
  * sides: the recap header resolves it with `stringResource` inside composition, while
- * [com.axo.etune.viewModel.LibraryDynamicPlaylistViewModel] resolves the same twelve names
+ * [com.axo.emusic.viewModel.LibraryDynamicPlaylistViewModel] resolves the same twelve names
  * with a suspending `getString` when it names a queue. One table, two ways in — a `@Composable`
  * spelling alone would leave the view model with a second copy of the mapping to drift from.
  */

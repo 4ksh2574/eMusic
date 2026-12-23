@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.screen.home.wrapped
+package com.axo.emusic.ui.screen.home.wrapped
 
 import com.maxrave.ktorext.getEngine
 import androidx.compose.animation.animateColorAsState
@@ -75,43 +75,43 @@ import com.kyant.backdrop.highlight.Highlight
 import com.materialkolor.PaletteStyle
 import com.materialkolor.rememberDynamicColorScheme
 import com.maxrave.domain.utils.Telemetry
-import com.axo.etune.Platform
-import com.axo.etune.expect.saveImageToDevice
-import com.axo.etune.expect.shareImage
-import com.axo.etune.expect.ui.PlatformBackdrop
-import com.axo.etune.expect.ui.layerBackdrop
-import com.axo.etune.expect.ui.rememberBackdrop
-import com.axo.etune.expect.ui.rememberSaveImagePermission
-import com.axo.etune.expect.ui.toPngByteArray
-import com.axo.etune.extension.LeftToRight
-import com.axo.etune.getPlatform
-import com.axo.etune.ui.component.CenterLoadingBox
-import com.axo.etune.ui.component.LiquidGlassIconButton
-import com.axo.etune.ui.component.capture.CaptureController
-import com.axo.etune.ui.component.capture.capturable
-import com.axo.etune.ui.component.capture.rememberCaptureController
-import com.axo.etune.ui.component.liquidGlass
-import com.axo.etune.ui.icon.Close
-import com.axo.etune.ui.icon.Share
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.screen.home.wrapped.cards.WrappedBiggestDayCard
-import com.axo.etune.ui.screen.home.wrapped.cards.WrappedClockCard
-import com.axo.etune.ui.screen.home.wrapped.cards.WrappedDecadesCard
-import com.axo.etune.ui.screen.home.wrapped.cards.WrappedEyebrow
-import com.axo.etune.ui.screen.home.wrapped.cards.WrappedMinutesCard
-import com.axo.etune.ui.screen.home.wrapped.cards.WrappedOpeningCard
-import com.axo.etune.ui.screen.home.wrapped.cards.WrappedShareCard
-import com.axo.etune.ui.screen.home.wrapped.cards.WrappedTopAlbumsCard
-import com.axo.etune.ui.screen.home.wrapped.cards.WrappedTopArtistsCard
-import com.axo.etune.ui.screen.home.wrapped.cards.WrappedTopTracksCard
-import com.axo.etune.ui.screen.home.wrapped.cards.WrappedTypeCard
-import com.axo.etune.ui.theme.LocalTextScale
-import com.axo.etune.ui.theme.seed
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.viewModel.WrappedCard
-import com.axo.etune.viewModel.WrappedUiState
-import com.axo.etune.viewModel.WrappedViewModel
-import com.axo.etune.viewModel.WrappedYear
+import com.axo.emusic.Platform
+import com.axo.emusic.expect.saveImageToDevice
+import com.axo.emusic.expect.shareImage
+import com.axo.emusic.expect.ui.PlatformBackdrop
+import com.axo.emusic.expect.ui.layerBackdrop
+import com.axo.emusic.expect.ui.rememberBackdrop
+import com.axo.emusic.expect.ui.rememberSaveImagePermission
+import com.axo.emusic.expect.ui.toPngByteArray
+import com.axo.emusic.extension.LeftToRight
+import com.axo.emusic.getPlatform
+import com.axo.emusic.ui.component.CenterLoadingBox
+import com.axo.emusic.ui.component.LiquidGlassIconButton
+import com.axo.emusic.ui.component.capture.CaptureController
+import com.axo.emusic.ui.component.capture.capturable
+import com.axo.emusic.ui.component.capture.rememberCaptureController
+import com.axo.emusic.ui.component.liquidGlass
+import com.axo.emusic.ui.icon.Close
+import com.axo.emusic.ui.icon.Share
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.screen.home.wrapped.cards.WrappedBiggestDayCard
+import com.axo.emusic.ui.screen.home.wrapped.cards.WrappedClockCard
+import com.axo.emusic.ui.screen.home.wrapped.cards.WrappedDecadesCard
+import com.axo.emusic.ui.screen.home.wrapped.cards.WrappedEyebrow
+import com.axo.emusic.ui.screen.home.wrapped.cards.WrappedMinutesCard
+import com.axo.emusic.ui.screen.home.wrapped.cards.WrappedOpeningCard
+import com.axo.emusic.ui.screen.home.wrapped.cards.WrappedShareCard
+import com.axo.emusic.ui.screen.home.wrapped.cards.WrappedTopAlbumsCard
+import com.axo.emusic.ui.screen.home.wrapped.cards.WrappedTopArtistsCard
+import com.axo.emusic.ui.screen.home.wrapped.cards.WrappedTopTracksCard
+import com.axo.emusic.ui.screen.home.wrapped.cards.WrappedTypeCard
+import com.axo.emusic.ui.theme.LocalTextScale
+import com.axo.emusic.ui.theme.seed
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.viewModel.WrappedCard
+import com.axo.emusic.viewModel.WrappedUiState
+import com.axo.emusic.viewModel.WrappedViewModel
+import com.axo.emusic.viewModel.WrappedYear
 import io.ktor.client.HttpClient
 import io.ktor.http.Url
 import kotlinx.coroutines.launch
@@ -119,16 +119,16 @@ import multiplatform.network.cmptoast.ToastGravity
 import multiplatform.network.cmptoast.showToast
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.share_lyrics_permission_denied
-import etune.composeapp.generated.resources.share_lyrics_save_failed
-import etune.composeapp.generated.resources.share_lyrics_saved
-import etune.composeapp.generated.resources.share_lyrics_saved_desktop
-import etune.composeapp.generated.resources.share_lyrics_share_failed
-import etune.composeapp.generated.resources.wrapped_share
-import etune.composeapp.generated.resources.wrapped_tap_to_begin
-import etune.composeapp.generated.resources.wrapped_tap_to_continue
-import etune.composeapp.generated.resources.wrapped_year
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.share_lyrics_permission_denied
+import com.axo.emusic.composeapp.generated.resources.share_lyrics_save_failed
+import com.axo.emusic.composeapp.generated.resources.share_lyrics_saved
+import com.axo.emusic.composeapp.generated.resources.share_lyrics_saved_desktop
+import com.axo.emusic.composeapp.generated.resources.share_lyrics_share_failed
+import com.axo.emusic.composeapp.generated.resources.wrapped_share
+import com.axo.emusic.composeapp.generated.resources.wrapped_tap_to_begin
+import com.axo.emusic.composeapp.generated.resources.wrapped_tap_to_continue
+import com.axo.emusic.composeapp.generated.resources.wrapped_year
 import kotlin.random.Random
 
 /**
@@ -628,7 +628,7 @@ private class WrappedShareActions(
 /**
  * Save and share, wired to whichever node currently holds [captureController].
  *
- * Follows [com.axo.etune.ui.component.lyrics.ShareLyricsSheet] rather than inventing a
+ * Follows [com.axo.emusic.ui.component.lyrics.ShareLyricsSheet] rather than inventing a
  * second pipeline: the same controller, the same permission gate, the same five result strings —
  * a Wrapped card and a lyric card end up in the same place by the same route, so they say the same
  * thing when they get there.

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.expect.ui
+package com.axo.emusic.expect.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -57,23 +57,23 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
-import com.axo.etune.ui.component.rememberSurfaceDarkColors
-import com.axo.etune.ui.icon.Close
-import com.axo.etune.ui.icon.SimpIcons
-import com.axo.etune.ui.theme.typo
-import com.axo.etune.utils.roomCodeFromText
+import com.axo.emusic.ui.component.rememberSurfaceDarkColors
+import com.axo.emusic.ui.icon.Close
+import com.axo.emusic.ui.icon.SimpIcons
+import com.axo.emusic.ui.theme.typo
+import com.axo.emusic.utils.roomCodeFromText
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
-import etune.composeapp.generated.resources.Res
-import etune.composeapp.generated.resources.cancel
-import etune.composeapp.generated.resources.login_sync_allow_camera
-import etune.composeapp.generated.resources.login_sync_no_camera
-import etune.composeapp.generated.resources.login_sync_open_settings
-import etune.composeapp.generated.resources.lt_scan_camera_blocked
-import etune.composeapp.generated.resources.lt_scan_camera_needed
-import etune.composeapp.generated.resources.lt_scan_hint
-import etune.composeapp.generated.resources.lt_scan_not_a_room
-import etune.composeapp.generated.resources.lt_scan_qr
+import com.axo.emusic.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.cancel
+import com.axo.emusic.composeapp.generated.resources.login_sync_allow_camera
+import com.axo.emusic.composeapp.generated.resources.login_sync_no_camera
+import com.axo.emusic.composeapp.generated.resources.login_sync_open_settings
+import com.axo.emusic.composeapp.generated.resources.lt_scan_camera_blocked
+import com.axo.emusic.composeapp.generated.resources.lt_scan_camera_needed
+import com.axo.emusic.composeapp.generated.resources.lt_scan_hint
+import com.axo.emusic.composeapp.generated.resources.lt_scan_not_a_room
+import com.axo.emusic.composeapp.generated.resources.lt_scan_qr
 
 /**
  * Android's room scanner sheet, with iOS's camera: [QrScanner] (AVCaptureMetadataOutput) and the

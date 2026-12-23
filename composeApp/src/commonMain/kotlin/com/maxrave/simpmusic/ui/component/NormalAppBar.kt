@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.component
+package com.axo.emusic.ui.component
 
 
 import androidx.compose.foundation.layout.RowScope
@@ -32,11 +32,11 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.tooling.preview.Preview
-import com.axo.etune.ui.icon.ArrowBackIosNew
-import com.axo.etune.ui.icon.MoreVert
-import com.axo.etune.ui.icon.SimpIcons
+import com.axo.emusic.ui.icon.ArrowBackIosNew
+import com.axo.emusic.ui.icon.MoreVert
+import com.axo.emusic.ui.icon.SimpIcons
 import org.jetbrains.compose.resources.painterResource
-import etune.composeapp.generated.resources.Res
+import com.axo.emusic.composeapp.generated.resources.Res
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

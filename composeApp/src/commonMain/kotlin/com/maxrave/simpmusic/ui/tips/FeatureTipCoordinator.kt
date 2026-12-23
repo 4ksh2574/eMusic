@@ -17,11 +17,11 @@
  * hosting service or app store.
  */
 
-package com.axo.etune.ui.tips
+package com.axo.emusic.ui.tips
 
 import com.maxrave.domain.manager.DataStoreManager
-import com.axo.etune.getPlatform
-import com.axo.etune.utils.compareVersions
+import com.axo.emusic.getPlatform
+import com.axo.emusic.utils.compareVersions
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
