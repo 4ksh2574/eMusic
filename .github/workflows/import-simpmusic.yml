@@ -1,0 +1,89 @@
+name: Import SimpMusic source into eTune
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/import-simpmusic.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: etune-source-import
+  cancel-in-progress: false
+
+jobs:
+  import-source:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out eTune
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fetch complete upstream source and submodules
+        run: |
+          git clone --branch dev --depth 1 --recurse-submodules https://github.com/maxrave-dev/SimpMusic.git /tmp/simpmusic
+          git -C /tmp/simpmusic submodule update --init --recursive
+
+      - name: Vendor source into eTune
+        run: |
+          rsync -a --delete \
+            --exclude='.git' \
+            --exclude='.github/workflows/import-simpmusic.yml' \
+            /tmp/simpmusic/ ./
+          rm -f .gitmodules
+
+      - name: Apply eTune repository identity and preserve required notices
+        run: |
+          cat > README.md <<'EOF'
+          # eTune
+
+          eTune is an open-source music application.
+
+          This repository contains the full application source imported from the
+          SimpMusic dev codebase and its initialized source submodule. The code
+          is being maintained and adapted as eTune.
+
+          **Required upstream attribution:** Based on SimpMusic by maxrave-dev.
+
+          ## License
+
+          This project is distributed under GPL-3.0, including the additional
+          terms supplied by the upstream project. See LICENSE.
+          Complete corresponding source is provided in this repository.
+
+          ## Build
+
+          See the Gradle wrapper and project build configuration in this
+          repository. Build variants and platform requirements are defined by
+          the project modules.
+          EOF
+
+          cat > UPSTREAM-NOTICES.md <<'EOF'
+          # Third-party notices
+
+          This codebase includes code derived from SimpMusic.
+
+          Required attribution: **Based on SimpMusic by maxrave-dev**.
+
+          The original copyright notices and license terms are retained.
+          The project is distributed under GPL-3.0 with the additional terms
+          provided by the upstream project. See LICENSE.
+
+          Other third-party components retain their own notices and licenses.
+          EOF
+
+      - name: Commit imported source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No source changes to commit."
+            exit 0
+          fi
+          git commit -m "Import complete music app source into eTune"
+          git push origin HEAD:main
