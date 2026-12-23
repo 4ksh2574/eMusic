@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.utils
+package com.axo.etune.utils
 
-import com.maxrave.simpmusic.utils.UserLrcProblem.Kind
+import com.axo.etune.utils.UserLrcProblem.Kind
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNull

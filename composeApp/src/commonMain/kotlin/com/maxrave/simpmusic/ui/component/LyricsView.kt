@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
-import com.maxrave.simpmusic.ui.tips.TipLayer
+import com.axo.etune.ui.tips.TipLayer
 import androidx.compose.animation.Animatable
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.core.FastOutSlowInEasing
@@ -90,23 +90,23 @@ import com.maxrave.domain.manager.DataStoreManager
 import com.maxrave.domain.data.model.lyrics.RomanizationDictionaryState
 import com.maxrave.domain.data.model.lyrics.RomanizationLanguage
 import com.maxrave.domain.repository.LyricsRomanizerRepository
-import com.maxrave.simpmusic.expect.ui.isLyricsBlurSupported
+import com.axo.etune.expect.ui.isLyricsBlurSupported
 import com.maxrave.domain.data.model.metadata.Line
-import com.maxrave.simpmusic.ui.screen.player.content.NowPlayingContentActions
-import com.maxrave.simpmusic.ui.screen.player.content.NowPlayingContentState
-import com.maxrave.simpmusic.ui.screen.player.content.stripRichSyncTimestamps
+import com.axo.etune.ui.screen.player.content.NowPlayingContentActions
+import com.axo.etune.ui.screen.player.content.NowPlayingContentState
+import com.axo.etune.ui.screen.player.content.stripRichSyncTimestamps
 import org.koin.compose.koinInject
 import androidx.navigation.NavController
 import com.maxrave.domain.data.model.streams.TimeLine
-import com.maxrave.simpmusic.extension.LyricsStagger
-import com.maxrave.simpmusic.extension.ParsedRichSyncLine
-import com.maxrave.simpmusic.extension.animateScrollAndAnchorItemTop
-import com.maxrave.simpmusic.extension.animateScrollAndCentralizeItem
-import com.maxrave.simpmusic.extension.getScreenSizeInfo
-import com.maxrave.simpmusic.extension.parseRichSyncWords
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.NowPlayingScreenData
-import com.maxrave.simpmusic.viewModel.SharedViewModel
+import com.axo.etune.extension.LyricsStagger
+import com.axo.etune.extension.ParsedRichSyncLine
+import com.axo.etune.extension.animateScrollAndAnchorItemTop
+import com.axo.etune.extension.animateScrollAndCentralizeItem
+import com.axo.etune.extension.getScreenSizeInfo
+import com.axo.etune.extension.parseRichSyncWords
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.NowPlayingScreenData
+import com.axo.etune.viewModel.SharedViewModel
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.painterResource

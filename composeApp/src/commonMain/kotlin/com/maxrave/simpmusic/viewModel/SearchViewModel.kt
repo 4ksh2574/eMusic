@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.viewModel
+package com.axo.etune.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.common.SELECTED_LANGUAGE
@@ -36,7 +36,7 @@ import com.maxrave.domain.utils.Resource
 import com.maxrave.domain.utils.toQueryList
 import com.maxrave.logger.LogLevel
 import com.maxrave.logger.Logger
-import com.maxrave.simpmusic.viewModel.base.BaseViewModel
+import com.axo.etune.viewModel.base.BaseViewModel
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -47,15 +47,15 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import org.jetbrains.compose.resources.StringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.albums
-import simpmusic.composeapp.generated.resources.all
-import simpmusic.composeapp.generated.resources.artists
-import simpmusic.composeapp.generated.resources.featured_playlists
-import simpmusic.composeapp.generated.resources.playlists
-import simpmusic.composeapp.generated.resources.podcasts
-import simpmusic.composeapp.generated.resources.songs
-import simpmusic.composeapp.generated.resources.videos
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.albums
+import etune.composeapp.generated.resources.all
+import etune.composeapp.generated.resources.artists
+import etune.composeapp.generated.resources.featured_playlists
+import etune.composeapp.generated.resources.playlists
+import etune.composeapp.generated.resources.podcasts
+import etune.composeapp.generated.resources.songs
+import etune.composeapp.generated.resources.videos
 
 // State cho tìm kiếm
 data class SearchScreenState(

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.viewModel
+package com.axo.etune.viewModel
 
 import com.eygraber.uri.Uri
 import com.maxrave.common.DB_NAME
@@ -26,7 +26,7 @@ import com.maxrave.data.io.getHomeFolderPath
 import com.maxrave.domain.repository.CacheRepository
 import com.maxrave.domain.repository.CommonRepository
 import com.maxrave.logger.Logger
-import com.maxrave.simpmusic.extension.zipOutputStream
+import com.axo.etune.extension.zipOutputStream
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.runBlocking
@@ -34,8 +34,8 @@ import kotlinx.coroutines.withContext
 import multiplatform.network.cmptoast.ToastGravity
 import multiplatform.network.cmptoast.showToast
 import org.jetbrains.compose.resources.getString
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.restore_success
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.restore_success
 import java.io.File
 import java.io.FileInputStream
 import java.io.FileOutputStream

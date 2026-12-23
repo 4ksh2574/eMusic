@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.service.backup
+package com.axo.etune.service.backup
 
 import android.content.ContentValues
 import android.content.Context

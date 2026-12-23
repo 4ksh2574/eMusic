@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.other
+package com.axo.etune.ui.screen.other
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.Crossfade
@@ -68,11 +68,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
-import com.maxrave.simpmusic.expect.ui.DesktopMiniPlayerClearance
-import com.maxrave.simpmusic.expect.ui.VerticalScrollBar
-import com.maxrave.simpmusic.extension.titleMarquee
-import com.maxrave.simpmusic.ui.component.rememberHolderPainter
-import com.maxrave.simpmusic.expect.ui.toImageBitmap
+import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
+import com.axo.etune.expect.ui.VerticalScrollBar
+import com.axo.etune.extension.titleMarquee
+import com.axo.etune.ui.component.rememberHolderPainter
+import com.axo.etune.expect.ui.toImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.unit.Dp
@@ -89,35 +89,35 @@ import com.kmpalette.rememberPaletteState
 import com.maxrave.domain.data.model.browse.album.Track
 import com.maxrave.domain.utils.toSongEntity
 import com.maxrave.domain.utils.toTrack
-import com.maxrave.simpmusic.extension.angledGradientBackground
-import com.maxrave.simpmusic.extension.artworkScrimBrush
-import com.maxrave.simpmusic.extension.getColorFromPalette
-import com.maxrave.simpmusic.extension.rememberPaletteColor
-import com.maxrave.simpmusic.ui.component.CenterLoadingBox
-import com.maxrave.simpmusic.ui.component.DescriptionView
-import com.maxrave.simpmusic.ui.component.EndOfPage
-import com.maxrave.simpmusic.ui.component.HeartCheckBox
-import com.maxrave.simpmusic.ui.component.NowPlayingBottomSheet
-import com.maxrave.simpmusic.ui.component.PodcastEpisodeFullWidthItem
-import com.maxrave.simpmusic.ui.component.RippleIconButton
-import com.maxrave.simpmusic.ui.icon.ArrowBackIosNew
-import com.maxrave.simpmusic.ui.icon.PlayCircle
-import com.maxrave.simpmusic.ui.icon.Share
-import com.maxrave.simpmusic.ui.icon.Shuffle
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.navigation.destination.list.ArtistDestination
-import com.maxrave.simpmusic.ui.theme.ArtworkShape
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.PodcastUIEvent
-import com.maxrave.simpmusic.viewModel.PodcastUIState
-import com.maxrave.simpmusic.viewModel.PodcastViewModel
+import com.axo.etune.extension.angledGradientBackground
+import com.axo.etune.extension.artworkScrimBrush
+import com.axo.etune.extension.getColorFromPalette
+import com.axo.etune.extension.rememberPaletteColor
+import com.axo.etune.ui.component.CenterLoadingBox
+import com.axo.etune.ui.component.DescriptionView
+import com.axo.etune.ui.component.EndOfPage
+import com.axo.etune.ui.component.HeartCheckBox
+import com.axo.etune.ui.component.NowPlayingBottomSheet
+import com.axo.etune.ui.component.PodcastEpisodeFullWidthItem
+import com.axo.etune.ui.component.RippleIconButton
+import com.axo.etune.ui.icon.ArrowBackIosNew
+import com.axo.etune.ui.icon.PlayCircle
+import com.axo.etune.ui.icon.Share
+import com.axo.etune.ui.icon.Shuffle
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.navigation.destination.list.ArtistDestination
+import com.axo.etune.ui.theme.ArtworkShape
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.PodcastUIEvent
+import com.axo.etune.viewModel.PodcastUIState
+import com.axo.etune.viewModel.PodcastViewModel
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.album_length
-import simpmusic.composeapp.generated.resources.no_description
-import simpmusic.composeapp.generated.resources.podcasts
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.album_length
+import etune.composeapp.generated.resources.no_description
+import etune.composeapp.generated.resources.podcasts
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

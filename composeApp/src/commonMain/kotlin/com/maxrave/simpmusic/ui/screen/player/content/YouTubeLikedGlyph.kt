@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.player.content
+package com.axo.etune.ui.screen.player.content
 
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.core.Animatable
@@ -43,9 +43,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.maxrave.simpmusic.ui.icon.AddCircleOutline
-import com.maxrave.simpmusic.ui.icon.CheckCircle
-import com.maxrave.simpmusic.ui.icon.SimpIcons
+import com.axo.etune.ui.icon.AddCircleOutline
+import com.axo.etune.ui.icon.CheckCircle
+import com.axo.etune.ui.icon.SimpIcons
 import kotlinx.coroutines.launch
 
 /**

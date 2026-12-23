@@ -19,7 +19,7 @@
 
 @file:Suppress("ktlint:standard:filename")
 
-package com.maxrave.simpmusic.expect.ui
+package com.axo.etune.expect.ui
 
 import androidx.compose.ui.graphics.ImageBitmap
 

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.extension
+package com.axo.etune.extension
 
 internal actual fun formatPlaybackDuration(milliseconds: Long): String {
     require(milliseconds >= 0) { "Playback duration must be non-negative" }

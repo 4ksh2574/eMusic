@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.player.content
+package com.axo.etune.ui.screen.player.content
 
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.AnimationVector4D
@@ -33,10 +33,10 @@ import com.maxrave.domain.data.model.browse.album.Track
 import com.maxrave.domain.data.model.streams.TimeLine
 import com.maxrave.domain.data.player.GenericCastState
 import com.maxrave.domain.mediaservice.handler.ControlState
-import com.maxrave.simpmusic.extension.GradientOffset
-import com.maxrave.simpmusic.viewModel.LyricsProvider
-import com.maxrave.simpmusic.viewModel.NowPlayingScreenData
-import com.maxrave.simpmusic.viewModel.UIEvent
+import com.axo.etune.extension.GradientOffset
+import com.axo.etune.viewModel.LyricsProvider
+import com.axo.etune.viewModel.NowPlayingScreenData
+import com.axo.etune.viewModel.UIEvent
 import kotlinx.coroutines.flow.StateFlow
 import kotlin.math.roundToInt
 
@@ -122,7 +122,7 @@ private fun Int.toKhzLabel(): String {
 }
 
 /**
- * Everything a Now Playing content layer reads. The shell ([com.maxrave.simpmusic.ui.screen.player.NowPlayingScreenContent])
+ * Everything a Now Playing content layer reads. The shell ([com.axo.etune.ui.screen.player.NowPlayingScreenContent])
  * owns the ViewModel collection, palette animation, sheets/dialogs and gesture state machines;
  * a content composable only renders from this snapshot.
  */

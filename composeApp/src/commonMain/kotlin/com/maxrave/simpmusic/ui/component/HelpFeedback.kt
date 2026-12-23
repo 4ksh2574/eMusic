@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.WindowInsets
@@ -32,20 +32,20 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.unit.dp
-import com.maxrave.simpmusic.ui.icon.BugReport
-import com.maxrave.simpmusic.ui.icon.Forum
-import com.maxrave.simpmusic.ui.icon.Groups
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.ui.icon.BugReport
+import com.axo.etune.ui.icon.Forum
+import com.axo.etune.ui.icon.Groups
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.typo
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.help_and_feedback
-import simpmusic.composeapp.generated.resources.help_discord
-import simpmusic.composeapp.generated.resources.help_discord_description
-import simpmusic.composeapp.generated.resources.help_reddit
-import simpmusic.composeapp.generated.resources.help_reddit_description
-import simpmusic.composeapp.generated.resources.help_report_bug
-import simpmusic.composeapp.generated.resources.help_report_bug_description
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.help_and_feedback
+import etune.composeapp.generated.resources.help_discord
+import etune.composeapp.generated.resources.help_discord_description
+import etune.composeapp.generated.resources.help_reddit
+import etune.composeapp.generated.resources.help_reddit_description
+import etune.composeapp.generated.resources.help_report_bug
+import etune.composeapp.generated.resources.help_report_bug_description
 
 /** Where users get help: the Home avatar menu's Help & feedback sheet and the top group of Settings. */
 object HelpLinks {

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect.ui
+package com.axo.etune.expect.ui
 
 import android.Manifest
 import android.content.pm.PackageManager
@@ -63,25 +63,25 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.compose.LifecycleResumeEffect
-import com.maxrave.simpmusic.extension.findActivity
-import com.maxrave.simpmusic.ui.component.QrScanner
-import com.maxrave.simpmusic.ui.component.rememberSurfaceDarkColors
-import com.maxrave.simpmusic.ui.icon.Close
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.utils.roomCodeFromText
+import com.axo.etune.extension.findActivity
+import com.axo.etune.ui.component.QrScanner
+import com.axo.etune.ui.component.rememberSurfaceDarkColors
+import com.axo.etune.ui.icon.Close
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.utils.roomCodeFromText
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.cancel
-import simpmusic.composeapp.generated.resources.login_sync_allow_camera
-import simpmusic.composeapp.generated.resources.login_sync_no_camera
-import simpmusic.composeapp.generated.resources.login_sync_open_settings
-import simpmusic.composeapp.generated.resources.lt_scan_camera_blocked
-import simpmusic.composeapp.generated.resources.lt_scan_camera_needed
-import simpmusic.composeapp.generated.resources.lt_scan_hint
-import simpmusic.composeapp.generated.resources.lt_scan_not_a_room
-import simpmusic.composeapp.generated.resources.lt_scan_qr
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.cancel
+import etune.composeapp.generated.resources.login_sync_allow_camera
+import etune.composeapp.generated.resources.login_sync_no_camera
+import etune.composeapp.generated.resources.login_sync_open_settings
+import etune.composeapp.generated.resources.lt_scan_camera_blocked
+import etune.composeapp.generated.resources.lt_scan_camera_needed
+import etune.composeapp.generated.resources.lt_scan_hint
+import etune.composeapp.generated.resources.lt_scan_not_a_room
+import etune.composeapp.generated.resources.lt_scan_qr
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

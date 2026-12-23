@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.carlights
+package com.axo.etune.carlights
 
 import com.maxrave.domain.repository.CarLightsRepository
 import org.koin.android.ext.koin.androidContext

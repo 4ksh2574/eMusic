@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.player.content.applemusic
+package com.axo.etune.ui.screen.player.content.applemusic
 
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.collectAsState
@@ -28,14 +28,14 @@ import androidx.compose.runtime.setValue
 import com.maxrave.domain.mediaservice.player.OutputSwitcher
 import com.maxrave.domain.mediaservice.player.RemoteKind
 import com.maxrave.domain.mediaservice.player.RemoteOutputs
-import com.maxrave.simpmusic.expect.ui.rememberLocalNetworkPermission
+import com.axo.etune.expect.ui.rememberLocalNetworkPermission
 import org.jetbrains.compose.resources.StringResource
 import org.koin.compose.koinInject
-import simpmusic.composeapp.generated.resources.cast_local_network_denied
-import simpmusic.composeapp.generated.resources.cast_protocol_dlna
-import simpmusic.composeapp.generated.resources.cast_protocol_fcast
-import simpmusic.composeapp.generated.resources.cast_protocol_google
-import simpmusic.composeapp.generated.resources.cast_protocol_sonos
+import etune.composeapp.generated.resources.cast_local_network_denied
+import etune.composeapp.generated.resources.cast_protocol_dlna
+import etune.composeapp.generated.resources.cast_protocol_fcast
+import etune.composeapp.generated.resources.cast_protocol_google
+import etune.composeapp.generated.resources.cast_protocol_sonos
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -80,37 +80,37 @@ import com.maxrave.domain.data.player.AudioOutputKind
 import com.maxrave.domain.data.player.OutputRef
 import com.maxrave.domain.data.player.GenericCastState
 import com.maxrave.domain.mediaservice.handler.MediaPlayerHandler
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.expect.ui.DeviceVolumeController
-import com.maxrave.simpmusic.expect.ui.rememberCastReceivers
-import com.maxrave.simpmusic.expect.ui.rememberDeviceVolumeController
-import com.maxrave.simpmusic.expect.ui.rememberSystemRoutePicker
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.component.SheetSurface
-import com.maxrave.simpmusic.ui.component.SurfaceDarkColors
-import com.maxrave.simpmusic.ui.component.rememberSurfaceDarkColors
-import com.maxrave.simpmusic.ui.icon.ArrowForwardIos
-import com.maxrave.simpmusic.ui.icon.Check
-import com.maxrave.simpmusic.ui.icon.Headphones
-import com.maxrave.simpmusic.ui.icon.MusicCast
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.icon.Smartphone
-import com.maxrave.simpmusic.ui.icon.Speaker
-import com.maxrave.simpmusic.ui.theme.SheetTheme
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.Platform
+import com.axo.etune.expect.ui.DeviceVolumeController
+import com.axo.etune.expect.ui.rememberCastReceivers
+import com.axo.etune.expect.ui.rememberDeviceVolumeController
+import com.axo.etune.expect.ui.rememberSystemRoutePicker
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.component.SheetSurface
+import com.axo.etune.ui.component.SurfaceDarkColors
+import com.axo.etune.ui.component.rememberSurfaceDarkColors
+import com.axo.etune.ui.icon.ArrowForwardIos
+import com.axo.etune.ui.icon.Check
+import com.axo.etune.ui.icon.Headphones
+import com.axo.etune.ui.icon.MusicCast
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.icon.Smartphone
+import com.axo.etune.ui.icon.Speaker
+import com.axo.etune.ui.theme.SheetTheme
+import com.axo.etune.ui.theme.typo
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.audio_output
-import simpmusic.composeapp.generated.resources.audio_output_airplay_bluetooth
-import simpmusic.composeapp.generated.resources.audio_output_bluetooth
-import simpmusic.composeapp.generated.resources.audio_output_cast
-import simpmusic.composeapp.generated.resources.audio_output_hdmi
-import simpmusic.composeapp.generated.resources.audio_output_other_devices
-import simpmusic.composeapp.generated.resources.audio_output_playing_here
-import simpmusic.composeapp.generated.resources.audio_output_system_default
-import simpmusic.composeapp.generated.resources.audio_output_usb
-import simpmusic.composeapp.generated.resources.audio_output_wired
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.audio_output
+import etune.composeapp.generated.resources.audio_output_airplay_bluetooth
+import etune.composeapp.generated.resources.audio_output_bluetooth
+import etune.composeapp.generated.resources.audio_output_cast
+import etune.composeapp.generated.resources.audio_output_hdmi
+import etune.composeapp.generated.resources.audio_output_other_devices
+import etune.composeapp.generated.resources.audio_output_playing_here
+import etune.composeapp.generated.resources.audio_output_system_default
+import etune.composeapp.generated.resources.audio_output_usb
+import etune.composeapp.generated.resources.audio_output_wired
 
 /**
  * [AppleMusicOutputSheet] wired straight to the player, for the Now Playing styles that only need

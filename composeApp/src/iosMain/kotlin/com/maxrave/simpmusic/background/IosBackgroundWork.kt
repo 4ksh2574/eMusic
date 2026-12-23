@@ -19,7 +19,7 @@
 
 @file:OptIn(kotlinx.cinterop.ExperimentalForeignApi::class, kotlinx.cinterop.BetaInteropApi::class)
 
-package com.maxrave.simpmusic.background
+package com.axo.etune.background
 
 import com.maxrave.domain.mediaservice.handler.DownloadHandler
 import com.maxrave.domain.data.entities.DownloadState
@@ -39,13 +39,13 @@ import com.maxrave.domain.repository.ArtistRepository
 import com.maxrave.domain.repository.CommonRepository
 import com.maxrave.domain.repository.LibrarySyncRepository
 import com.maxrave.logger.Logger
-import com.maxrave.simpmusic.handleIosUrl
-import com.maxrave.simpmusic.expect.isOnUnmeteredNetwork
-import com.maxrave.simpmusic.extension.isNewRelease
-import com.maxrave.simpmusic.utils.ComposeResUtils
-import com.maxrave.simpmusic.viewModel.MoreAlbumsViewModel
-import com.maxrave.simpmusic.viewModel.SharedViewModel
-import com.maxrave.simpmusic.viewModel.writeBackupZip
+import com.axo.etune.handleIosUrl
+import com.axo.etune.expect.isOnUnmeteredNetwork
+import com.axo.etune.extension.isNewRelease
+import com.axo.etune.utils.ComposeResUtils
+import com.axo.etune.viewModel.MoreAlbumsViewModel
+import com.axo.etune.viewModel.SharedViewModel
+import com.axo.etune.viewModel.writeBackupZip
 import io.ktor.client.HttpClient
 import io.ktor.client.request.get
 import io.ktor.client.request.header
@@ -98,7 +98,7 @@ import kotlinx.coroutines.suspendCancellableCoroutine
  */
 object IosBackgroundWork {
     private const val TAG = "IosBackgroundWork"
-    private const val REFRESH_TASK = "com.maxrave.simpmusic.refresh"
+    private const val REFRESH_TASK = "com.axo.etune.refresh"
     private const val RELEASES_KEY = "simpmusic.lastReleaseCheck"
     private const val BLOG_KEY = "simpmusic.lastBlogCheck"
     private const val RELEASES_EVERY_MS = 12L * 60 * 60 * 1000

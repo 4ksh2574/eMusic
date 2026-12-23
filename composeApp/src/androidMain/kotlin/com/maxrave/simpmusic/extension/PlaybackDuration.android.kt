@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.extension
+package com.axo.etune.extension
 
 import java.util.Locale
 import java.util.concurrent.TimeUnit

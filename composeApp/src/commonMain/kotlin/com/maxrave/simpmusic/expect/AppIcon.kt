@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect
+package com.axo.etune.expect
 
 /** The launcher icons a user can pick in Settings. LIQUID_GLASS is the icon the app ships with. */
 enum class AppIconStyle { LIQUID_GLASS, OLD_SCHOOL, MINIMALISM_LIGHT, MINIMALISM_DARK, PIXEL }

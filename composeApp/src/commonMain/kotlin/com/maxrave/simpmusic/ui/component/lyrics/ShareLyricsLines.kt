@@ -17,10 +17,10 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component.lyrics
+package com.axo.etune.ui.component.lyrics
 
-import com.maxrave.simpmusic.ui.screen.player.content.stripRichSyncTimestamps
-import com.maxrave.simpmusic.viewModel.NowPlayingScreenData
+import com.axo.etune.ui.screen.player.content.stripRichSyncTimestamps
+import com.axo.etune.viewModel.NowPlayingScreenData
 
 /**
  * Flattens lyrics into the plain strings [ShareLyricsSheet] takes.

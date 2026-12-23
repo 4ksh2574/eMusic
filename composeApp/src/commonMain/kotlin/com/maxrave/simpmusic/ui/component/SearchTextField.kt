@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
@@ -31,10 +31,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.unit.dp
-import com.maxrave.simpmusic.ui.icon.Close
-import com.maxrave.simpmusic.ui.icon.Search
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.ui.icon.Close
+import com.axo.etune.ui.icon.Search
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.typo
 
 /** A one-line search field: a search icon, the query, and an X that clears it once something is typed. */
 @Composable

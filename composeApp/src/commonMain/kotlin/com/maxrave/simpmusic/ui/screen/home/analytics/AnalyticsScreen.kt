@@ -17,12 +17,12 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.home.analytics
+package com.axo.etune.ui.screen.home.analytics
 
-import com.maxrave.simpmusic.ui.tips.FeatureTip
+import com.axo.etune.ui.tips.FeatureTip
 import kotlinx.datetime.plus
 import kotlinx.datetime.DatePeriod
-import com.maxrave.simpmusic.viewModel.inclusiveDays
+import com.axo.etune.viewModel.inclusiveDays
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -73,23 +73,23 @@ import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.Dp
-import com.maxrave.simpmusic.expect.ui.DesktopMiniPlayerClearance
-import com.maxrave.simpmusic.expect.ui.VerticalScrollBar
-import com.maxrave.simpmusic.extension.LeftToRight
-import com.maxrave.simpmusic.ui.icon.ArrowForwardIos
-import com.maxrave.simpmusic.ui.theme.ArtworkShape
-import simpmusic.composeapp.generated.resources.analytics_avg_per_day
-import simpmusic.composeapp.generated.resources.analytics_busiest_day
-import simpmusic.composeapp.generated.resources.analytics_by_decade
-import simpmusic.composeapp.generated.resources.analytics_calendar_hint
-import simpmusic.composeapp.generated.resources.analytics_calendar_summary
-import simpmusic.composeapp.generated.resources.analytics_listening_calendar
-import simpmusic.composeapp.generated.resources.analytics_milestones
-import simpmusic.composeapp.generated.resources.analytics_fingerprint
-import simpmusic.composeapp.generated.resources.analytics_listening_clock
-import simpmusic.composeapp.generated.resources.analytics_music_ratio
-import simpmusic.composeapp.generated.resources.analytics_quick_facts
-import simpmusic.composeapp.generated.resources.analytics_vs_previous
+import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
+import com.axo.etune.expect.ui.VerticalScrollBar
+import com.axo.etune.extension.LeftToRight
+import com.axo.etune.ui.icon.ArrowForwardIos
+import com.axo.etune.ui.theme.ArtworkShape
+import etune.composeapp.generated.resources.analytics_avg_per_day
+import etune.composeapp.generated.resources.analytics_busiest_day
+import etune.composeapp.generated.resources.analytics_by_decade
+import etune.composeapp.generated.resources.analytics_calendar_hint
+import etune.composeapp.generated.resources.analytics_calendar_summary
+import etune.composeapp.generated.resources.analytics_listening_calendar
+import etune.composeapp.generated.resources.analytics_milestones
+import etune.composeapp.generated.resources.analytics_fingerprint
+import etune.composeapp.generated.resources.analytics_listening_clock
+import etune.composeapp.generated.resources.analytics_music_ratio
+import etune.composeapp.generated.resources.analytics_quick_facts
+import etune.composeapp.generated.resources.analytics_vs_previous
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
 import coil3.compose.AsyncImage
@@ -115,77 +115,77 @@ import com.maxrave.domain.utils.LocalResource
 import com.maxrave.domain.utils.connectArtists
 import com.maxrave.domain.utils.toArrayListTrack
 import com.maxrave.domain.utils.toTrack
-import com.maxrave.simpmusic.expect.ui.PlatformBackdrop
-import com.maxrave.simpmusic.expect.ui.layerBackdrop
-import com.maxrave.simpmusic.expect.ui.rememberBackdrop
-import com.maxrave.simpmusic.expect.ui.toImageBitmap
-import com.maxrave.simpmusic.extension.getScreenSizeInfo
-import com.maxrave.simpmusic.extension.getStringBlocking
-import com.maxrave.simpmusic.extension.smoothScrimBrush
-import com.maxrave.simpmusic.extension.rememberPaletteColor
-import com.maxrave.simpmusic.ui.component.AddToPlaylistModalBottomSheet
-import com.maxrave.simpmusic.ui.component.CenterLoadingBox
-import com.maxrave.simpmusic.ui.component.EndOfPage
-import com.maxrave.simpmusic.ui.component.FiveImagesComponent
-import com.maxrave.simpmusic.ui.component.ImageData
-import com.maxrave.simpmusic.ui.component.LiquidGlassIconButton
-import com.maxrave.simpmusic.ui.component.NowPlayingBottomSheet
-import com.maxrave.simpmusic.ui.component.SectionHeaderButton
-import com.maxrave.simpmusic.ui.component.SongFullWidthItems
-import com.maxrave.simpmusic.ui.component.WrappedEntryCard
-import com.maxrave.simpmusic.ui.component.liquidGlass
-import com.maxrave.simpmusic.ui.component.selection.SelectedSongsBottomSheet
-import com.maxrave.simpmusic.ui.component.selection.SongSelectionTopAppBar
-import com.maxrave.simpmusic.ui.component.selection.rememberSongSelectionState
-import com.maxrave.simpmusic.ui.icon.ArrowBackIosNew
-import com.maxrave.simpmusic.ui.icon.KeyboardArrowDown
-import com.maxrave.simpmusic.ui.icon.ReceiptLong
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.navigation.destination.home.WrappedDestination
-import com.maxrave.simpmusic.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.AlbumDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.ArtistDestination
-import com.maxrave.simpmusic.ui.screen.library.LibraryDynamicPlaylistType
-import com.maxrave.simpmusic.ui.theme.seed
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.AnalyticsUiState
-import com.maxrave.simpmusic.viewModel.AnalyticsViewModel
-import com.maxrave.simpmusic.viewModel.SharedViewModel
-import com.maxrave.simpmusic.viewModel.SongSelectionViewModel
-import com.maxrave.simpmusic.viewModel.WrappedUiState
-import com.maxrave.simpmusic.viewModel.WrappedViewModel
+import com.axo.etune.expect.ui.PlatformBackdrop
+import com.axo.etune.expect.ui.layerBackdrop
+import com.axo.etune.expect.ui.rememberBackdrop
+import com.axo.etune.expect.ui.toImageBitmap
+import com.axo.etune.extension.getScreenSizeInfo
+import com.axo.etune.extension.getStringBlocking
+import com.axo.etune.extension.smoothScrimBrush
+import com.axo.etune.extension.rememberPaletteColor
+import com.axo.etune.ui.component.AddToPlaylistModalBottomSheet
+import com.axo.etune.ui.component.CenterLoadingBox
+import com.axo.etune.ui.component.EndOfPage
+import com.axo.etune.ui.component.FiveImagesComponent
+import com.axo.etune.ui.component.ImageData
+import com.axo.etune.ui.component.LiquidGlassIconButton
+import com.axo.etune.ui.component.NowPlayingBottomSheet
+import com.axo.etune.ui.component.SectionHeaderButton
+import com.axo.etune.ui.component.SongFullWidthItems
+import com.axo.etune.ui.component.WrappedEntryCard
+import com.axo.etune.ui.component.liquidGlass
+import com.axo.etune.ui.component.selection.SelectedSongsBottomSheet
+import com.axo.etune.ui.component.selection.SongSelectionTopAppBar
+import com.axo.etune.ui.component.selection.rememberSongSelectionState
+import com.axo.etune.ui.icon.ArrowBackIosNew
+import com.axo.etune.ui.icon.KeyboardArrowDown
+import com.axo.etune.ui.icon.ReceiptLong
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.navigation.destination.home.WrappedDestination
+import com.axo.etune.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
+import com.axo.etune.ui.navigation.destination.list.AlbumDestination
+import com.axo.etune.ui.navigation.destination.list.ArtistDestination
+import com.axo.etune.ui.screen.library.LibraryDynamicPlaylistType
+import com.axo.etune.ui.theme.seed
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.AnalyticsUiState
+import com.axo.etune.viewModel.AnalyticsViewModel
+import com.axo.etune.viewModel.SharedViewModel
+import com.axo.etune.viewModel.SongSelectionViewModel
+import com.axo.etune.viewModel.WrappedUiState
+import com.axo.etune.viewModel.WrappedViewModel
 import kotlinx.coroutines.flow.map
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
 import com.maxrave.domain.extension.now
 import kotlinx.datetime.LocalDate
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.custom_range
-import simpmusic.composeapp.generated.resources.analytics_custom
-import simpmusic.composeapp.generated.resources.analytics_top_genres
-import simpmusic.composeapp.generated.resources.analytics_longest_session
-import simpmusic.composeapp.generated.resources.analytics_sessions
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.custom_range
+import etune.composeapp.generated.resources.analytics_custom
+import etune.composeapp.generated.resources.analytics_top_genres
+import etune.composeapp.generated.resources.analytics_longest_session
+import etune.composeapp.generated.resources.analytics_sessions
 import androidx.compose.ui.text.style.TextAlign
-import simpmusic.composeapp.generated.resources.artists
-import simpmusic.composeapp.generated.resources.date_range
-import simpmusic.composeapp.generated.resources.last_30_days
-import simpmusic.composeapp.generated.resources.receipt_open
-import simpmusic.composeapp.generated.resources.last_7_days
-import simpmusic.composeapp.generated.resources.last_90_days
-import simpmusic.composeapp.generated.resources.listened_time
-import simpmusic.composeapp.generated.resources.lower_plays
-import simpmusic.composeapp.generated.resources.more
-import simpmusic.composeapp.generated.resources.analytics_no_data_period
-import simpmusic.composeapp.generated.resources.no_data_analytics
-import simpmusic.composeapp.generated.resources.songs_played
-import simpmusic.composeapp.generated.resources.this_year
-import simpmusic.composeapp.generated.resources.top_song
-import simpmusic.composeapp.generated.resources.total_listened_time
-import simpmusic.composeapp.generated.resources.your_recently_played
-import simpmusic.composeapp.generated.resources.your_top_albums
-import simpmusic.composeapp.generated.resources.your_top_artists
-import simpmusic.composeapp.generated.resources.your_top_tracks
+import etune.composeapp.generated.resources.artists
+import etune.composeapp.generated.resources.date_range
+import etune.composeapp.generated.resources.last_30_days
+import etune.composeapp.generated.resources.receipt_open
+import etune.composeapp.generated.resources.last_7_days
+import etune.composeapp.generated.resources.last_90_days
+import etune.composeapp.generated.resources.listened_time
+import etune.composeapp.generated.resources.lower_plays
+import etune.composeapp.generated.resources.more
+import etune.composeapp.generated.resources.analytics_no_data_period
+import etune.composeapp.generated.resources.no_data_analytics
+import etune.composeapp.generated.resources.songs_played
+import etune.composeapp.generated.resources.this_year
+import etune.composeapp.generated.resources.top_song
+import etune.composeapp.generated.resources.total_listened_time
+import etune.composeapp.generated.resources.your_recently_played
+import etune.composeapp.generated.resources.your_top_albums
+import etune.composeapp.generated.resources.your_top_artists
+import etune.composeapp.generated.resources.your_top_tracks
 
 /**
  * How far a section's own content is inset from the block it sits in.
@@ -1343,7 +1343,7 @@ private fun RecentlyPlayedSection(
     uiState: AnalyticsUiState,
     navController: NavController,
     sharedViewModel: SharedViewModel,
-    selectionState: com.maxrave.simpmusic.ui.component.selection.SongSelectionState,
+    selectionState: com.axo.etune.ui.component.selection.SongSelectionState,
     playingTrack: String?,
     onItemMoreClick: (SongEntity) -> Unit,
     gutter: androidx.compose.ui.unit.Dp,
@@ -1456,7 +1456,7 @@ private fun TopTracksSection(
     uiState: AnalyticsUiState,
     navController: NavController,
     sharedViewModel: SharedViewModel,
-    selectionState: com.maxrave.simpmusic.ui.component.selection.SongSelectionState,
+    selectionState: com.axo.etune.ui.component.selection.SongSelectionState,
     playingTrack: String?,
     onItemMoreClick: (SongEntity) -> Unit,
     gutter: androidx.compose.ui.unit.Dp,
@@ -1589,7 +1589,7 @@ private fun SongRow(
     playlistName: String,
     playingTrack: String?,
     sharedViewModel: SharedViewModel,
-    selectionState: com.maxrave.simpmusic.ui.component.selection.SongSelectionState,
+    selectionState: com.axo.etune.ui.component.selection.SongSelectionState,
     onItemMoreClick: (SongEntity) -> Unit,
     rightView: @Composable () -> Unit,
 ) {

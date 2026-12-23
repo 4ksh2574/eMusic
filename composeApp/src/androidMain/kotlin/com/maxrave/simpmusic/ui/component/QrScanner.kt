@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.camera.core.CameraSelector
 import androidx.camera.core.ImageAnalysis

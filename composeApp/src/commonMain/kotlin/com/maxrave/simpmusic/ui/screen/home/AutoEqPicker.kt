@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.home
+package com.axo.etune.ui.screen.home
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
@@ -51,22 +51,22 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.simpmusic.ui.icon.DownloadForOffline
-import com.maxrave.simpmusic.ui.icon.DownloadForOfflineOutlined
-import com.maxrave.simpmusic.ui.icon.KeyboardArrowDown
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.AutoEqStatus
-import com.maxrave.simpmusic.viewModel.AutoEqViewModel
+import com.axo.etune.ui.icon.DownloadForOffline
+import com.axo.etune.ui.icon.DownloadForOfflineOutlined
+import com.axo.etune.ui.icon.KeyboardArrowDown
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.AutoEqStatus
+import com.axo.etune.viewModel.AutoEqViewModel
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.equalizer_autoeq_choose
-import simpmusic.composeapp.generated.resources.equalizer_autoeq_downloading
-import simpmusic.composeapp.generated.resources.equalizer_autoeq_empty
-import simpmusic.composeapp.generated.resources.equalizer_autoeq_failed
-import simpmusic.composeapp.generated.resources.equalizer_autoeq_search
-import simpmusic.composeapp.generated.resources.equalizer_autoeq_unavailable
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.equalizer_autoeq_choose
+import etune.composeapp.generated.resources.equalizer_autoeq_downloading
+import etune.composeapp.generated.resources.equalizer_autoeq_empty
+import etune.composeapp.generated.resources.equalizer_autoeq_failed
+import etune.composeapp.generated.resources.equalizer_autoeq_search
+import etune.composeapp.generated.resources.equalizer_autoeq_unavailable
 
 private val MENU_LIST_MAX_HEIGHT = 280.dp
 

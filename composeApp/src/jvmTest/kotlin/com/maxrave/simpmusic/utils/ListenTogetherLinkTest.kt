@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.utils
+package com.axo.etune.utils
 
 import com.maxrave.domain.data.model.listentogether.RoomConnection
 import kotlinx.coroutines.flow.flowOf

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect
+package com.axo.etune.expect
 
 import java.awt.Toolkit
 import java.awt.datatransfer.Clipboard

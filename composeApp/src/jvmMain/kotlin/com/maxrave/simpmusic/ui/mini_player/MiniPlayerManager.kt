@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.mini_player
+package com.axo.etune.ui.mini_player
 
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf

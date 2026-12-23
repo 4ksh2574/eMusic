@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect.ui
+package com.axo.etune.expect.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -47,25 +47,25 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.maxrave.domain.data.model.loginsync.LoginSyncHostState
-import com.maxrave.simpmusic.ui.component.QrCodeImage
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.LoginSyncHostViewModel
+import com.axo.etune.ui.component.QrCodeImage
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.LoginSyncHostViewModel
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.cancel
-import simpmusic.composeapp.generated.resources.login_sync_android_title
-import simpmusic.composeapp.generated.resources.login_sync_desktop_instructions
-import simpmusic.composeapp.generated.resources.login_sync_desktop_title
-import simpmusic.composeapp.generated.resources.login_sync_expired
-import simpmusic.composeapp.generated.resources.login_sync_new_code
-import simpmusic.composeapp.generated.resources.login_sync_no_network
-import simpmusic.composeapp.generated.resources.login_sync_phone_connected
-import simpmusic.composeapp.generated.resources.login_sync_pick_address
-import simpmusic.composeapp.generated.resources.login_sync_receive_failed
-import simpmusic.composeapp.generated.resources.login_sync_received
-import simpmusic.composeapp.generated.resources.login_sync_start_failed
-import simpmusic.composeapp.generated.resources.ok
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.cancel
+import etune.composeapp.generated.resources.login_sync_android_title
+import etune.composeapp.generated.resources.login_sync_desktop_instructions
+import etune.composeapp.generated.resources.login_sync_desktop_title
+import etune.composeapp.generated.resources.login_sync_expired
+import etune.composeapp.generated.resources.login_sync_new_code
+import etune.composeapp.generated.resources.login_sync_no_network
+import etune.composeapp.generated.resources.login_sync_phone_connected
+import etune.composeapp.generated.resources.login_sync_pick_address
+import etune.composeapp.generated.resources.login_sync_receive_failed
+import etune.composeapp.generated.resources.login_sync_received
+import etune.composeapp.generated.resources.login_sync_start_failed
+import etune.composeapp.generated.resources.ok
 
 @Composable
 actual fun LoginSyncDialog(onDismiss: () -> Unit) {

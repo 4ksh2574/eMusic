@@ -17,10 +17,10 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect
+package com.axo.etune.expect
 
 import com.maxrave.logger.Logger
-import com.maxrave.simpmusic.ui.mini_player.MiniPlayerManager
+import com.axo.etune.ui.mini_player.MiniPlayerManager
 
 actual fun toggleMiniPlayer() {
     Logger.d("MiniPlayer", "Toggle called, current state: ${MiniPlayerManager.isOpen}")

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.viewModel
+package com.axo.etune.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.domain.data.entities.DownloadState
@@ -28,26 +28,26 @@ import com.maxrave.domain.repository.LocalPlaylistRepository
 import com.maxrave.domain.repository.SongRepository
 import com.maxrave.domain.utils.collectResource
 import com.maxrave.domain.utils.toTrack
-import com.maxrave.simpmusic.viewModel.base.BaseViewModel
+import com.axo.etune.viewModel.base.BaseViewModel
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.firstOrNull
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import org.koin.core.component.inject
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.added_to_playlist
-import simpmusic.composeapp.generated.resources.added_to_queue
-import simpmusic.composeapp.generated.resources.delete_song_from_playlist
-import simpmusic.composeapp.generated.resources.downloading
-import simpmusic.composeapp.generated.resources.error
-import simpmusic.composeapp.generated.resources.error_occurred
-import simpmusic.composeapp.generated.resources.play_next
-import simpmusic.composeapp.generated.resources.removed_from_YouTube_playlist
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.added_to_playlist
+import etune.composeapp.generated.resources.added_to_queue
+import etune.composeapp.generated.resources.delete_song_from_playlist
+import etune.composeapp.generated.resources.downloading
+import etune.composeapp.generated.resources.error
+import etune.composeapp.generated.resources.error_occurred
+import etune.composeapp.generated.resources.play_next
+import etune.composeapp.generated.resources.removed_from_YouTube_playlist
 
 /**
  * Runs the bulk actions offered by
- * [com.maxrave.simpmusic.ui.component.selection.SelectedSongsBottomSheet].
+ * [com.axo.etune.ui.component.selection.SelectedSongsBottomSheet].
  *
  * Shared by every screen that offers multi-selection: the actions only ever need videoIds, so
  * they do not depend on which screen the selection was made on. The one exception is removing

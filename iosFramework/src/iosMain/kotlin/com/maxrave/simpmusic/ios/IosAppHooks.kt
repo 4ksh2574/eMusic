@@ -17,28 +17,28 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ios
+package com.axo.etune.ios
 
-import com.maxrave.simpmusic.MetricsBridge
-import com.maxrave.simpmusic.WebViewLinkBridge
-import com.maxrave.simpmusic.cast.CastBridge
+import com.axo.etune.MetricsBridge
+import com.axo.etune.WebViewLinkBridge
+import com.axo.etune.cast.CastBridge
 
-fun iosAppDidLaunch() = com.maxrave.simpmusic.iosAppDidLaunch()
+fun iosAppDidLaunch() = com.axo.etune.iosAppDidLaunch()
 
-fun iosAppDidBecomeActive() = com.maxrave.simpmusic.iosAppDidBecomeActive()
+fun iosAppDidBecomeActive() = com.axo.etune.iosAppDidBecomeActive()
 
-fun iosAppDidEnterBackground() = com.maxrave.simpmusic.iosAppDidEnterBackground()
+fun iosAppDidEnterBackground() = com.axo.etune.iosAppDidEnterBackground()
 
 fun iosHandleBackgroundSessionEvents(
     identifier: String,
     completion: () -> Unit,
-) = com.maxrave.simpmusic.iosHandleBackgroundSessionEvents(identifier, completion)
+) = com.axo.etune.iosHandleBackgroundSessionEvents(identifier, completion)
 
-fun iosSetCastBridge(bridge: CastBridge) = com.maxrave.simpmusic.iosSetCastBridge(bridge)
+fun iosSetCastBridge(bridge: CastBridge) = com.axo.etune.iosSetCastBridge(bridge)
 
-fun iosSetMetricsBridge(bridge: MetricsBridge) = com.maxrave.simpmusic.iosSetMetricsBridge(bridge)
+fun iosSetMetricsBridge(bridge: MetricsBridge) = com.axo.etune.iosSetMetricsBridge(bridge)
 
-fun iosSetWebViewLinkBridge(bridge: WebViewLinkBridge) = com.maxrave.simpmusic.iosSetWebViewLinkBridge(bridge)
+fun iosSetWebViewLinkBridge(bridge: WebViewLinkBridge) = com.axo.etune.iosSetWebViewLinkBridge(bridge)
 
 /** What Swift's GoogleCast listeners report (CastBridge.swift); composeApp's own object is not exported. */
 object CastEvents {
@@ -46,9 +46,9 @@ object CastEvents {
         ids: List<String>,
         names: List<String>,
         connectedId: String?,
-    ) = com.maxrave.simpmusic.cast.CastEvents.devicesChanged(ids, names, connectedId)
+    ) = com.axo.etune.cast.CastEvents.devicesChanged(ids, names, connectedId)
 
-    fun sessionChanged(deviceName: String?) = com.maxrave.simpmusic.cast.CastEvents.sessionChanged(deviceName)
+    fun sessionChanged(deviceName: String?) = com.axo.etune.cast.CastEvents.sessionChanged(deviceName)
 
     fun statusChanged(
         playing: Boolean,
@@ -56,5 +56,5 @@ object CastEvents {
         positionMs: Long,
         durationMs: Long,
         finished: Boolean,
-    ) = com.maxrave.simpmusic.cast.CastEvents.statusChanged(playing, buffering, positionMs, durationMs, finished)
+    ) = com.axo.etune.cast.CastEvents.statusChanged(playing, buffering, positionMs, durationMs, finished)
 }

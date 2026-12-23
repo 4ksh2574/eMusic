@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.player
+package com.axo.etune.ui.screen.player
 
 import com.maxrave.domain.data.model.browse.album.Track
 

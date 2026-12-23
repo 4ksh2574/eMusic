@@ -19,7 +19,7 @@
 
 @file:Suppress("ktlint:standard:no-wildcard-imports")
 
-package com.maxrave.simpmusic.viewModel
+package com.axo.etune.viewModel
 
 import androidx.compose.ui.graphics.Color
 import androidx.lifecycle.viewModelScope
@@ -47,10 +47,10 @@ import com.maxrave.domain.utils.toPlaylistEntity
 import com.maxrave.domain.utils.toSongEntity
 import com.maxrave.domain.utils.toTrack
 import com.maxrave.logger.Logger
-import com.maxrave.simpmusic.viewModel.PlaylistUIState.Error
-import com.maxrave.simpmusic.viewModel.PlaylistUIState.Loading
-import com.maxrave.simpmusic.viewModel.PlaylistUIState.Success
-import com.maxrave.simpmusic.viewModel.base.BaseViewModel
+import com.axo.etune.viewModel.PlaylistUIState.Error
+import com.axo.etune.viewModel.PlaylistUIState.Loading
+import com.axo.etune.viewModel.PlaylistUIState.Success
+import com.axo.etune.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO
 import kotlinx.coroutines.Job
@@ -67,19 +67,19 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import org.koin.core.component.inject
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.auto_created_by_youtube_music
-import simpmusic.composeapp.generated.resources.downloading
-import simpmusic.composeapp.generated.resources.error
-import simpmusic.composeapp.generated.resources.playlist
-import simpmusic.composeapp.generated.resources.playlist_is_empty
-import simpmusic.composeapp.generated.resources.radio
-import simpmusic.composeapp.generated.resources.radio_not_available
-import simpmusic.composeapp.generated.resources.shuffle
-import simpmusic.composeapp.generated.resources.shuffle_not_available
-import simpmusic.composeapp.generated.resources.synced
-import simpmusic.composeapp.generated.resources.syncing
-import simpmusic.composeapp.generated.resources.view_count
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.auto_created_by_youtube_music
+import etune.composeapp.generated.resources.downloading
+import etune.composeapp.generated.resources.error
+import etune.composeapp.generated.resources.playlist
+import etune.composeapp.generated.resources.playlist_is_empty
+import etune.composeapp.generated.resources.radio
+import etune.composeapp.generated.resources.radio_not_available
+import etune.composeapp.generated.resources.shuffle
+import etune.composeapp.generated.resources.shuffle_not_available
+import etune.composeapp.generated.resources.synced
+import etune.composeapp.generated.resources.syncing
+import etune.composeapp.generated.resources.view_count
 import com.maxrave.ktorext.network.AppNetwork
 
 class PlaylistViewModel(

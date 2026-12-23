@@ -473,7 +473,7 @@ fun handleBackgroundDownloadEvents(
 }
 
 // Top level, not in a companion: Kotlin/Native allows no fields in the companion of an ObjC subclass.
-private const val BACKGROUND_SESSION_IDENTIFIER = "com.maxrave.simpmusic.downloads"
+private const val BACKGROUND_SESSION_IDENTIFIER = "com.axo.etune.downloads"
 
 /**
  * One background NSURLSession for every audio download. Tasks are named by the download file's key, so

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.viewModel
+package com.axo.etune.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.domain.data.model.comments.CommentLikeState
@@ -26,18 +26,18 @@ import com.maxrave.domain.data.model.comments.YouTubeCommentsHeader
 import com.maxrave.domain.manager.DataStoreManager
 import com.maxrave.domain.repository.SongRepository
 import com.maxrave.domain.utils.Resource
-import com.maxrave.simpmusic.viewModel.base.BaseViewModel
+import com.axo.etune.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.comment_post_error
-import simpmusic.composeapp.generated.resources.comments_load_error
-import simpmusic.composeapp.generated.resources.comments_need_channel
-import simpmusic.composeapp.generated.resources.error
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.comment_post_error
+import etune.composeapp.generated.resources.comments_load_error
+import etune.composeapp.generated.resources.comments_need_channel
+import etune.composeapp.generated.resources.error
 
 enum class CommentsStatus { LOADING, LOADED, TURNED_OFF, ERROR }
 

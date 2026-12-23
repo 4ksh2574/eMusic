@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.viewModel
+package com.axo.etune.viewModel
 
 import androidx.compose.ui.graphics.Color
 import androidx.lifecycle.viewModelScope
@@ -57,8 +57,8 @@ import com.maxrave.domain.utils.toSongEntity
 import com.maxrave.domain.utils.toTrack
 import com.maxrave.logger.LogLevel
 import com.maxrave.logger.Logger
-import com.maxrave.simpmusic.pagination.PagingActions
-import com.maxrave.simpmusic.viewModel.base.BaseViewModel
+import com.axo.etune.pagination.PagingActions
+import com.axo.etune.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO
 import kotlinx.coroutines.Job
@@ -83,27 +83,27 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.datetime.LocalDateTime
 import org.koin.core.component.inject
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.add_to_queue
-import simpmusic.composeapp.generated.resources.added_to_playlist
-import simpmusic.composeapp.generated.resources.added_to_queue
-import simpmusic.composeapp.generated.resources.added_to_youtube_playlist
-import simpmusic.composeapp.generated.resources.can_t_add_to_youtube_playlist
-import simpmusic.composeapp.generated.resources.can_t_delete_from_youtube_playlist
-import simpmusic.composeapp.generated.resources.delete
-import simpmusic.composeapp.generated.resources.delete_song_from_playlist
-import simpmusic.composeapp.generated.resources.error
-import simpmusic.composeapp.generated.resources.playlist
-import simpmusic.composeapp.generated.resources.playlist_is_empty
-import simpmusic.composeapp.generated.resources.removed_from_YouTube_playlist
-import simpmusic.composeapp.generated.resources.suggest
-import simpmusic.composeapp.generated.resources.synced
-import simpmusic.composeapp.generated.resources.syncing
-import simpmusic.composeapp.generated.resources.unsynced
-import simpmusic.composeapp.generated.resources.unsyncing
-import simpmusic.composeapp.generated.resources.updated
-import simpmusic.composeapp.generated.resources.updated_to_youtube_playlist
-import simpmusic.composeapp.generated.resources.updating
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.add_to_queue
+import etune.composeapp.generated.resources.added_to_playlist
+import etune.composeapp.generated.resources.added_to_queue
+import etune.composeapp.generated.resources.added_to_youtube_playlist
+import etune.composeapp.generated.resources.can_t_add_to_youtube_playlist
+import etune.composeapp.generated.resources.can_t_delete_from_youtube_playlist
+import etune.composeapp.generated.resources.delete
+import etune.composeapp.generated.resources.delete_song_from_playlist
+import etune.composeapp.generated.resources.error
+import etune.composeapp.generated.resources.playlist
+import etune.composeapp.generated.resources.playlist_is_empty
+import etune.composeapp.generated.resources.removed_from_YouTube_playlist
+import etune.composeapp.generated.resources.suggest
+import etune.composeapp.generated.resources.synced
+import etune.composeapp.generated.resources.syncing
+import etune.composeapp.generated.resources.unsynced
+import etune.composeapp.generated.resources.unsyncing
+import etune.composeapp.generated.resources.updated
+import etune.composeapp.generated.resources.updated_to_youtube_playlist
+import etune.composeapp.generated.resources.updating
 import com.maxrave.ktorext.network.AppNetwork
 
 class LocalPlaylistViewModel(

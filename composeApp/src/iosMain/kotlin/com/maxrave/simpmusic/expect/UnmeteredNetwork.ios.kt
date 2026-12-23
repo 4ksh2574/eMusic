@@ -18,7 +18,7 @@
  */
 
 @file:OptIn(kotlinx.cinterop.ExperimentalForeignApi::class)
-package com.maxrave.simpmusic.expect
+package com.axo.etune.expect
 
 import platform.Network.*
 import platform.darwin.dispatch_get_main_queue

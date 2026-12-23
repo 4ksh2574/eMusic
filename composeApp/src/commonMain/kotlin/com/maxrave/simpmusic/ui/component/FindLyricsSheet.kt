@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.animation.animateContentSize
 import androidx.compose.foundation.background
@@ -76,34 +76,34 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.maxrave.domain.data.model.lyrics.LyricsCandidate
 import com.maxrave.domain.extension.decodeHtmlEntities
 import com.maxrave.domain.utils.toSyncedLyrics
-import com.maxrave.simpmusic.expect.ui.VerticalScrollBar
-import com.maxrave.simpmusic.extension.formatDuration
-import com.maxrave.simpmusic.ui.icon.Check
-import com.maxrave.simpmusic.ui.icon.Refresh
-import com.maxrave.simpmusic.ui.icon.Search
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.scaledSp
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.FindLyricsUiState
-import com.maxrave.simpmusic.viewModel.FindLyricsViewModel
-import com.maxrave.simpmusic.viewModel.SharedViewModel
-import com.maxrave.simpmusic.viewModel.provider
+import com.axo.etune.expect.ui.VerticalScrollBar
+import com.axo.etune.extension.formatDuration
+import com.axo.etune.ui.icon.Check
+import com.axo.etune.ui.icon.Refresh
+import com.axo.etune.ui.icon.Search
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.scaledSp
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.FindLyricsUiState
+import com.axo.etune.viewModel.FindLyricsViewModel
+import com.axo.etune.viewModel.SharedViewModel
+import com.axo.etune.viewModel.provider
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.artist
-import simpmusic.composeapp.generated.resources.back_to_automatic_lyrics
-import simpmusic.composeapp.generated.resources.find_lyrics_no_answer
-import simpmusic.composeapp.generated.resources.find_lyrics_nothing
-import simpmusic.composeapp.generated.resources.find_other_lyrics
-import simpmusic.composeapp.generated.resources.line_synced
-import simpmusic.composeapp.generated.resources.lyrics_sources_off
-import simpmusic.composeapp.generated.resources.rich_synced
-import simpmusic.composeapp.generated.resources.search
-import simpmusic.composeapp.generated.resources.title
-import simpmusic.composeapp.generated.resources.unsynced
-import simpmusic.composeapp.generated.resources.use_these_lyrics
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.artist
+import etune.composeapp.generated.resources.back_to_automatic_lyrics
+import etune.composeapp.generated.resources.find_lyrics_no_answer
+import etune.composeapp.generated.resources.find_lyrics_nothing
+import etune.composeapp.generated.resources.find_other_lyrics
+import etune.composeapp.generated.resources.line_synced
+import etune.composeapp.generated.resources.lyrics_sources_off
+import etune.composeapp.generated.resources.rich_synced
+import etune.composeapp.generated.resources.search
+import etune.composeapp.generated.resources.title
+import etune.composeapp.generated.resources.unsynced
+import etune.composeapp.generated.resources.use_these_lyrics
 
 /**
  * Copies of a song's lyrics from every source the user has on, to choose from. It searches for the song as

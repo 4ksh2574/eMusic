@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.mini_player
+package com.axo.etune.ui.mini_player
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateContentSize
@@ -79,28 +79,28 @@ import coil3.compose.AsyncImage
 import com.maxrave.domain.data.model.streams.TimeLine
 import com.maxrave.domain.manager.DataStoreManager
 import com.maxrave.domain.mediaservice.handler.ControlState
-import com.maxrave.simpmusic.extension.LeftToRight
-import com.maxrave.simpmusic.extension.titleMarquee
-import com.maxrave.simpmusic.ui.component.rememberHolderPainter
-import com.maxrave.simpmusic.extension.parseRichSyncWords
-import com.maxrave.simpmusic.ui.component.PlayPauseButton
-import com.maxrave.simpmusic.ui.component.RichSyncLyricsLineItem
-import com.maxrave.simpmusic.ui.component.RippleIconButton
-import com.maxrave.simpmusic.ui.icon.Favorite
-import com.maxrave.simpmusic.ui.icon.FavoriteBorder
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.icon.SkipNext
-import com.maxrave.simpmusic.ui.icon.SkipPrevious
-import com.maxrave.simpmusic.ui.icon.VolumeOff
-import com.maxrave.simpmusic.ui.icon.VolumeUp
-import com.maxrave.simpmusic.ui.theme.ArtworkShape
-import com.maxrave.simpmusic.ui.theme.scaledSp
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.NowPlayingScreenData
-import com.maxrave.simpmusic.viewModel.UIEvent
+import com.axo.etune.extension.LeftToRight
+import com.axo.etune.extension.titleMarquee
+import com.axo.etune.ui.component.rememberHolderPainter
+import com.axo.etune.extension.parseRichSyncWords
+import com.axo.etune.ui.component.PlayPauseButton
+import com.axo.etune.ui.component.RichSyncLyricsLineItem
+import com.axo.etune.ui.component.RippleIconButton
+import com.axo.etune.ui.icon.Favorite
+import com.axo.etune.ui.icon.FavoriteBorder
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.icon.SkipNext
+import com.axo.etune.ui.icon.SkipPrevious
+import com.axo.etune.ui.icon.VolumeOff
+import com.axo.etune.ui.icon.VolumeUp
+import com.axo.etune.ui.theme.ArtworkShape
+import com.axo.etune.ui.theme.scaledSp
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.NowPlayingScreenData
+import com.axo.etune.viewModel.UIEvent
 import org.jetbrains.compose.resources.painterResource
 import org.koin.compose.koinInject
-import simpmusic.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.Res
 
 @Composable
 private fun MiniPlayerSeekBar(

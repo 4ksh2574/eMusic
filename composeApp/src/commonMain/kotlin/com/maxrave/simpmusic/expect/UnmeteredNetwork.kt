@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect
+package com.axo.etune.expect
 
 /**
  * Whether the device is on a network the system does not meter, such as Wi-Fi. Smart downloads only

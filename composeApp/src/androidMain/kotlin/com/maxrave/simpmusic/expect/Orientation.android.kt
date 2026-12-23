@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect
+package com.axo.etune.expect
 
 import android.content.Context
 import android.content.res.Configuration

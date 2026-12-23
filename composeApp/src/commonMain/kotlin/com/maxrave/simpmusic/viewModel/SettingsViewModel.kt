@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.viewModel
+package com.axo.etune.viewModel
 
 import androidx.lifecycle.viewModelScope
 import coil3.PlatformContext
@@ -63,12 +63,12 @@ import com.maxrave.domain.repository.SongRepository
 import com.maxrave.domain.utils.LocalResource
 import com.maxrave.logger.LogLevel
 import com.maxrave.logger.Logger
-import com.maxrave.simpmusic.expect.isOnUnmeteredNetwork
-import com.maxrave.simpmusic.ui.component.LiquidGlassLook
-import com.maxrave.simpmusic.ui.theme.TEXT_SIZE_KEY
-import com.maxrave.simpmusic.ui.theme.TextSize
-import com.maxrave.simpmusic.ui.theme.toTextSize
-import com.maxrave.simpmusic.viewModel.base.BaseViewModel
+import com.axo.etune.expect.isOnUnmeteredNetwork
+import com.axo.etune.ui.component.LiquidGlassLook
+import com.axo.etune.ui.theme.TEXT_SIZE_KEY
+import com.axo.etune.ui.theme.TextSize
+import com.axo.etune.ui.theme.toTextSize
+import com.axo.etune.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO
 import kotlinx.coroutines.Job
@@ -97,38 +97,38 @@ import org.simpmusic.teal.TealOutcome
 import org.simpmusic.teal.checkTealLogin
 import org.simpmusic.teal.resolveTealAccount
 import com.maxrave.domain.manager.TealSessionData
-import com.maxrave.simpmusic.expect.openUrl
-import simpmusic.composeapp.generated.resources.librefm_login_failed
-import simpmusic.composeapp.generated.resources.listenbrainz_server_invalid
-import simpmusic.composeapp.generated.resources.teal_handle_not_found
-import simpmusic.composeapp.generated.resources.teal_login_failed
+import com.axo.etune.expect.openUrl
+import etune.composeapp.generated.resources.librefm_login_failed
+import etune.composeapp.generated.resources.listenbrainz_server_invalid
+import etune.composeapp.generated.resources.teal_handle_not_found
+import etune.composeapp.generated.resources.teal_login_failed
 import org.simpmusic.listenbrainz.validateToken as validateListenBrainzToken
 import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.getString as formatString
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.backup_create_failed
-import simpmusic.composeapp.generated.resources.backup_create_success
-import simpmusic.composeapp.generated.resources.backup_in_progress
-import simpmusic.composeapp.generated.resources.cancel
-import simpmusic.composeapp.generated.resources.clear_canvas_cache
-import simpmusic.composeapp.generated.resources.clear_listening_history
-import simpmusic.composeapp.generated.resources.clear_downloaded_cache
-import simpmusic.composeapp.generated.resources.clear_listening_history_done
-import simpmusic.composeapp.generated.resources.clear_player_cache
-import simpmusic.composeapp.generated.resources.clear_thumbnail_cache
-import simpmusic.composeapp.generated.resources.downloading_liked_songs
-import simpmusic.composeapp.generated.resources.error
-import simpmusic.composeapp.generated.resources.listenbrainz_token_check_failed
-import simpmusic.composeapp.generated.resources.listenbrainz_token_invalid
-import simpmusic.composeapp.generated.resources.log_out_confirm_message
-import simpmusic.composeapp.generated.resources.logged_in_as
-import simpmusic.composeapp.generated.resources.restore_failed
-import simpmusic.composeapp.generated.resources.restore_in_progress
-import simpmusic.composeapp.generated.resources.romanization_japanese_dict_failed
-import simpmusic.composeapp.generated.resources.romanization_japanese_dict_ready
-import simpmusic.composeapp.generated.resources.smart_downloads_downloading
-import simpmusic.composeapp.generated.resources.smart_downloads_waiting_for_wifi
-import simpmusic.composeapp.generated.resources.warning
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.backup_create_failed
+import etune.composeapp.generated.resources.backup_create_success
+import etune.composeapp.generated.resources.backup_in_progress
+import etune.composeapp.generated.resources.cancel
+import etune.composeapp.generated.resources.clear_canvas_cache
+import etune.composeapp.generated.resources.clear_listening_history
+import etune.composeapp.generated.resources.clear_downloaded_cache
+import etune.composeapp.generated.resources.clear_listening_history_done
+import etune.composeapp.generated.resources.clear_player_cache
+import etune.composeapp.generated.resources.clear_thumbnail_cache
+import etune.composeapp.generated.resources.downloading_liked_songs
+import etune.composeapp.generated.resources.error
+import etune.composeapp.generated.resources.listenbrainz_token_check_failed
+import etune.composeapp.generated.resources.listenbrainz_token_invalid
+import etune.composeapp.generated.resources.log_out_confirm_message
+import etune.composeapp.generated.resources.logged_in_as
+import etune.composeapp.generated.resources.restore_failed
+import etune.composeapp.generated.resources.restore_in_progress
+import etune.composeapp.generated.resources.romanization_japanese_dict_failed
+import etune.composeapp.generated.resources.romanization_japanese_dict_ready
+import etune.composeapp.generated.resources.smart_downloads_downloading
+import etune.composeapp.generated.resources.smart_downloads_waiting_for_wifi
+import etune.composeapp.generated.resources.warning
 import kotlin.coroutines.cancellation.CancellationException
 import kotlin.time.Clock
 

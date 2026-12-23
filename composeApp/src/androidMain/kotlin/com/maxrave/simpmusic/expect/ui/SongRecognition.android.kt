@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect.ui
+package com.axo.etune.expect.ui
 
 import android.Manifest
 import android.content.pm.PackageManager
@@ -84,48 +84,48 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.maxrave.domain.utils.Telemetry
-import com.maxrave.simpmusic.extension.findActivity
-import com.maxrave.simpmusic.recognition.Recognition
-import com.maxrave.simpmusic.recognition.SongRecognizer
-import com.maxrave.simpmusic.ui.component.RecognitionHistoryList
-import com.maxrave.simpmusic.ui.component.SurfaceDarkColors
-import com.maxrave.simpmusic.ui.component.rememberSurfaceDarkColors
-import com.maxrave.simpmusic.ui.icon.ArrowBackIosNew
-import com.maxrave.simpmusic.ui.icon.Close
-import com.maxrave.simpmusic.ui.icon.CloudOff
-import com.maxrave.simpmusic.ui.icon.GraphicEq
-import com.maxrave.simpmusic.ui.icon.History
-import com.maxrave.simpmusic.ui.icon.MicOff
-import com.maxrave.simpmusic.ui.icon.MusicNote
-import com.maxrave.simpmusic.ui.icon.MusicOff
-import com.maxrave.simpmusic.ui.icon.Refresh
-import com.maxrave.simpmusic.ui.icon.Replay
-import com.maxrave.simpmusic.ui.icon.Search
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.ArtworkShape
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.RecognitionHistoryViewModel
+import com.axo.etune.extension.findActivity
+import com.axo.etune.recognition.Recognition
+import com.axo.etune.recognition.SongRecognizer
+import com.axo.etune.ui.component.RecognitionHistoryList
+import com.axo.etune.ui.component.SurfaceDarkColors
+import com.axo.etune.ui.component.rememberSurfaceDarkColors
+import com.axo.etune.ui.icon.ArrowBackIosNew
+import com.axo.etune.ui.icon.Close
+import com.axo.etune.ui.icon.CloudOff
+import com.axo.etune.ui.icon.GraphicEq
+import com.axo.etune.ui.icon.History
+import com.axo.etune.ui.icon.MicOff
+import com.axo.etune.ui.icon.MusicNote
+import com.axo.etune.ui.icon.MusicOff
+import com.axo.etune.ui.icon.Refresh
+import com.axo.etune.ui.icon.Replay
+import com.axo.etune.ui.icon.Search
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.ArtworkShape
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.RecognitionHistoryViewModel
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.clear
-import simpmusic.composeapp.generated.resources.login_sync_open_settings
-import simpmusic.composeapp.generated.resources.recognize_allow_mic
-import simpmusic.composeapp.generated.resources.recognize_failed
-import simpmusic.composeapp.generated.resources.recognize_failed_hint
-import simpmusic.composeapp.generated.resources.recognize_find
-import simpmusic.composeapp.generated.resources.recognize_history
-import simpmusic.composeapp.generated.resources.recognize_identifying
-import simpmusic.composeapp.generated.resources.recognize_listen_again
-import simpmusic.composeapp.generated.resources.recognize_listening
-import simpmusic.composeapp.generated.resources.recognize_listening_hint
-import simpmusic.composeapp.generated.resources.recognize_mic_hint
-import simpmusic.composeapp.generated.resources.recognize_mic_needed
-import simpmusic.composeapp.generated.resources.recognize_no_match
-import simpmusic.composeapp.generated.resources.recognize_no_match_hint
-import simpmusic.composeapp.generated.resources.recognize_song
-import simpmusic.composeapp.generated.resources.recognize_try_again
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.clear
+import etune.composeapp.generated.resources.login_sync_open_settings
+import etune.composeapp.generated.resources.recognize_allow_mic
+import etune.composeapp.generated.resources.recognize_failed
+import etune.composeapp.generated.resources.recognize_failed_hint
+import etune.composeapp.generated.resources.recognize_find
+import etune.composeapp.generated.resources.recognize_history
+import etune.composeapp.generated.resources.recognize_identifying
+import etune.composeapp.generated.resources.recognize_listen_again
+import etune.composeapp.generated.resources.recognize_listening
+import etune.composeapp.generated.resources.recognize_listening_hint
+import etune.composeapp.generated.resources.recognize_mic_hint
+import etune.composeapp.generated.resources.recognize_mic_needed
+import etune.composeapp.generated.resources.recognize_no_match
+import etune.composeapp.generated.resources.recognize_no_match_hint
+import etune.composeapp.generated.resources.recognize_song
+import etune.composeapp.generated.resources.recognize_try_again
 
 private val OrbSize = 236.dp
 private val CoreSize = 118.dp

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect.ui
+package com.axo.etune.expect.ui
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -72,41 +72,41 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.maxrave.domain.data.model.loginsync.LoginSyncException
-import com.maxrave.simpmusic.ui.component.rememberSurfaceDarkColors
-import com.maxrave.simpmusic.ui.icon.Close
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.LoginSyncSenderViewModel
-import com.maxrave.simpmusic.viewModel.LoginSyncSenderViewModel.Step
+import com.axo.etune.ui.component.rememberSurfaceDarkColors
+import com.axo.etune.ui.icon.Close
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.LoginSyncSenderViewModel
+import com.axo.etune.viewModel.LoginSyncSenderViewModel.Step
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.cancel
-import simpmusic.composeapp.generated.resources.library_sync_logins_declined
-import simpmusic.composeapp.generated.resources.library_sync_logins_waiting
-import simpmusic.composeapp.generated.resources.library_sync_send_logins_paired
-import simpmusic.composeapp.generated.resources.login_sync_allow_camera
-import simpmusic.composeapp.generated.resources.login_sync_android_title
-import simpmusic.composeapp.generated.resources.login_sync_camera_blocked
-import simpmusic.composeapp.generated.resources.login_sync_camera_needed
-import simpmusic.composeapp.generated.resources.login_sync_choose_title
-import simpmusic.composeapp.generated.resources.login_sync_code_expired
-import simpmusic.composeapp.generated.resources.login_sync_connecting
-import simpmusic.composeapp.generated.resources.login_sync_failed
-import simpmusic.composeapp.generated.resources.login_sync_no_camera
-import simpmusic.composeapp.generated.resources.login_sync_nothing_signed_in
-import simpmusic.composeapp.generated.resources.login_sync_open_settings
-import simpmusic.composeapp.generated.resources.login_sync_scan_hint
-import simpmusic.composeapp.generated.resources.login_sync_send
-import simpmusic.composeapp.generated.resources.login_sync_sending
-import simpmusic.composeapp.generated.resources.login_sync_sent
-import simpmusic.composeapp.generated.resources.login_sync_trust
-import simpmusic.composeapp.generated.resources.login_sync_trust_message
-import simpmusic.composeapp.generated.resources.login_sync_trust_title
-import simpmusic.composeapp.generated.resources.login_sync_unreachable
-import simpmusic.composeapp.generated.resources.ok
-import simpmusic.composeapp.generated.resources.retry
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.cancel
+import etune.composeapp.generated.resources.library_sync_logins_declined
+import etune.composeapp.generated.resources.library_sync_logins_waiting
+import etune.composeapp.generated.resources.library_sync_send_logins_paired
+import etune.composeapp.generated.resources.login_sync_allow_camera
+import etune.composeapp.generated.resources.login_sync_android_title
+import etune.composeapp.generated.resources.login_sync_camera_blocked
+import etune.composeapp.generated.resources.login_sync_camera_needed
+import etune.composeapp.generated.resources.login_sync_choose_title
+import etune.composeapp.generated.resources.login_sync_code_expired
+import etune.composeapp.generated.resources.login_sync_connecting
+import etune.composeapp.generated.resources.login_sync_failed
+import etune.composeapp.generated.resources.login_sync_no_camera
+import etune.composeapp.generated.resources.login_sync_nothing_signed_in
+import etune.composeapp.generated.resources.login_sync_open_settings
+import etune.composeapp.generated.resources.login_sync_scan_hint
+import etune.composeapp.generated.resources.login_sync_send
+import etune.composeapp.generated.resources.login_sync_sending
+import etune.composeapp.generated.resources.login_sync_sent
+import etune.composeapp.generated.resources.login_sync_trust
+import etune.composeapp.generated.resources.login_sync_trust_message
+import etune.composeapp.generated.resources.login_sync_trust_title
+import etune.composeapp.generated.resources.login_sync_unreachable
+import etune.composeapp.generated.resources.ok
+import etune.composeapp.generated.resources.retry
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

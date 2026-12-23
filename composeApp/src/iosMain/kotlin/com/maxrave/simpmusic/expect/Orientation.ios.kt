@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect
+package com.axo.etune.expect
 import platform.UIKit.*
 actual fun currentOrientation(): Orientation = when (activeWindow()?.windowScene?.interfaceOrientation) {
     UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight -> Orientation.LANDSCAPE

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.extension
+package com.axo.etune.extension
 
 internal actual fun formatPlaybackSpeed(speed: Float): String = String.format("%.1f", speed)
 

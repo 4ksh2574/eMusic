@@ -53,7 +53,7 @@ import kotlin.coroutines.resume
  * package iOS manages; its location is kept relative to the home folder, which moves between installs.
  */
 internal object IosVideoDownloads {
-    private const val IDENTIFIER = "com.maxrave.simpmusic.video-downloads"
+    private const val IDENTIFIER = "com.axo.etune.video-downloads"
     private const val KEY_PREFIX = "videoDownload."
 
     // Keyed by the task's description, "<videoId>|<uuid>": a cancelled task's last callback can arrive

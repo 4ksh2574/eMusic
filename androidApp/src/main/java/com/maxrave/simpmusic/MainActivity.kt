@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic
+package com.axo.etune
 
 import android.Manifest
 import android.content.ComponentName
@@ -57,11 +57,11 @@ import com.maxrave.domain.mediaservice.handler.ToastType
 import com.maxrave.domain.repository.LibrarySyncPhoneRepository
 import com.maxrave.logger.Logger
 import com.maxrave.media3.di.setServiceActivitySession
-import com.maxrave.simpmusic.service.rss.RssFeedNotifyWork
-import com.maxrave.simpmusic.service.test.notification.NotifyWork
-import com.maxrave.simpmusic.utils.ComposeResUtils
-import com.maxrave.simpmusic.utils.VersionManager
-import com.maxrave.simpmusic.viewModel.SharedViewModel
+import com.axo.etune.service.rss.RssFeedNotifyWork
+import com.axo.etune.service.test.notification.NotifyWork
+import com.axo.etune.utils.ComposeResUtils
+import com.axo.etune.utils.VersionManager
+import com.axo.etune.viewModel.SharedViewModel
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import org.koin.android.ext.android.inject

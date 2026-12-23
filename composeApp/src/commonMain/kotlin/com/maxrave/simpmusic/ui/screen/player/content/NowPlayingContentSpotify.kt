@@ -19,9 +19,9 @@
 
 @file:OptIn(ExperimentalMaterial3Api::class)
 
-package com.maxrave.simpmusic.ui.screen.player.content
+package com.axo.etune.ui.screen.player.content
 
-import com.maxrave.simpmusic.ui.tips.FeatureTip
+import com.axo.etune.ui.tips.FeatureTip
 import androidx.compose.animation.Animatable
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.Crossfade
@@ -123,99 +123,99 @@ import coil3.request.crossfade
 import com.kmpalette.rememberPaletteState
 import com.maxrave.common.Config.MAIN_PLAYER
 import com.maxrave.domain.mediaservice.handler.RepeatState
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.expect.ui.MediaPlayerView
-import com.maxrave.simpmusic.expect.ui.MediaPlayerViewWithSubtitle
-import com.maxrave.simpmusic.expect.ui.toImageBitmap
-import com.maxrave.simpmusic.extension.LeftToRight
-import com.maxrave.simpmusic.extension.elapsedLabel
-import com.maxrave.simpmusic.extension.formatDuration
-import com.maxrave.simpmusic.extension.lengthLabel
-import com.maxrave.simpmusic.extension.mouseDragScroll
-import com.maxrave.simpmusic.extension.getColorFromPalette
-import com.maxrave.simpmusic.extension.getScreenSizeInfo
-import com.maxrave.simpmusic.extension.isElementVisible
-import com.maxrave.simpmusic.extension.parseTimestampToMilliseconds
-import com.maxrave.simpmusic.extension.smoothScrimBrush
-import com.maxrave.simpmusic.extension.titleMarquee
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.component.LyricText
-import com.maxrave.simpmusic.ui.component.AIBadge
-import com.maxrave.simpmusic.ui.component.DescriptionView
-import com.maxrave.simpmusic.ui.component.ExplicitBadge
-import com.maxrave.simpmusic.ui.component.HeartCheckBox
-import com.maxrave.simpmusic.ui.component.LyricsOffsetBar
-import com.maxrave.simpmusic.ui.component.LyricsView
-import com.maxrave.simpmusic.ui.component.PlayPauseButton
-import com.maxrave.simpmusic.ui.component.PlayerControlLayout
-import com.maxrave.simpmusic.ui.component.ValueSlider
-import com.maxrave.simpmusic.ui.component.hasTiming
-import com.maxrave.simpmusic.ui.component.lyrics.ShareLyricsSheet
-import com.maxrave.simpmusic.ui.component.lyrics.toShareLyricsLines
-import com.maxrave.simpmusic.ui.component.rememberHolderPainter
-import com.maxrave.simpmusic.ui.icon.AvTimer
-import com.maxrave.simpmusic.ui.icon.CommentOutline
-import com.maxrave.simpmusic.ui.icon.Forward5
-import com.maxrave.simpmusic.ui.icon.Fullscreen
-import com.maxrave.simpmusic.ui.icon.Headphones
-import com.maxrave.simpmusic.ui.icon.Info
-import com.maxrave.simpmusic.ui.icon.MoreVert
-import com.maxrave.simpmusic.ui.icon.PlaylistAdd
-import com.maxrave.simpmusic.ui.icon.QueueMusic
-import com.maxrave.simpmusic.ui.icon.Replay5
-import com.maxrave.simpmusic.ui.icon.Share
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.icon.Subtitles
-import com.maxrave.simpmusic.ui.icon.SubtitlesOff
-import com.maxrave.simpmusic.ui.icon.ThumbsUpDown
-import com.maxrave.simpmusic.ui.screen.player.content.applemusic.AudioOutputSheetHost
-import com.maxrave.simpmusic.ui.theme.ArtworkShape
-import com.maxrave.simpmusic.ui.theme.blackMoreOverlay
-import com.maxrave.simpmusic.ui.theme.overlay
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.LyricsProvider
-import com.maxrave.simpmusic.viewModel.UIEvent
+import com.axo.etune.Platform
+import com.axo.etune.expect.ui.MediaPlayerView
+import com.axo.etune.expect.ui.MediaPlayerViewWithSubtitle
+import com.axo.etune.expect.ui.toImageBitmap
+import com.axo.etune.extension.LeftToRight
+import com.axo.etune.extension.elapsedLabel
+import com.axo.etune.extension.formatDuration
+import com.axo.etune.extension.lengthLabel
+import com.axo.etune.extension.mouseDragScroll
+import com.axo.etune.extension.getColorFromPalette
+import com.axo.etune.extension.getScreenSizeInfo
+import com.axo.etune.extension.isElementVisible
+import com.axo.etune.extension.parseTimestampToMilliseconds
+import com.axo.etune.extension.smoothScrimBrush
+import com.axo.etune.extension.titleMarquee
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.component.LyricText
+import com.axo.etune.ui.component.AIBadge
+import com.axo.etune.ui.component.DescriptionView
+import com.axo.etune.ui.component.ExplicitBadge
+import com.axo.etune.ui.component.HeartCheckBox
+import com.axo.etune.ui.component.LyricsOffsetBar
+import com.axo.etune.ui.component.LyricsView
+import com.axo.etune.ui.component.PlayPauseButton
+import com.axo.etune.ui.component.PlayerControlLayout
+import com.axo.etune.ui.component.ValueSlider
+import com.axo.etune.ui.component.hasTiming
+import com.axo.etune.ui.component.lyrics.ShareLyricsSheet
+import com.axo.etune.ui.component.lyrics.toShareLyricsLines
+import com.axo.etune.ui.component.rememberHolderPainter
+import com.axo.etune.ui.icon.AvTimer
+import com.axo.etune.ui.icon.CommentOutline
+import com.axo.etune.ui.icon.Forward5
+import com.axo.etune.ui.icon.Fullscreen
+import com.axo.etune.ui.icon.Headphones
+import com.axo.etune.ui.icon.Info
+import com.axo.etune.ui.icon.MoreVert
+import com.axo.etune.ui.icon.PlaylistAdd
+import com.axo.etune.ui.icon.QueueMusic
+import com.axo.etune.ui.icon.Replay5
+import com.axo.etune.ui.icon.Share
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.icon.Subtitles
+import com.axo.etune.ui.icon.SubtitlesOff
+import com.axo.etune.ui.icon.ThumbsUpDown
+import com.axo.etune.ui.screen.player.content.applemusic.AudioOutputSheetHost
+import com.axo.etune.ui.theme.ArtworkShape
+import com.axo.etune.ui.theme.blackMoreOverlay
+import com.axo.etune.ui.theme.overlay
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.LyricsProvider
+import com.axo.etune.viewModel.UIEvent
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.artists
-import simpmusic.composeapp.generated.resources.audio_output
-import simpmusic.composeapp.generated.resources.comments
-import simpmusic.composeapp.generated.resources.description
-import simpmusic.composeapp.generated.resources.kugou
-import simpmusic.composeapp.generated.resources.like_and_dislike
-import simpmusic.composeapp.generated.resources.line_synced
-import simpmusic.composeapp.generated.resources.lrc_red
-import simpmusic.composeapp.generated.resources.lyrics
-import simpmusic.composeapp.generated.resources.lyrics_offset
-import simpmusic.composeapp.generated.resources.lyrics_provided_by
-import simpmusic.composeapp.generated.resources.lyrics_provider_betterlyrics
-import simpmusic.composeapp.generated.resources.lyrics_provider_lrc
-import simpmusic.composeapp.generated.resources.lyrics_provider_simpmusic
-import simpmusic.composeapp.generated.resources.lyrics_provider_youtube
-import simpmusic.composeapp.generated.resources.netease
-import simpmusic.composeapp.generated.resources.now_playing_upper
-import simpmusic.composeapp.generated.resources.offline_mode
-import simpmusic.composeapp.generated.resources.playing_on_device
-import simpmusic.composeapp.generated.resources.published_at
-import simpmusic.composeapp.generated.resources.radio_mix_upper
-import simpmusic.composeapp.generated.resources.rate_lyrics
-import simpmusic.composeapp.generated.resources.rich_synced
-import simpmusic.composeapp.generated.resources.share_lyrics
-import simpmusic.composeapp.generated.resources.show
-import simpmusic.composeapp.generated.resources.spotify_lyrics_provider
-import simpmusic.composeapp.generated.resources.unsynced
-import simpmusic.composeapp.generated.resources.view_count
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.artists
+import etune.composeapp.generated.resources.audio_output
+import etune.composeapp.generated.resources.comments
+import etune.composeapp.generated.resources.description
+import etune.composeapp.generated.resources.kugou
+import etune.composeapp.generated.resources.like_and_dislike
+import etune.composeapp.generated.resources.line_synced
+import etune.composeapp.generated.resources.lrc_red
+import etune.composeapp.generated.resources.lyrics
+import etune.composeapp.generated.resources.lyrics_offset
+import etune.composeapp.generated.resources.lyrics_provided_by
+import etune.composeapp.generated.resources.lyrics_provider_betterlyrics
+import etune.composeapp.generated.resources.lyrics_provider_lrc
+import etune.composeapp.generated.resources.lyrics_provider_simpmusic
+import etune.composeapp.generated.resources.lyrics_provider_youtube
+import etune.composeapp.generated.resources.netease
+import etune.composeapp.generated.resources.now_playing_upper
+import etune.composeapp.generated.resources.offline_mode
+import etune.composeapp.generated.resources.playing_on_device
+import etune.composeapp.generated.resources.published_at
+import etune.composeapp.generated.resources.radio_mix_upper
+import etune.composeapp.generated.resources.rate_lyrics
+import etune.composeapp.generated.resources.rich_synced
+import etune.composeapp.generated.resources.share_lyrics
+import etune.composeapp.generated.resources.show
+import etune.composeapp.generated.resources.spotify_lyrics_provider
+import etune.composeapp.generated.resources.unsynced
+import etune.composeapp.generated.resources.view_count
 
 // stripRichSyncTimestamps() lives in NowPlayingContentState.kt (same package) so both
 // content styles share one copy.
 
 /**
  * The original Spotify-inspired Now Playing UI, moved verbatim out of
- * [com.maxrave.simpmusic.ui.screen.player.NowPlayingScreenContent]. Reads only
+ * [com.axo.etune.ui.screen.player.NowPlayingScreenContent]. Reads only
  * [NowPlayingContentState] and calls back only through [NowPlayingContentActions].
  */
 @OptIn(ExperimentalFoundationApi::class)
@@ -1623,7 +1623,7 @@ fun NowPlayingContentSpotify(
                                         text =
                                             stringResource(
                                                 Res.string.view_count,
-                                                com.maxrave.simpmusic.extension.formatGroupedNumber(state.screenData.songInfoData?.viewCount),
+                                                com.axo.etune.extension.formatGroupedNumber(state.screenData.songInfoData?.viewCount),
                                             ),
                                         style = typo().labelMedium,
                                         color = Color.White,

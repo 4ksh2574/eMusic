@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.viewModel
+package com.axo.etune.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.domain.data.entities.AlbumEntity
@@ -36,7 +36,7 @@ import com.maxrave.domain.repository.ArtistRepository
 import com.maxrave.domain.repository.SongRepository
 import com.maxrave.domain.repository.TasteRepository
 import com.maxrave.logger.Logger
-import com.maxrave.simpmusic.viewModel.base.BaseViewModel
+import com.axo.etune.viewModel.base.BaseViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -52,9 +52,9 @@ import kotlinx.datetime.DateTimeUnit
 import kotlinx.datetime.LocalDateTime
 import kotlinx.datetime.atTime
 import kotlinx.datetime.minus
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.taste_error_generic
-import simpmusic.composeapp.generated.resources.taste_not_configured_title
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.taste_error_generic
+import etune.composeapp.generated.resources.taste_not_configured_title
 import kotlin.coroutines.cancellation.CancellationException
 
 /**

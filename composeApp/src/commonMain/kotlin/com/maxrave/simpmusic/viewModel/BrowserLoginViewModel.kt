@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.viewModel
+package com.axo.etune.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.domain.repository.BrowserCookies
@@ -28,7 +28,7 @@ import com.maxrave.domain.repository.BrowserLoginTarget
 import com.maxrave.domain.repository.BrowserProfile
 import com.maxrave.domain.repository.BrowserProfileStatus
 import com.maxrave.logger.LogLevel
-import com.maxrave.simpmusic.viewModel.base.BaseViewModel
+import com.axo.etune.viewModel.base.BaseViewModel
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.ensureActive

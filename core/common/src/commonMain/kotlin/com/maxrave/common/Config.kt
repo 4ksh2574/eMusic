@@ -34,8 +34,8 @@ object Config {
      */
     val OFFICIAL_PACKAGE_NAMES =
         setOf(
-            "com.maxrave.simpmusic",
-            "com.maxrave.simpmusic.dev",
+            "com.axo.etune",
+            "com.axo.etune.dev",
             "com.spotify.music",
         )
 

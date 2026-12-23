@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.viewModel
+package com.axo.etune.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.domain.data.model.radiobuilder.RadioBuilder
@@ -28,12 +28,12 @@ import com.maxrave.domain.repository.AnalyticsRepository
 import com.maxrave.domain.repository.HomeRepository
 import com.maxrave.domain.repository.SongRepository
 import com.maxrave.domain.utils.Resource
-import com.maxrave.simpmusic.viewModel.base.BaseViewModel
+import com.axo.etune.viewModel.base.BaseViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.error
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.error
 
 /**
  * YouTube Music's radio builder, filled in with this device's listening: pick artists, songs and

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.other
+package com.axo.etune.ui.screen.other
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.MarqueeAnimationMode
@@ -60,17 +60,17 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 import com.maxrave.domain.extension.now
-import com.maxrave.simpmusic.expect.openUrl
-import com.maxrave.simpmusic.expect.ui.DesktopMiniPlayerClearance
-import com.maxrave.simpmusic.expect.ui.VerticalScrollBar
-import com.maxrave.simpmusic.extension.titleMarquee
-import com.maxrave.simpmusic.extension.ultraThinBarStyle
-import com.maxrave.simpmusic.ui.component.RippleIconButton
-import com.maxrave.simpmusic.ui.icon.ArrowBackIosNew
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.scaledSp
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.utils.VersionManager
+import com.axo.etune.expect.openUrl
+import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
+import com.axo.etune.expect.ui.VerticalScrollBar
+import com.axo.etune.extension.titleMarquee
+import com.axo.etune.extension.ultraThinBarStyle
+import com.axo.etune.ui.component.RippleIconButton
+import com.axo.etune.ui.icon.ArrowBackIosNew
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.scaledSp
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.utils.VersionManager
 import com.mikepenz.markdown.m3.Markdown
 import com.mikepenz.markdown.m3.markdownTypography
 import dev.chrisbanes.haze.HazeInput
@@ -79,7 +79,7 @@ import dev.chrisbanes.haze.hazeSource
 import dev.chrisbanes.haze.rememberHazeState
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.*
+import etune.composeapp.generated.resources.*
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

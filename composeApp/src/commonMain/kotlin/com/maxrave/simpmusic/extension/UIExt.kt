@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.extension
+package com.axo.etune.extension
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.FloatSpringSpec
@@ -100,10 +100,10 @@ import androidx.compose.ui.unit.dp
 import com.kmpalette.palette.graphics.Palette
 import com.maxrave.domain.data.model.ui.ScreenSizeInfo
 import com.maxrave.logger.Logger
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.theme.LocalAppColors
-import com.maxrave.simpmusic.ui.theme.LocalTitleMarquee
+import com.axo.etune.Platform
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.theme.LocalAppColors
+import com.axo.etune.ui.theme.LocalTitleMarquee
 import dev.chrisbanes.haze.blur.HazeBlurStyle
 import dev.chrisbanes.haze.blur.HazeColorEffect
 import dev.chrisbanes.haze.blur.materials.HazeMaterials

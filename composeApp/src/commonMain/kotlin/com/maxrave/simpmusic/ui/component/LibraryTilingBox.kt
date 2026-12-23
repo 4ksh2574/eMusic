@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
-import com.maxrave.simpmusic.ui.tips.FeatureTip
+import com.axo.etune.ui.tips.FeatureTip
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -57,27 +57,27 @@ import coil3.request.ImageRequest
 import coil3.request.crossfade
 import com.maxrave.domain.data.model.library.LibraryCollectionPreview
 import com.maxrave.domain.data.model.library.LibraryOverview
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.component.taste.libraryCardColor
-import com.maxrave.simpmusic.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
-import com.maxrave.simpmusic.ui.screen.library.LibraryDynamicPlaylistType
-import com.maxrave.simpmusic.ui.theme.ArtworkShape
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.Platform
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.component.taste.libraryCardColor
+import com.axo.etune.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
+import com.axo.etune.ui.screen.library.LibraryDynamicPlaylistType
+import com.axo.etune.ui.theme.ArtworkShape
+import com.axo.etune.ui.theme.typo
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.pluralStringResource
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.cached
-import simpmusic.composeapp.generated.resources.downloaded
-import simpmusic.composeapp.generated.resources.favorite
-import simpmusic.composeapp.generated.resources.followed
-import simpmusic.composeapp.generated.resources.library_artist_count
-import simpmusic.composeapp.generated.resources.library_favorite_empty_hint
-import simpmusic.composeapp.generated.resources.liked_songs_count
-import simpmusic.composeapp.generated.resources.most_played
-import simpmusic.composeapp.generated.resources.replay_mix
-import simpmusic.composeapp.generated.resources.replay_mix_subtitle
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.cached
+import etune.composeapp.generated.resources.downloaded
+import etune.composeapp.generated.resources.favorite
+import etune.composeapp.generated.resources.followed
+import etune.composeapp.generated.resources.library_artist_count
+import etune.composeapp.generated.resources.library_favorite_empty_hint
+import etune.composeapp.generated.resources.liked_songs_count
+import etune.composeapp.generated.resources.most_played
+import etune.composeapp.generated.resources.replay_mix
+import etune.composeapp.generated.resources.replay_mix_subtitle
 
 /**
  * The collections at the top of the Your library tab: Favorite as the wide card, Replay Mix as a

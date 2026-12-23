@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect.ui
+package com.axo.etune.expect.ui
 
 import com.google.zxing.BarcodeFormat
 import com.google.zxing.EncodeHintType

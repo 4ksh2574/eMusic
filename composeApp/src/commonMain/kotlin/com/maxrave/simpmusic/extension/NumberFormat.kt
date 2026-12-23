@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.extension
+package com.axo.etune.extension
 
 // Android and Desktop keep the JVM calls these call sites always made (NumberFormat.android.kt /
 // NumberFormat.jvm.kt); iOS has no String.format or java.lang.Character, so it gets its own actual.

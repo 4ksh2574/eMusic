@@ -17,6 +17,6 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect
+package com.axo.etune.expect
 
 actual fun getDownloadFolderPath(): String = System.getProperty("user.home") + "/Downloads"

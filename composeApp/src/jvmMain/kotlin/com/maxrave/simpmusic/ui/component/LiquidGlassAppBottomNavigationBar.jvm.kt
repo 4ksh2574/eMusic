@@ -17,12 +17,12 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavController
-import com.maxrave.simpmusic.expect.ui.PlatformBackdrop
-import com.maxrave.simpmusic.viewModel.SharedViewModel
+import com.axo.etune.expect.ui.PlatformBackdrop
+import com.axo.etune.viewModel.SharedViewModel
 import kotlin.reflect.KClass
 
 @Composable

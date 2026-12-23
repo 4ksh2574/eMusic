@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
@@ -61,14 +61,14 @@ import com.maxrave.domain.utils.connectArtists
 import com.maxrave.domain.utils.toListName
 import com.maxrave.domain.utils.toSongEntity
 import com.maxrave.domain.utils.toTrack
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.expect.ui.HorizontalScrollBar
-import com.maxrave.simpmusic.extension.mouseDragScroll
-import com.maxrave.simpmusic.extension.smoothScrimBrush
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.theme.ForceDarkContent
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.HomeViewModel
+import com.axo.etune.Platform
+import com.axo.etune.expect.ui.HorizontalScrollBar
+import com.axo.etune.extension.mouseDragScroll
+import com.axo.etune.extension.smoothScrimBrush
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.theme.ForceDarkContent
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.HomeViewModel
 import kotlinx.coroutines.launch
 
 // The large card's target width. Fixed rather than a share of the row, so a wider row fits more

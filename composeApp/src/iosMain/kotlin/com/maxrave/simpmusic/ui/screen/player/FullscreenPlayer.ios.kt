@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.player
+package com.axo.etune.ui.screen.player
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect

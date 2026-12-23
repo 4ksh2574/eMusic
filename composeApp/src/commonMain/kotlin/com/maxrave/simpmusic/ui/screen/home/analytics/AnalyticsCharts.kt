@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.home.analytics
+package com.axo.etune.ui.screen.home.analytics
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -52,32 +52,32 @@ import androidx.compose.ui.unit.coerceAtMost
 import androidx.compose.ui.unit.dp
 import com.maxrave.domain.data.model.analytics.AnalyticsPeriodStats
 import com.maxrave.domain.data.model.analytics.ListeningFingerprint
-import com.maxrave.simpmusic.ui.theme.seed
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.ui.theme.seed
+import com.axo.etune.ui.theme.typo
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.analytics_genre_looking_up
-import simpmusic.composeapp.generated.resources.analytics_genre_coverage
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.analytics_genre_looking_up
+import etune.composeapp.generated.resources.analytics_genre_coverage
 import org.jetbrains.compose.resources.pluralStringResource
 import androidx.compose.ui.text.style.TextOverflow
 import com.maxrave.domain.data.model.analytics.GenreStats
-import simpmusic.composeapp.generated.resources.albums
-import simpmusic.composeapp.generated.resources.analytics_axis_concentration
-import simpmusic.composeapp.generated.resources.analytics_axis_consistency
-import simpmusic.composeapp.generated.resources.analytics_axis_discovery
-import simpmusic.composeapp.generated.resources.analytics_axis_diversity
-import simpmusic.composeapp.generated.resources.analytics_axis_replay
-import simpmusic.composeapp.generated.resources.analytics_busiest_hour
-import simpmusic.composeapp.generated.resources.analytics_decade_coverage
-import simpmusic.composeapp.generated.resources.analytics_decade_pre
-import simpmusic.composeapp.generated.resources.analytics_hour_span
-import simpmusic.composeapp.generated.resources.analytics_no_previous
-import simpmusic.composeapp.generated.resources.analytics_plays_in_hour
-import simpmusic.composeapp.generated.resources.analytics_previous_period
-import simpmusic.composeapp.generated.resources.analytics_previous_was
-import simpmusic.composeapp.generated.resources.analytics_songs
-import simpmusic.composeapp.generated.resources.analytics_this_period
-import simpmusic.composeapp.generated.resources.artists
+import etune.composeapp.generated.resources.albums
+import etune.composeapp.generated.resources.analytics_axis_concentration
+import etune.composeapp.generated.resources.analytics_axis_consistency
+import etune.composeapp.generated.resources.analytics_axis_discovery
+import etune.composeapp.generated.resources.analytics_axis_diversity
+import etune.composeapp.generated.resources.analytics_axis_replay
+import etune.composeapp.generated.resources.analytics_busiest_hour
+import etune.composeapp.generated.resources.analytics_decade_coverage
+import etune.composeapp.generated.resources.analytics_decade_pre
+import etune.composeapp.generated.resources.analytics_hour_span
+import etune.composeapp.generated.resources.analytics_no_previous
+import etune.composeapp.generated.resources.analytics_plays_in_hour
+import etune.composeapp.generated.resources.analytics_previous_period
+import etune.composeapp.generated.resources.analytics_previous_was
+import etune.composeapp.generated.resources.analytics_songs
+import etune.composeapp.generated.resources.analytics_this_period
+import etune.composeapp.generated.resources.artists
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.sin

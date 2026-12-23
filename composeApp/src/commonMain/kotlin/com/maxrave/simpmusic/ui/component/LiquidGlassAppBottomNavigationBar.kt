@@ -17,31 +17,31 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.material3.Icon
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavController
-import com.maxrave.simpmusic.expect.ui.PlatformBackdrop
-import com.maxrave.simpmusic.ui.icon.AutoGraph
-import com.maxrave.simpmusic.ui.icon.Home
-import com.maxrave.simpmusic.ui.icon.LibraryMusic
-import com.maxrave.simpmusic.ui.icon.Search
-import com.maxrave.simpmusic.ui.icon.Sensors
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.navigation.destination.home.AnalyticsDestination
-import com.maxrave.simpmusic.ui.navigation.destination.home.HomeDestination
-import com.maxrave.simpmusic.ui.navigation.destination.library.LibraryDestination
-import com.maxrave.simpmusic.ui.navigation.destination.library.MixForYouDestination
-import com.maxrave.simpmusic.ui.navigation.destination.search.SearchDestination
-import com.maxrave.simpmusic.viewModel.SharedViewModel
+import com.axo.etune.expect.ui.PlatformBackdrop
+import com.axo.etune.ui.icon.AutoGraph
+import com.axo.etune.ui.icon.Home
+import com.axo.etune.ui.icon.LibraryMusic
+import com.axo.etune.ui.icon.Search
+import com.axo.etune.ui.icon.Sensors
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.navigation.destination.home.AnalyticsDestination
+import com.axo.etune.ui.navigation.destination.home.HomeDestination
+import com.axo.etune.ui.navigation.destination.library.LibraryDestination
+import com.axo.etune.ui.navigation.destination.library.MixForYouDestination
+import com.axo.etune.ui.navigation.destination.search.SearchDestination
+import com.axo.etune.viewModel.SharedViewModel
 import org.jetbrains.compose.resources.StringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.analytics
-import simpmusic.composeapp.generated.resources.home
-import simpmusic.composeapp.generated.resources.library
-import simpmusic.composeapp.generated.resources.mix
-import simpmusic.composeapp.generated.resources.search
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.analytics
+import etune.composeapp.generated.resources.home
+import etune.composeapp.generated.resources.library
+import etune.composeapp.generated.resources.mix
+import etune.composeapp.generated.resources.search
 import kotlin.reflect.KClass
 
 @Composable

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.gestures.detectDragGestures
@@ -63,31 +63,31 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.maxrave.domain.data.model.lyrics.LyricsSource
 import com.maxrave.domain.data.model.lyrics.LyricsSourceSetting
-import com.maxrave.simpmusic.expect.ui.VerticalScrollBar
-import com.maxrave.simpmusic.ui.icon.Close
-import com.maxrave.simpmusic.ui.icon.DragHandle
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.LyricsSourcesViewModel
+import com.axo.etune.expect.ui.VerticalScrollBar
+import com.axo.etune.ui.icon.Close
+import com.axo.etune.ui.icon.DragHandle
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.LyricsSourcesViewModel
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.better_lyrics
-import simpmusic.composeapp.generated.resources.kugou
-import simpmusic.composeapp.generated.resources.line_synced
-import simpmusic.composeapp.generated.resources.log_in_to_spotify_first
-import simpmusic.composeapp.generated.resources.lrc_red
-import simpmusic.composeapp.generated.resources.lrclib
-import simpmusic.composeapp.generated.resources.lyrics_sources
-import simpmusic.composeapp.generated.resources.lyrics_sources_off
-import simpmusic.composeapp.generated.resources.netease
-import simpmusic.composeapp.generated.resources.prefer_word_by_word
-import simpmusic.composeapp.generated.resources.prefer_word_by_word_description
-import simpmusic.composeapp.generated.resources.rich_synced
-import simpmusic.composeapp.generated.resources.simpmusic_lyrics
-import simpmusic.composeapp.generated.resources.spotify
-import simpmusic.composeapp.generated.resources.youtube_transcript
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.better_lyrics
+import etune.composeapp.generated.resources.kugou
+import etune.composeapp.generated.resources.line_synced
+import etune.composeapp.generated.resources.log_in_to_spotify_first
+import etune.composeapp.generated.resources.lrc_red
+import etune.composeapp.generated.resources.lrclib
+import etune.composeapp.generated.resources.lyrics_sources
+import etune.composeapp.generated.resources.lyrics_sources_off
+import etune.composeapp.generated.resources.netease
+import etune.composeapp.generated.resources.prefer_word_by_word
+import etune.composeapp.generated.resources.prefer_word_by_word_description
+import etune.composeapp.generated.resources.rich_synced
+import etune.composeapp.generated.resources.simpmusic_lyrics
+import etune.composeapp.generated.resources.spotify
+import etune.composeapp.generated.resources.youtube_transcript
 
 /** Every lyrics source in the order it is asked: drag a handle to move one, switch one off to never ask it. */
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalFoundationApi::class)

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.viewModel
+package com.axo.etune.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.common.Config
@@ -41,8 +41,8 @@ import com.maxrave.domain.utils.collectLatestResource
 import com.maxrave.domain.utils.isLive
 import com.maxrave.domain.utils.toTrack
 import com.maxrave.logger.LogLevel
-import com.maxrave.simpmusic.expect.shareUrl
-import com.maxrave.simpmusic.viewModel.base.BaseViewModel
+import com.axo.etune.expect.shareUrl
+import com.axo.etune.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -53,16 +53,16 @@ import kotlinx.coroutines.flow.singleOrNull
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import org.koin.core.component.inject
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.added_to_playlist
-import simpmusic.composeapp.generated.resources.added_to_queue
-import simpmusic.composeapp.generated.resources.added_to_youtube_playlist
-import simpmusic.composeapp.generated.resources.downloading
-import simpmusic.composeapp.generated.resources.error
-import simpmusic.composeapp.generated.resources.play_next
-import simpmusic.composeapp.generated.resources.removed_download
-import simpmusic.composeapp.generated.resources.share_url
-import simpmusic.composeapp.generated.resources.sleep_timer_off_done
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.added_to_playlist
+import etune.composeapp.generated.resources.added_to_queue
+import etune.composeapp.generated.resources.added_to_youtube_playlist
+import etune.composeapp.generated.resources.downloading
+import etune.composeapp.generated.resources.error
+import etune.composeapp.generated.resources.play_next
+import etune.composeapp.generated.resources.removed_download
+import etune.composeapp.generated.resources.share_url
+import etune.composeapp.generated.resources.sleep_timer_off_done
 
 class NowPlayingBottomSheetViewModel(
     private val dataStoreManager: DataStoreManager,

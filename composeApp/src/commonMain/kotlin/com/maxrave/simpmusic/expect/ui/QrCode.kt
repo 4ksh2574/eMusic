@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect.ui
+package com.axo.etune.expect.ui
 
 /** A QR code's modules, including its quiet zone. `true` is a dark module. */
 class QrMatrix(

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.tips
+package com.axo.etune.ui.tips
 
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.tween
@@ -63,7 +63,7 @@ import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.PopupPositionProvider
-import com.maxrave.simpmusic.ui.theme.scaledSp
+import com.axo.etune.ui.theme.scaledSp
 import kotlin.math.roundToInt
 
 @Composable

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.navigation.graph
+package com.axo.etune.ui.navigation.graph
 
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.layout.PaddingValues
@@ -25,21 +25,21 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.navigation.NavController
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.toRoute
-import com.maxrave.simpmusic.ui.navigation.destination.list.AlbumDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.ArtistDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.BrowseDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.LocalPlaylistDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.MoreAlbumsDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.PlaylistDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.PodcastDestination
-import com.maxrave.simpmusic.ui.screen.library.LocalPlaylistScreen
-import com.maxrave.simpmusic.ui.screen.other.AlbumScreen
-import com.maxrave.simpmusic.ui.screen.other.ArtistScreen
-import com.maxrave.simpmusic.ui.screen.other.BrowseScreen
-import com.maxrave.simpmusic.ui.screen.other.MoreAlbumsScreen
-import com.maxrave.simpmusic.ui.screen.other.PlaylistScreen
-import com.maxrave.simpmusic.ui.screen.other.PodcastScreen
-import com.maxrave.simpmusic.ui.theme.ForceDarkContent
+import com.axo.etune.ui.navigation.destination.list.AlbumDestination
+import com.axo.etune.ui.navigation.destination.list.ArtistDestination
+import com.axo.etune.ui.navigation.destination.list.BrowseDestination
+import com.axo.etune.ui.navigation.destination.list.LocalPlaylistDestination
+import com.axo.etune.ui.navigation.destination.list.MoreAlbumsDestination
+import com.axo.etune.ui.navigation.destination.list.PlaylistDestination
+import com.axo.etune.ui.navigation.destination.list.PodcastDestination
+import com.axo.etune.ui.screen.library.LocalPlaylistScreen
+import com.axo.etune.ui.screen.other.AlbumScreen
+import com.axo.etune.ui.screen.other.ArtistScreen
+import com.axo.etune.ui.screen.other.BrowseScreen
+import com.axo.etune.ui.screen.other.MoreAlbumsScreen
+import com.axo.etune.ui.screen.other.PlaylistScreen
+import com.axo.etune.ui.screen.other.PodcastScreen
+import com.axo.etune.ui.theme.ForceDarkContent
 
 @ExperimentalMaterial3Api
 @ExperimentalFoundationApi

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.player.content
+package com.axo.etune.ui.screen.player.content
 
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.FiniteAnimationSpec
@@ -76,10 +76,10 @@ import coil3.compose.LocalPlatformContext
 import coil3.request.CachePolicy
 import coil3.request.ImageRequest
 import coil3.request.crossfade
-import com.maxrave.simpmusic.ui.theme.ArtworkShape
+import com.axo.etune.ui.theme.ArtworkShape
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.crossfading
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.crossfading
 import kotlin.math.exp
 
 // What a crossfade looks like in the player: the two covers keep changing places beside the word

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.home
+package com.axo.etune.ui.screen.home
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
@@ -46,16 +46,16 @@ import androidx.navigation.NavController
 import com.maxrave.common.ITAG
 import com.maxrave.common.QUALITY
 import com.maxrave.common.VIDEO_QUALITY
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.expect.ui.DesktopMiniPlayerClearance
-import com.maxrave.simpmusic.expect.ui.VerticalScrollBar
-import com.maxrave.simpmusic.extension.barBlurStyle
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.component.EndOfPage
-import com.maxrave.simpmusic.ui.component.SettingGroup
-import com.maxrave.simpmusic.ui.component.SettingItem
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.MediaQualityViewModel
+import com.axo.etune.Platform
+import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
+import com.axo.etune.expect.ui.VerticalScrollBar
+import com.axo.etune.extension.barBlurStyle
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.component.EndOfPage
+import com.axo.etune.ui.component.SettingGroup
+import com.axo.etune.ui.component.SettingItem
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.MediaQualityViewModel
 import dev.chrisbanes.haze.HazeInput
 import dev.chrisbanes.haze.blur.hazeBlur
 import dev.chrisbanes.haze.hazeSource
@@ -63,24 +63,24 @@ import dev.chrisbanes.haze.rememberHazeState
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.media_quality
-import simpmusic.composeapp.generated.resources.media_quality_artwork
-import simpmusic.composeapp.generated.resources.media_quality_audio_download
-import simpmusic.composeapp.generated.resources.media_quality_audio_mobile
-import simpmusic.composeapp.generated.resources.media_quality_audio_streaming
-import simpmusic.composeapp.generated.resources.media_quality_audio_wifi
-import simpmusic.composeapp.generated.resources.media_quality_mobile_footer
-import simpmusic.composeapp.generated.resources.media_quality_note
-import simpmusic.composeapp.generated.resources.media_quality_rate
-import simpmusic.composeapp.generated.resources.media_quality_rate_premium
-import simpmusic.composeapp.generated.resources.media_quality_same_as_wifi
-import simpmusic.composeapp.generated.resources.media_quality_video_download
-import simpmusic.composeapp.generated.resources.media_quality_video_mobile
-import simpmusic.composeapp.generated.resources.media_quality_video_streaming
-import simpmusic.composeapp.generated.resources.media_quality_video_wifi
-import simpmusic.composeapp.generated.resources.smaller_artwork_mobile
-import simpmusic.composeapp.generated.resources.smaller_artwork_mobile_description
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.media_quality
+import etune.composeapp.generated.resources.media_quality_artwork
+import etune.composeapp.generated.resources.media_quality_audio_download
+import etune.composeapp.generated.resources.media_quality_audio_mobile
+import etune.composeapp.generated.resources.media_quality_audio_streaming
+import etune.composeapp.generated.resources.media_quality_audio_wifi
+import etune.composeapp.generated.resources.media_quality_mobile_footer
+import etune.composeapp.generated.resources.media_quality_note
+import etune.composeapp.generated.resources.media_quality_rate
+import etune.composeapp.generated.resources.media_quality_rate_premium
+import etune.composeapp.generated.resources.media_quality_same_as_wifi
+import etune.composeapp.generated.resources.media_quality_video_download
+import etune.composeapp.generated.resources.media_quality_video_mobile
+import etune.composeapp.generated.resources.media_quality_video_streaming
+import etune.composeapp.generated.resources.media_quality_video_wifi
+import etune.composeapp.generated.resources.smaller_artwork_mobile
+import etune.composeapp.generated.resources.smaller_artwork_mobile_description
 
 /** The kbps written in a `QUALITY` label ("Medium - 129kps"), or null. */
 internal fun qualityKbps(label: String): Int? = Regex("""(\d+)kps""").find(label)?.groupValues?.get(1)?.toIntOrNull()

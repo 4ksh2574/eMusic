@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic
+package com.axo.etune
 
 import com.eygraber.uri.Uri
 import com.maxrave.domain.data.model.intent.GenericIntent

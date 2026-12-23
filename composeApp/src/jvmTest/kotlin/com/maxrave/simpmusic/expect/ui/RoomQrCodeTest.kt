@@ -17,10 +17,10 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect.ui
+package com.axo.etune.expect.ui
 
-import com.maxrave.simpmusic.utils.listenTogetherLink
-import com.maxrave.simpmusic.utils.roomCodeFromText
+import com.axo.etune.utils.listenTogetherLink
+import com.axo.etune.utils.roomCodeFromText
 import java.awt.image.BufferedImage
 import kotlin.test.Test
 import kotlin.test.assertEquals

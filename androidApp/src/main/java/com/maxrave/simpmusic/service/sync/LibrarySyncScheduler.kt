@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.service.sync
+package com.axo.etune.service.sync
 
 import android.content.Context
 import androidx.work.Constraints

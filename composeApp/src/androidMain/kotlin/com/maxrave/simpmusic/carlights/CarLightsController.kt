@@ -19,7 +19,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.carlights
+package com.axo.etune.carlights
 
 import android.Manifest
 import android.annotation.SuppressLint

@@ -1,4 +1,4 @@
-package com.maxrave.simpmusic.recognition
+package com.axo.etune.recognition
 
 import android.util.Base64
 import java.io.ByteArrayOutputStream

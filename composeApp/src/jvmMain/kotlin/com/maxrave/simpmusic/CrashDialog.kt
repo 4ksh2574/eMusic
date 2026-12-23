@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic
+package com.axo.etune
 
-import com.maxrave.simpmusic.utils.VersionManager
+import com.axo.etune.utils.VersionManager
 import io.sentry.Sentry
 import java.awt.BorderLayout
 import java.awt.Color

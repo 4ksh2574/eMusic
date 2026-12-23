@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
@@ -49,17 +49,17 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.DialogProperties
-import com.maxrave.simpmusic.ui.theme.scaledSp
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.ui.theme.scaledSp
+import com.axo.etune.ui.theme.typo
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.contributor_email
-import simpmusic.composeapp.generated.resources.contributor_name
-import simpmusic.composeapp.generated.resources.help_build_lyrics_database
-import simpmusic.composeapp.generated.resources.help_build_lyrics_database_description
-import simpmusic.composeapp.generated.resources.later
-import simpmusic.composeapp.generated.resources.ok
-import simpmusic.composeapp.generated.resources.use_anonymous
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.contributor_email
+import etune.composeapp.generated.resources.contributor_name
+import etune.composeapp.generated.resources.help_build_lyrics_database
+import etune.composeapp.generated.resources.help_build_lyrics_database_description
+import etune.composeapp.generated.resources.later
+import etune.composeapp.generated.resources.ok
+import etune.composeapp.generated.resources.use_anonymous
 
 @Composable
 @ExperimentalMaterial3Api

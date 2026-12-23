@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -38,8 +38,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.maxrave.simpmusic.extension.shimmer
-import com.maxrave.simpmusic.ui.theme.LocalAppColors
+import com.axo.etune.extension.shimmer
+import com.axo.etune.ui.theme.LocalAppColors
 
 @Composable
 fun HomeItemShimmer() {

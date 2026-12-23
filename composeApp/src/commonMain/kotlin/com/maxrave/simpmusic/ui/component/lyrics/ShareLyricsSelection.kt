@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component.lyrics
+package com.axo.etune.ui.component.lyrics
 
 import androidx.compose.runtime.Stable
 import androidx.compose.runtime.getValue

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.library
+package com.axo.etune.ui.screen.library
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.layout.Arrangement
@@ -69,45 +69,45 @@ import com.maxrave.domain.mediaservice.handler.QueueData
 import com.maxrave.domain.utils.LocalResource
 import com.maxrave.domain.utils.toArrayListTrack
 import com.maxrave.domain.utils.toTrack
-import com.maxrave.simpmusic.expect.ui.DesktopMiniPlayerClearance
-import com.maxrave.simpmusic.expect.ui.VerticalScrollBar
-import com.maxrave.simpmusic.extension.getStringBlocking
-import com.maxrave.simpmusic.extension.ultraThinBarStyle
-import com.maxrave.simpmusic.ui.component.SearchBarExit
-import com.maxrave.simpmusic.ui.component.SearchBarEnter
-import com.maxrave.simpmusic.ui.component.AddToPlaylistModalBottomSheet
-import com.maxrave.simpmusic.ui.component.ArtistFullWidthItems
-import com.maxrave.simpmusic.ui.component.EndOfPage
-import com.maxrave.simpmusic.ui.component.NowPlayingBottomSheet
-import com.maxrave.simpmusic.ui.component.PlaylistFullWidthItems
-import com.maxrave.simpmusic.ui.component.RippleIconButton
-import com.maxrave.simpmusic.ui.component.SongFullWidthItems
-import com.maxrave.simpmusic.ui.component.selection.SelectedSongsBottomSheet
-import com.maxrave.simpmusic.ui.component.selection.SongSelectionAction
-import com.maxrave.simpmusic.ui.component.selection.SongSelectionTopAppBar
-import com.maxrave.simpmusic.ui.component.selection.rememberSongSelectionState
-import com.maxrave.simpmusic.ui.icon.ArrowBackIosNew
-import com.maxrave.simpmusic.ui.icon.Close
-import com.maxrave.simpmusic.ui.icon.Delete
-import com.maxrave.simpmusic.ui.icon.PlayCircle
-import com.maxrave.simpmusic.ui.icon.Search
-import com.maxrave.simpmusic.ui.icon.Shuffle
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.navigation.destination.list.AlbumDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.ArtistDestination
-import com.maxrave.simpmusic.ui.screen.home.analytics.monthFullName
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.AnalyticsUiState
-import com.maxrave.simpmusic.viewModel.AnalyticsViewModel
-import com.maxrave.simpmusic.viewModel.LibraryDynamicPlaylistViewModel
-import com.maxrave.simpmusic.viewModel.SongSelectionViewModel
-import com.maxrave.simpmusic.viewModel.SharedViewModel
+import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
+import com.axo.etune.expect.ui.VerticalScrollBar
+import com.axo.etune.extension.getStringBlocking
+import com.axo.etune.extension.ultraThinBarStyle
+import com.axo.etune.ui.component.SearchBarExit
+import com.axo.etune.ui.component.SearchBarEnter
+import com.axo.etune.ui.component.AddToPlaylistModalBottomSheet
+import com.axo.etune.ui.component.ArtistFullWidthItems
+import com.axo.etune.ui.component.EndOfPage
+import com.axo.etune.ui.component.NowPlayingBottomSheet
+import com.axo.etune.ui.component.PlaylistFullWidthItems
+import com.axo.etune.ui.component.RippleIconButton
+import com.axo.etune.ui.component.SongFullWidthItems
+import com.axo.etune.ui.component.selection.SelectedSongsBottomSheet
+import com.axo.etune.ui.component.selection.SongSelectionAction
+import com.axo.etune.ui.component.selection.SongSelectionTopAppBar
+import com.axo.etune.ui.component.selection.rememberSongSelectionState
+import com.axo.etune.ui.icon.ArrowBackIosNew
+import com.axo.etune.ui.icon.Close
+import com.axo.etune.ui.icon.Delete
+import com.axo.etune.ui.icon.PlayCircle
+import com.axo.etune.ui.icon.Search
+import com.axo.etune.ui.icon.Shuffle
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.navigation.destination.list.AlbumDestination
+import com.axo.etune.ui.navigation.destination.list.ArtistDestination
+import com.axo.etune.ui.screen.home.analytics.monthFullName
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.AnalyticsUiState
+import com.axo.etune.viewModel.AnalyticsViewModel
+import com.axo.etune.viewModel.LibraryDynamicPlaylistViewModel
+import com.axo.etune.viewModel.SongSelectionViewModel
+import com.axo.etune.viewModel.SharedViewModel
 import dev.chrisbanes.haze.HazeInput
 import dev.chrisbanes.haze.blur.hazeBlur
 import dev.chrisbanes.haze.hazeSource
 import dev.chrisbanes.haze.rememberHazeState
-import com.maxrave.simpmusic.ui.screen.home.analytics.formatNumericSpan
-import com.maxrave.simpmusic.ui.screen.home.analytics.labelRes
+import com.axo.etune.ui.screen.home.analytics.formatNumericSpan
+import com.axo.etune.ui.screen.home.analytics.labelRes
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.Month
 import org.jetbrains.compose.resources.StringResource
@@ -115,30 +115,30 @@ import org.jetbrains.compose.resources.pluralStringResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.album_length
-import simpmusic.composeapp.generated.resources.artists
-import simpmusic.composeapp.generated.resources.cached
-import simpmusic.composeapp.generated.resources.downloaded
-import simpmusic.composeapp.generated.resources.favorite
-import simpmusic.composeapp.generated.resources.followed
-import simpmusic.composeapp.generated.resources.liked_songs
-import simpmusic.composeapp.generated.resources.liked_songs_count
-import simpmusic.composeapp.generated.resources.lower_plays
-import simpmusic.composeapp.generated.resources.most_played
-import simpmusic.composeapp.generated.resources.remove_download
-import simpmusic.composeapp.generated.resources.replay_mix
-import simpmusic.composeapp.generated.resources.replay_mix_subtitle
-import simpmusic.composeapp.generated.resources.search
-import simpmusic.composeapp.generated.resources.seconds
-import simpmusic.composeapp.generated.resources.wrapped
-import simpmusic.composeapp.generated.resources.wrapped_recap_month
-import simpmusic.composeapp.generated.resources.wrapped_recap_month_year
-import simpmusic.composeapp.generated.resources.wrapped_recap_subtitle
-import simpmusic.composeapp.generated.resources.your_top_albums
-import simpmusic.composeapp.generated.resources.your_top_artists
-import simpmusic.composeapp.generated.resources.your_top_tracks
-import com.maxrave.simpmusic.ui.component.DownloadStatusCard
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.album_length
+import etune.composeapp.generated.resources.artists
+import etune.composeapp.generated.resources.cached
+import etune.composeapp.generated.resources.downloaded
+import etune.composeapp.generated.resources.favorite
+import etune.composeapp.generated.resources.followed
+import etune.composeapp.generated.resources.liked_songs
+import etune.composeapp.generated.resources.liked_songs_count
+import etune.composeapp.generated.resources.lower_plays
+import etune.composeapp.generated.resources.most_played
+import etune.composeapp.generated.resources.remove_download
+import etune.composeapp.generated.resources.replay_mix
+import etune.composeapp.generated.resources.replay_mix_subtitle
+import etune.composeapp.generated.resources.search
+import etune.composeapp.generated.resources.seconds
+import etune.composeapp.generated.resources.wrapped
+import etune.composeapp.generated.resources.wrapped_recap_month
+import etune.composeapp.generated.resources.wrapped_recap_month_year
+import etune.composeapp.generated.resources.wrapped_recap_subtitle
+import etune.composeapp.generated.resources.your_top_albums
+import etune.composeapp.generated.resources.your_top_artists
+import etune.composeapp.generated.resources.your_top_tracks
+import com.axo.etune.ui.component.DownloadStatusCard
 
 @Composable
 @ExperimentalMaterial3Api
@@ -932,7 +932,7 @@ sealed class LibraryDynamicPlaylistType {
      * a year — so it falls back to the tab it belongs to. Nothing renders that fallback as a
      * heading: the screen prints [title], which knows the month. It exists because the `when` must
      * cover the sealed hierarchy, and because
-     * [com.maxrave.simpmusic.viewModel.LibraryDynamicPlaylistViewModel] still needs *some* answer
+     * [com.axo.etune.viewModel.LibraryDynamicPlaylistViewModel] still needs *some* answer
      * on the path where it names a queue — that view model resolves the recap's real name itself.
      */
     fun name(): StringResource =

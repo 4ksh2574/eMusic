@@ -18,14 +18,14 @@
  */
 
 @file:OptIn(kotlinx.cinterop.ExperimentalForeignApi::class)
-package com.maxrave.simpmusic.expect.ui
+package com.axo.etune.expect.ui
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.interop.UIKitView
 import com.maxrave.ktorext.network.applyAppProxyToWebKit
-import com.maxrave.simpmusic.webViewLinkBridge
+import com.axo.etune.webViewLinkBridge
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import platform.Foundation.*

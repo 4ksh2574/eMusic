@@ -17,14 +17,14 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.other
+package com.axo.etune.ui.screen.other
 
 import com.maxrave.domain.extension.epochMillisToLocalDateTime
 import com.maxrave.domain.extension.now
 import com.maxrave.logger.Logger
-import com.maxrave.simpmusic.expect.shareImage
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.utils.VersionManager
+import com.axo.etune.expect.shareImage
+import com.axo.etune.getPlatform
+import com.axo.etune.utils.VersionManager
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO
 import kotlinx.coroutines.withContext

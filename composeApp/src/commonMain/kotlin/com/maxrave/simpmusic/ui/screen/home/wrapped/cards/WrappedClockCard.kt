@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.home.wrapped.cards
+package com.axo.etune.ui.screen.home.wrapped.cards
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -48,23 +48,23 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.min
 import androidx.compose.ui.unit.sp
-import com.maxrave.simpmusic.ui.screen.home.wrapped.WrappedTokens
-import com.maxrave.simpmusic.ui.screen.home.wrapped.bandBounds
-import com.maxrave.simpmusic.ui.screen.home.wrapped.formatPercent
-import com.maxrave.simpmusic.ui.screen.home.wrapped.hourMeridiem
-import com.maxrave.simpmusic.ui.screen.home.wrapped.hourNumber
-import com.maxrave.simpmusic.viewModel.WrappedListeningBand
-import com.maxrave.simpmusic.viewModel.WrappedYear
+import com.axo.etune.ui.screen.home.wrapped.WrappedTokens
+import com.axo.etune.ui.screen.home.wrapped.bandBounds
+import com.axo.etune.ui.screen.home.wrapped.formatPercent
+import com.axo.etune.ui.screen.home.wrapped.hourMeridiem
+import com.axo.etune.ui.screen.home.wrapped.hourNumber
+import com.axo.etune.viewModel.WrappedListeningBand
+import com.axo.etune.viewModel.WrappedYear
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.wrapped_clock_band_afternoon
-import simpmusic.composeapp.generated.resources.wrapped_clock_band_evening
-import simpmusic.composeapp.generated.resources.wrapped_clock_band_morning
-import simpmusic.composeapp.generated.resources.wrapped_clock_band_night
-import simpmusic.composeapp.generated.resources.wrapped_clock_caption
-import simpmusic.composeapp.generated.resources.wrapped_clock_peak_hour
-import simpmusic.composeapp.generated.resources.wrapped_clock_title
-import simpmusic.composeapp.generated.resources.wrapped_clock_you_are
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.wrapped_clock_band_afternoon
+import etune.composeapp.generated.resources.wrapped_clock_band_evening
+import etune.composeapp.generated.resources.wrapped_clock_band_morning
+import etune.composeapp.generated.resources.wrapped_clock_band_night
+import etune.composeapp.generated.resources.wrapped_clock_caption
+import etune.composeapp.generated.resources.wrapped_clock_peak_hour
+import etune.composeapp.generated.resources.wrapped_clock_title
+import etune.composeapp.generated.resources.wrapped_clock_you_are
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.sin
@@ -77,7 +77,7 @@ import kotlin.math.sin
  * value, because without that track an hour with one play and an hour with none look nearly
  * identical — the eye reads a short spoke as a missing tick rather than as "almost nothing here".
  * Geometry, hour order, the two-tier accent AND the roles they are drawn in are taken from
- * [com.maxrave.simpmusic.ui.screen.home.analytics.ListeningClockChart] rather than re-decided —
+ * [com.axo.etune.ui.screen.home.analytics.ListeningClockChart] rather than re-decided —
  * `primary` for the value, `onSurfaceVariant` at a tenth for the track — so a user who has seen
  * both cannot find them disagreeing about which hour was busiest or what colour "busy" is. The
  * drawing is repeated rather than called: that chart is a `Row` with a legend column beside it,

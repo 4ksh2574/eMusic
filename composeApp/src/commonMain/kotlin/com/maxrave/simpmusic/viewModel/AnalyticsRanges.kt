@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.viewModel
+package com.axo.etune.viewModel
 
 import kotlinx.datetime.DatePeriod
 import kotlinx.datetime.LocalDate

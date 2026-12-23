@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -44,13 +44,13 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.DialogProperties
 import coil3.compose.AsyncImage
 import coil3.compose.AsyncImagePainter
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.ui.theme.typo
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.footguns_promo_message
-import simpmusic.composeapp.generated.resources.footguns_promo_title
-import simpmusic.composeapp.generated.resources.give_a_star
-import simpmusic.composeapp.generated.resources.later
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.footguns_promo_message
+import etune.composeapp.generated.resources.footguns_promo_title
+import etune.composeapp.generated.resources.give_a_star
+import etune.composeapp.generated.resources.later
 
 private const val FOOTGUNS_REPO_URL = "https://github.com/maxrave-dev/kotlin-footguns"
 

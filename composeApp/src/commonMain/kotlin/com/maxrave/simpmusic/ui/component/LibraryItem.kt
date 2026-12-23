@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.animation.Crossfade
 import androidx.compose.foundation.MarqueeAnimationMode
@@ -73,30 +73,30 @@ import com.maxrave.domain.data.type.RecentlyType
 import com.maxrave.domain.mediaservice.handler.QueueData
 import com.maxrave.domain.utils.connectArtists
 import com.maxrave.domain.utils.toTrack
-import com.maxrave.simpmusic.extension.mouseDragScroll
-import com.maxrave.simpmusic.extension.titleMarquee
-import com.maxrave.simpmusic.ui.component.selection.SongSelectionState
-import com.maxrave.simpmusic.ui.navigation.destination.list.AlbumDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.ArtistDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.LocalPlaylistDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.PlaylistDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.PodcastDestination
-import com.maxrave.simpmusic.ui.theme.ArtworkShape
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.LibraryViewModel
-import com.maxrave.simpmusic.viewModel.SharedViewModel
+import com.axo.etune.extension.mouseDragScroll
+import com.axo.etune.extension.titleMarquee
+import com.axo.etune.ui.component.selection.SongSelectionState
+import com.axo.etune.ui.navigation.destination.list.AlbumDestination
+import com.axo.etune.ui.navigation.destination.list.ArtistDestination
+import com.axo.etune.ui.navigation.destination.list.LocalPlaylistDestination
+import com.axo.etune.ui.navigation.destination.list.PlaylistDestination
+import com.axo.etune.ui.navigation.destination.list.PodcastDestination
+import com.axo.etune.ui.theme.ArtworkShape
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.LibraryViewModel
+import com.axo.etune.viewModel.SharedViewModel
 import kotlinx.coroutines.runBlocking
 import org.jetbrains.compose.resources.getString
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.most_played
-import simpmusic.composeapp.generated.resources.no_favorite_playlists
-import simpmusic.composeapp.generated.resources.no_playlists_downloaded
-import simpmusic.composeapp.generated.resources.radio
-import simpmusic.composeapp.generated.resources.recently_added
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.most_played
+import etune.composeapp.generated.resources.no_favorite_playlists
+import etune.composeapp.generated.resources.no_playlists_downloaded
+import etune.composeapp.generated.resources.radio
+import etune.composeapp.generated.resources.recently_added
 import com.maxrave.domain.mediaservice.handler.PlaylistType as DomainPlaylistType
 
 @OptIn(ExperimentalMaterial3Api::class)

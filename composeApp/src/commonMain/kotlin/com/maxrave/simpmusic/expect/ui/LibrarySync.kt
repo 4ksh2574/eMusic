@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect.ui
+package com.axo.etune.expect.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -36,17 +36,17 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.unit.dp
 import com.maxrave.domain.data.model.librarysync.PendingSettings
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.ui.theme.typo
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.day_s_ago
-import simpmusic.composeapp.generated.resources.hour_s_ago
-import simpmusic.composeapp.generated.resources.library_sync_apply_question
-import simpmusic.composeapp.generated.resources.library_sync_apply_restart
-import simpmusic.composeapp.generated.resources.library_sync_just_now
-import simpmusic.composeapp.generated.resources.library_sync_minutes_ago
-import simpmusic.composeapp.generated.resources.library_sync_not_now
-import simpmusic.composeapp.generated.resources.library_sync_settings_from
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.day_s_ago
+import etune.composeapp.generated.resources.hour_s_ago
+import etune.composeapp.generated.resources.library_sync_apply_question
+import etune.composeapp.generated.resources.library_sync_apply_restart
+import etune.composeapp.generated.resources.library_sync_just_now
+import etune.composeapp.generated.resources.library_sync_minutes_ago
+import etune.composeapp.generated.resources.library_sync_not_now
+import etune.composeapp.generated.resources.library_sync_settings_from
 import kotlin.time.Clock
 import kotlin.time.ExperimentalTime
 

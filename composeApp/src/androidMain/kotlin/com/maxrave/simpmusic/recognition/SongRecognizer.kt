@@ -19,7 +19,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.recognition
+package com.axo.etune.recognition
 
 import com.maxrave.ktorext.getEngine
 import android.annotation.SuppressLint

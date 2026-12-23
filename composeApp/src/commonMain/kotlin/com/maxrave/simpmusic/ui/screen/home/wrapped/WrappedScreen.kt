@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.home.wrapped
+package com.axo.etune.ui.screen.home.wrapped
 
 import com.maxrave.ktorext.getEngine
 import androidx.compose.animation.animateColorAsState
@@ -75,43 +75,43 @@ import com.kyant.backdrop.highlight.Highlight
 import com.materialkolor.PaletteStyle
 import com.materialkolor.rememberDynamicColorScheme
 import com.maxrave.domain.utils.Telemetry
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.expect.saveImageToDevice
-import com.maxrave.simpmusic.expect.shareImage
-import com.maxrave.simpmusic.expect.ui.PlatformBackdrop
-import com.maxrave.simpmusic.expect.ui.layerBackdrop
-import com.maxrave.simpmusic.expect.ui.rememberBackdrop
-import com.maxrave.simpmusic.expect.ui.rememberSaveImagePermission
-import com.maxrave.simpmusic.expect.ui.toPngByteArray
-import com.maxrave.simpmusic.extension.LeftToRight
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.component.CenterLoadingBox
-import com.maxrave.simpmusic.ui.component.LiquidGlassIconButton
-import com.maxrave.simpmusic.ui.component.capture.CaptureController
-import com.maxrave.simpmusic.ui.component.capture.capturable
-import com.maxrave.simpmusic.ui.component.capture.rememberCaptureController
-import com.maxrave.simpmusic.ui.component.liquidGlass
-import com.maxrave.simpmusic.ui.icon.Close
-import com.maxrave.simpmusic.ui.icon.Share
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.screen.home.wrapped.cards.WrappedBiggestDayCard
-import com.maxrave.simpmusic.ui.screen.home.wrapped.cards.WrappedClockCard
-import com.maxrave.simpmusic.ui.screen.home.wrapped.cards.WrappedDecadesCard
-import com.maxrave.simpmusic.ui.screen.home.wrapped.cards.WrappedEyebrow
-import com.maxrave.simpmusic.ui.screen.home.wrapped.cards.WrappedMinutesCard
-import com.maxrave.simpmusic.ui.screen.home.wrapped.cards.WrappedOpeningCard
-import com.maxrave.simpmusic.ui.screen.home.wrapped.cards.WrappedShareCard
-import com.maxrave.simpmusic.ui.screen.home.wrapped.cards.WrappedTopAlbumsCard
-import com.maxrave.simpmusic.ui.screen.home.wrapped.cards.WrappedTopArtistsCard
-import com.maxrave.simpmusic.ui.screen.home.wrapped.cards.WrappedTopTracksCard
-import com.maxrave.simpmusic.ui.screen.home.wrapped.cards.WrappedTypeCard
-import com.maxrave.simpmusic.ui.theme.LocalTextScale
-import com.maxrave.simpmusic.ui.theme.seed
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.WrappedCard
-import com.maxrave.simpmusic.viewModel.WrappedUiState
-import com.maxrave.simpmusic.viewModel.WrappedViewModel
-import com.maxrave.simpmusic.viewModel.WrappedYear
+import com.axo.etune.Platform
+import com.axo.etune.expect.saveImageToDevice
+import com.axo.etune.expect.shareImage
+import com.axo.etune.expect.ui.PlatformBackdrop
+import com.axo.etune.expect.ui.layerBackdrop
+import com.axo.etune.expect.ui.rememberBackdrop
+import com.axo.etune.expect.ui.rememberSaveImagePermission
+import com.axo.etune.expect.ui.toPngByteArray
+import com.axo.etune.extension.LeftToRight
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.component.CenterLoadingBox
+import com.axo.etune.ui.component.LiquidGlassIconButton
+import com.axo.etune.ui.component.capture.CaptureController
+import com.axo.etune.ui.component.capture.capturable
+import com.axo.etune.ui.component.capture.rememberCaptureController
+import com.axo.etune.ui.component.liquidGlass
+import com.axo.etune.ui.icon.Close
+import com.axo.etune.ui.icon.Share
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.screen.home.wrapped.cards.WrappedBiggestDayCard
+import com.axo.etune.ui.screen.home.wrapped.cards.WrappedClockCard
+import com.axo.etune.ui.screen.home.wrapped.cards.WrappedDecadesCard
+import com.axo.etune.ui.screen.home.wrapped.cards.WrappedEyebrow
+import com.axo.etune.ui.screen.home.wrapped.cards.WrappedMinutesCard
+import com.axo.etune.ui.screen.home.wrapped.cards.WrappedOpeningCard
+import com.axo.etune.ui.screen.home.wrapped.cards.WrappedShareCard
+import com.axo.etune.ui.screen.home.wrapped.cards.WrappedTopAlbumsCard
+import com.axo.etune.ui.screen.home.wrapped.cards.WrappedTopArtistsCard
+import com.axo.etune.ui.screen.home.wrapped.cards.WrappedTopTracksCard
+import com.axo.etune.ui.screen.home.wrapped.cards.WrappedTypeCard
+import com.axo.etune.ui.theme.LocalTextScale
+import com.axo.etune.ui.theme.seed
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.WrappedCard
+import com.axo.etune.viewModel.WrappedUiState
+import com.axo.etune.viewModel.WrappedViewModel
+import com.axo.etune.viewModel.WrappedYear
 import io.ktor.client.HttpClient
 import io.ktor.http.Url
 import kotlinx.coroutines.launch
@@ -119,16 +119,16 @@ import multiplatform.network.cmptoast.ToastGravity
 import multiplatform.network.cmptoast.showToast
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.share_lyrics_permission_denied
-import simpmusic.composeapp.generated.resources.share_lyrics_save_failed
-import simpmusic.composeapp.generated.resources.share_lyrics_saved
-import simpmusic.composeapp.generated.resources.share_lyrics_saved_desktop
-import simpmusic.composeapp.generated.resources.share_lyrics_share_failed
-import simpmusic.composeapp.generated.resources.wrapped_share
-import simpmusic.composeapp.generated.resources.wrapped_tap_to_begin
-import simpmusic.composeapp.generated.resources.wrapped_tap_to_continue
-import simpmusic.composeapp.generated.resources.wrapped_year
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.share_lyrics_permission_denied
+import etune.composeapp.generated.resources.share_lyrics_save_failed
+import etune.composeapp.generated.resources.share_lyrics_saved
+import etune.composeapp.generated.resources.share_lyrics_saved_desktop
+import etune.composeapp.generated.resources.share_lyrics_share_failed
+import etune.composeapp.generated.resources.wrapped_share
+import etune.composeapp.generated.resources.wrapped_tap_to_begin
+import etune.composeapp.generated.resources.wrapped_tap_to_continue
+import etune.composeapp.generated.resources.wrapped_year
 import kotlin.random.Random
 
 /**
@@ -628,7 +628,7 @@ private class WrappedShareActions(
 /**
  * Save and share, wired to whichever node currently holds [captureController].
  *
- * Follows [com.maxrave.simpmusic.ui.component.lyrics.ShareLyricsSheet] rather than inventing a
+ * Follows [com.axo.etune.ui.component.lyrics.ShareLyricsSheet] rather than inventing a
  * second pipeline: the same controller, the same permission gate, the same five result strings —
  * a Wrapped card and a lyric card end up in the same place by the same route, so they say the same
  * thing when they get there.

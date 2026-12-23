@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 
 import androidx.compose.foundation.layout.RowScope
@@ -32,11 +32,11 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.tooling.preview.Preview
-import com.maxrave.simpmusic.ui.icon.ArrowBackIosNew
-import com.maxrave.simpmusic.ui.icon.MoreVert
-import com.maxrave.simpmusic.ui.icon.SimpIcons
+import com.axo.etune.ui.icon.ArrowBackIosNew
+import com.axo.etune.ui.icon.MoreVert
+import com.axo.etune.ui.icon.SimpIcons
 import org.jetbrains.compose.resources.painterResource
-import simpmusic.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.Res
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

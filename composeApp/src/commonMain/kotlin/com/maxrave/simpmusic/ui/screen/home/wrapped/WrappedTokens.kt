@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.home.wrapped
+package com.axo.etune.ui.screen.home.wrapped
 
 import androidx.compose.ui.unit.dp
 

@@ -17,6 +17,6 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ios
+package com.axo.etune.ios
 
-fun handleIosUrl(url: String) = com.maxrave.simpmusic.handleIosUrl(url)
+fun handleIosUrl(url: String) = com.axo.etune.handleIosUrl(url)

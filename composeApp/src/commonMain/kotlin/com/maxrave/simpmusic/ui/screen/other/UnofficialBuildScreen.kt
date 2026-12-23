@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.other
+package com.axo.etune.ui.screen.other
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -35,13 +35,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.maxrave.simpmusic.expect.openUrl
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.expect.openUrl
+import com.axo.etune.ui.theme.typo
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.download
-import simpmusic.composeapp.generated.resources.modified_build_message
-import simpmusic.composeapp.generated.resources.modified_build_title
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.download
+import etune.composeapp.generated.resources.modified_build_message
+import etune.composeapp.generated.resources.modified_build_title
 
 /** Replaces the whole app on a repackaged copy, inside App's own theme. Nothing here leads back into it. */
 @Composable

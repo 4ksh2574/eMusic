@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component.selection
+package com.axo.etune.ui.component.selection
 
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -29,16 +29,16 @@ import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import com.maxrave.simpmusic.ui.icon.Close
-import com.maxrave.simpmusic.ui.icon.MoreVert
-import com.maxrave.simpmusic.ui.icon.SelectAll
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.ui.icon.Close
+import com.axo.etune.ui.icon.MoreVert
+import com.axo.etune.ui.icon.SelectAll
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.typo
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.exit_selection
-import simpmusic.composeapp.generated.resources.n_selected
-import simpmusic.composeapp.generated.resources.select_all
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.exit_selection
+import etune.composeapp.generated.resources.n_selected
+import etune.composeapp.generated.resources.select_all
 
 /**
  * Replaces a screen's own top bar while [state] is active.

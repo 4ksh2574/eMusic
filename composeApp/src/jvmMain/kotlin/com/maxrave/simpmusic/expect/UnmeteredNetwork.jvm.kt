@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect
+package com.axo.etune.expect
 
 // Desktop has no Smart downloads.
 actual fun isOnUnmeteredNetwork(): Boolean = false

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.animation.core.withInfiniteAnimationFrameNanos
 import androidx.compose.foundation.Canvas
@@ -51,10 +51,10 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.maxrave.domain.manager.DataStoreManager
 import com.maxrave.domain.mediaservice.handler.MediaPlayerHandler
 import com.maxrave.logger.Logger
-import com.maxrave.simpmusic.expect.ui.isLyricsBlurSupported
-import com.maxrave.simpmusic.ui.screen.player.content.applemusic.rememberSweepPlayhead
-import com.maxrave.simpmusic.viewModel.ANIMATED_LYRICS_BACKGROUND_KEY
-import com.maxrave.simpmusic.viewModel.LYRICS_BACKGROUND_PULSE_KEY
+import com.axo.etune.expect.ui.isLyricsBlurSupported
+import com.axo.etune.ui.screen.player.content.applemusic.rememberSweepPlayhead
+import com.axo.etune.viewModel.ANIMATED_LYRICS_BACKGROUND_KEY
+import com.axo.etune.viewModel.LYRICS_BACKGROUND_PULSE_KEY
 import org.koin.compose.koinInject
 import kotlin.math.PI
 import kotlin.math.cos

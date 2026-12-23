@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.home.wrapped.cards
+package com.axo.etune.ui.screen.home.wrapped.cards
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -45,15 +45,15 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
-import com.maxrave.simpmusic.ui.screen.home.wrapped.WrappedTokens
-import com.maxrave.simpmusic.ui.screen.home.wrapped.formatCount
-import com.maxrave.simpmusic.viewModel.WrappedYear
+import com.axo.etune.ui.screen.home.wrapped.WrappedTokens
+import com.axo.etune.ui.screen.home.wrapped.formatCount
+import com.axo.etune.viewModel.WrappedYear
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.wrapped_opening_days
-import simpmusic.composeapp.generated.resources.wrapped_opening_lead
-import simpmusic.composeapp.generated.resources.wrapped_opening_title
-import simpmusic.composeapp.generated.resources.wrapped_opening_tracks
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.wrapped_opening_days
+import etune.composeapp.generated.resources.wrapped_opening_lead
+import etune.composeapp.generated.resources.wrapped_opening_title
+import etune.composeapp.generated.resources.wrapped_opening_tracks
 import kotlin.math.ceil
 
 /**

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.home.analytics
+package com.axo.etune.ui.screen.home.analytics
 
 import kotlinx.datetime.DayOfWeek
 import kotlinx.datetime.LocalDate

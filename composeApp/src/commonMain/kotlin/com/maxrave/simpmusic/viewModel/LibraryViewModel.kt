@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.viewModel
+package com.axo.etune.viewModel
 
-import com.maxrave.simpmusic.extension.removeIfCompat
+import com.axo.etune.extension.removeIfCompat
 import androidx.lifecycle.viewModelScope
 import com.maxrave.common.Config
 import com.maxrave.common.LibraryChipType
@@ -47,9 +47,9 @@ import com.maxrave.domain.repository.SongRepository
 import com.maxrave.domain.utils.LocalResource
 import com.maxrave.domain.utils.Resource
 import com.maxrave.domain.utils.isRadioPlaylistId
-import com.maxrave.simpmusic.ui.screen.home.analytics.monthFullNameResource
-import com.maxrave.simpmusic.ui.screen.library.LibraryDynamicPlaylistType
-import com.maxrave.simpmusic.viewModel.base.BaseViewModel
+import com.axo.etune.ui.screen.home.analytics.monthFullNameResource
+import com.axo.etune.ui.screen.library.LibraryDynamicPlaylistType
+import com.axo.etune.viewModel.base.BaseViewModel
 import kotlinx.collections.immutable.toImmutableList
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.delay
@@ -72,11 +72,11 @@ import kotlinx.datetime.atTime
 import kotlinx.datetime.minus
 import kotlinx.datetime.number
 import kotlinx.datetime.plus
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.added_local_playlist
-import simpmusic.composeapp.generated.resources.wrapped_recap_month
-import simpmusic.composeapp.generated.resources.wrapped_recap_month_year
-import simpmusic.composeapp.generated.resources.youtube_liked_music
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.added_local_playlist
+import etune.composeapp.generated.resources.wrapped_recap_month
+import etune.composeapp.generated.resources.wrapped_recap_month_year
+import etune.composeapp.generated.resources.youtube_liked_music
 
 class LibraryViewModel(
     private val dataStoreManager: DataStoreManager,

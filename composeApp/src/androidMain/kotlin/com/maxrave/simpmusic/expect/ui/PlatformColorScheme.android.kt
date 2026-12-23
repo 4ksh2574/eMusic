@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect.ui
+package com.axo.etune.expect.ui
 
 import android.os.Build
 import androidx.compose.material3.ColorScheme
@@ -28,7 +28,7 @@ import androidx.compose.runtime.SideEffect
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
 import androidx.core.view.WindowCompat
-import com.maxrave.simpmusic.extension.getActivityOrNull
+import com.axo.etune.extension.getActivityOrNull
 
 @Composable
 actual fun platformDynamicColorScheme(isDark: Boolean): ColorScheme? {

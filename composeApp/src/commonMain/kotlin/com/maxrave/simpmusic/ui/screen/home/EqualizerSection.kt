@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.home
+package com.axo.etune.ui.screen.home
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.awaitEachGesture
@@ -78,39 +78,39 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.repeatOnLifecycle
 import com.maxrave.domain.data.player.EqualizerSettings
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.extension.LeftToRight
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.icon.Check
-import com.maxrave.simpmusic.ui.icon.Close
-import com.maxrave.simpmusic.ui.icon.KeyboardArrowDown
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.screen.player.content.applemusic.displayName
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.EQUALIZER_BAND_LABELS
-import com.maxrave.simpmusic.viewModel.SettingsViewModel
-import com.maxrave.simpmusic.viewModel.allEqualizerBands
+import com.axo.etune.Platform
+import com.axo.etune.extension.LeftToRight
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.icon.Check
+import com.axo.etune.ui.icon.Close
+import com.axo.etune.ui.icon.KeyboardArrowDown
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.screen.player.content.applemusic.displayName
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.EQUALIZER_BAND_LABELS
+import com.axo.etune.viewModel.SettingsViewModel
+import com.axo.etune.viewModel.allEqualizerBands
 import kotlin.math.roundToInt
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.cancel
-import simpmusic.composeapp.generated.resources.delete
-import simpmusic.composeapp.generated.resources.equalizer_autoeq
-import simpmusic.composeapp.generated.resources.equalizer_delete_preset
-import simpmusic.composeapp.generated.resources.equalizer_editing_output
-import simpmusic.composeapp.generated.resources.equalizer_output_unknown
-import simpmusic.composeapp.generated.resources.equalizer_per_output
-import simpmusic.composeapp.generated.resources.equalizer_preamp
-import simpmusic.composeapp.generated.resources.equalizer_preset_custom
-import simpmusic.composeapp.generated.resources.equalizer_preset_name
-import simpmusic.composeapp.generated.resources.equalizer_presets
-import simpmusic.composeapp.generated.resources.equalizer_presets_yours
-import simpmusic.composeapp.generated.resources.equalizer_reset
-import simpmusic.composeapp.generated.resources.equalizer_save_preset
-import simpmusic.composeapp.generated.resources.save
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.cancel
+import etune.composeapp.generated.resources.delete
+import etune.composeapp.generated.resources.equalizer_autoeq
+import etune.composeapp.generated.resources.equalizer_delete_preset
+import etune.composeapp.generated.resources.equalizer_editing_output
+import etune.composeapp.generated.resources.equalizer_output_unknown
+import etune.composeapp.generated.resources.equalizer_per_output
+import etune.composeapp.generated.resources.equalizer_preamp
+import etune.composeapp.generated.resources.equalizer_preset_custom
+import etune.composeapp.generated.resources.equalizer_preset_name
+import etune.composeapp.generated.resources.equalizer_presets
+import etune.composeapp.generated.resources.equalizer_presets_yours
+import etune.composeapp.generated.resources.equalizer_reset
+import etune.composeapp.generated.resources.equalizer_save_preset
+import etune.composeapp.generated.resources.save
 
 /** Gain limits, in dB. Past this it stops being tone shaping and starts being distortion. */
 private const val BAND_RANGE_DB = 12f

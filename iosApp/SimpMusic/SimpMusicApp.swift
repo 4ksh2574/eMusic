@@ -110,7 +110,7 @@ extension InAppWebViewDelegate: WKNavigationDelegate {
 }
 
 @main
-struct SimpMusicApp: App {
+struct ETuneApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @Environment(\.scenePhase) private var scenePhase
 

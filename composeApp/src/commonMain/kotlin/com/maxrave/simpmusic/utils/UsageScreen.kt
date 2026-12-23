@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.utils
+package com.axo.etune.utils
 
 private val LIBRARY_LISTS = setOf("favorite", "followed", "most_played", "downloaded", "cached", "replay_mix")
 

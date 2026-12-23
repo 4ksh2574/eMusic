@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.home
+package com.axo.etune.ui.screen.home
 
 import kotlin.math.abs
 

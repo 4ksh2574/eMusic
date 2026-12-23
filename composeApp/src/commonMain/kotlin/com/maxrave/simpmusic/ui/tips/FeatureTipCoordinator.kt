@@ -17,11 +17,11 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.tips
+package com.axo.etune.ui.tips
 
 import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.utils.compareVersions
+import com.axo.etune.getPlatform
+import com.axo.etune.utils.compareVersions
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob

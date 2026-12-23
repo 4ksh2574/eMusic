@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect
+package com.axo.etune.expect
 
 import android.content.Intent
 import android.content.Intent.FLAG_ACTIVITY_NEW_TASK

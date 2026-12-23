@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
@@ -28,12 +28,12 @@ import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
-import com.maxrave.simpmusic.ui.theme.LocalForceDarkText
-import com.maxrave.simpmusic.ui.theme.LocalIsDarkTheme
+import com.axo.etune.ui.theme.LocalForceDarkText
+import com.axo.etune.ui.theme.LocalIsDarkTheme
 import org.jetbrains.compose.resources.imageResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.holder
-import simpmusic.composeapp.generated.resources.holder_light
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.holder
+import etune.composeapp.generated.resources.holder_light
 import kotlin.math.min
 import kotlin.math.roundToInt
 

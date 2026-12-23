@@ -17,19 +17,19 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.utils
+package com.axo.etune.utils
 
 import com.maxrave.common.SponsorBlockType
-import com.maxrave.simpmusic.extension.displayRes
+import com.axo.etune.extension.displayRes
 import org.jetbrains.compose.resources.getString
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.explicit_content_blocked
-import simpmusic.composeapp.generated.resources.new_albums
-import simpmusic.composeapp.generated.resources.new_singles
-import simpmusic.composeapp.generated.resources.offline_only_not_downloaded
-import simpmusic.composeapp.generated.resources.sponsorblock_skip_segment
-import simpmusic.composeapp.generated.resources.this_app_needs_to_access_your_notification
-import simpmusic.composeapp.generated.resources.time_out_check_internet_connection_or_change_piped_instance_in_settings
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.explicit_content_blocked
+import etune.composeapp.generated.resources.new_albums
+import etune.composeapp.generated.resources.new_singles
+import etune.composeapp.generated.resources.offline_only_not_downloaded
+import etune.composeapp.generated.resources.sponsorblock_skip_segment
+import etune.composeapp.generated.resources.this_app_needs_to_access_your_notification
+import etune.composeapp.generated.resources.time_out_check_internet_connection_or_change_piped_instance_in_settings
 
 object ComposeResUtils {
     suspend fun getResString(

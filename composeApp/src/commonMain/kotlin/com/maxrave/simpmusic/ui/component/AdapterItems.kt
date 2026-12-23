@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
-import com.maxrave.simpmusic.ui.component.share.ShareCardItem
+import com.axo.etune.ui.component.share.ShareCardItem
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateFloatAsState
@@ -126,40 +126,40 @@ import com.maxrave.domain.utils.connectArtists
 import com.maxrave.domain.utils.toListName
 import com.maxrave.domain.utils.toSongEntity
 import com.maxrave.domain.utils.toTrack
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.expect.ui.HorizontalScrollBar
-import com.maxrave.simpmusic.extension.getStringBlocking
-import com.maxrave.simpmusic.extension.mouseDragScroll
-import com.maxrave.simpmusic.extension.titleMarquee
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.navigation.destination.list.AlbumDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.ArtistDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.BrowseDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.PlaylistDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.PodcastDestination
-import com.maxrave.simpmusic.ui.icon.PlayArrow
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.ArtworkShape
-import com.maxrave.simpmusic.ui.theme.LocalForceDarkText
-import com.maxrave.simpmusic.ui.theme.scaledSp
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.HomeViewModel
-import com.maxrave.simpmusic.viewModel.base.BaseViewModel
+import com.axo.etune.Platform
+import com.axo.etune.expect.ui.HorizontalScrollBar
+import com.axo.etune.extension.getStringBlocking
+import com.axo.etune.extension.mouseDragScroll
+import com.axo.etune.extension.titleMarquee
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.navigation.destination.list.AlbumDestination
+import com.axo.etune.ui.navigation.destination.list.ArtistDestination
+import com.axo.etune.ui.navigation.destination.list.BrowseDestination
+import com.axo.etune.ui.navigation.destination.list.PlaylistDestination
+import com.axo.etune.ui.navigation.destination.list.PodcastDestination
+import com.axo.etune.ui.icon.PlayArrow
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.ArtworkShape
+import com.axo.etune.ui.theme.LocalForceDarkText
+import com.axo.etune.ui.theme.scaledSp
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.HomeViewModel
+import com.axo.etune.viewModel.base.BaseViewModel
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.album
-import simpmusic.composeapp.generated.resources.app_name
-import simpmusic.composeapp.generated.resources.live_badge
-import simpmusic.composeapp.generated.resources.description
-import simpmusic.composeapp.generated.resources.more
-import simpmusic.composeapp.generated.resources.play_all
-import simpmusic.composeapp.generated.resources.playlist
-import simpmusic.composeapp.generated.resources.radio
-import simpmusic.composeapp.generated.resources.subscribers
-import simpmusic.composeapp.generated.resources.wrapped_recap_subtitle
-import simpmusic.composeapp.generated.resources.you
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.album
+import etune.composeapp.generated.resources.app_name
+import etune.composeapp.generated.resources.live_badge
+import etune.composeapp.generated.resources.description
+import etune.composeapp.generated.resources.more
+import etune.composeapp.generated.resources.play_all
+import etune.composeapp.generated.resources.playlist
+import etune.composeapp.generated.resources.radio
+import etune.composeapp.generated.resources.subscribers
+import etune.composeapp.generated.resources.wrapped_recap_subtitle
+import etune.composeapp.generated.resources.you
 
 @Composable
 fun HomeItem(

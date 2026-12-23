@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.utils
+package com.axo.etune.utils
 
-import com.maxrave.simpmusic.BuildKonfig
+import com.axo.etune.BuildKonfig
 
 object VersionManager {
     private var versionName: String? = null

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.extension
+package com.axo.etune.extension
 
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.toLocalDateTime

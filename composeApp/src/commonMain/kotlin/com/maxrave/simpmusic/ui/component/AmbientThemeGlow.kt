@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import com.maxrave.ktorext.getEngine
 import androidx.compose.animation.animateColorAsState
@@ -39,12 +39,12 @@ import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.unit.dp
 import com.kmpalette.loader.rememberNetworkLoader
 import com.kmpalette.rememberDominantColorState
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.extension.angledGradientBackground
-import com.maxrave.simpmusic.extension.artworkScrimBrush
-import com.maxrave.simpmusic.extension.rgbFactor
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.theme.desktopPanelDark
+import com.axo.etune.Platform
+import com.axo.etune.extension.angledGradientBackground
+import com.axo.etune.extension.artworkScrimBrush
+import com.axo.etune.extension.rgbFactor
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.theme.desktopPanelDark
 import io.ktor.client.HttpClient
 import io.ktor.http.Url
 

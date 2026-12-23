@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect
+package com.axo.etune.expect
 
 /**
  * Writes [bytes] somewhere the user can find it later: the system gallery on Android, the

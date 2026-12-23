@@ -23,7 +23,7 @@ plugins {
 val androidAppDir = rootProject.file("androidApp")
 
 android {
-    namespace = "com.maxrave.simpmusic"
+    namespace = "com.axo.etune"
     compileSdk {
         version = release(37) { minorApiLevel = 2 }
     }

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.viewModel
+package com.axo.etune.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.common.Config
@@ -48,23 +48,23 @@ import com.maxrave.domain.repository.ArtistRepository
 import com.maxrave.domain.repository.LyricsCanvasRepository
 import com.maxrave.domain.repository.SongRepository
 import com.maxrave.domain.utils.Resource
-import com.maxrave.simpmusic.extension.toArtistScreenData
-import com.maxrave.simpmusic.viewModel.ArtistScreenState.Error
-import com.maxrave.simpmusic.viewModel.ArtistScreenState.Loading
-import com.maxrave.simpmusic.viewModel.ArtistScreenState.Success
-import com.maxrave.simpmusic.viewModel.base.BaseViewModel
+import com.axo.etune.extension.toArtistScreenData
+import com.axo.etune.viewModel.ArtistScreenState.Error
+import com.axo.etune.viewModel.ArtistScreenState.Loading
+import com.axo.etune.viewModel.ArtistScreenState.Success
+import com.axo.etune.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.radio
-import simpmusic.composeapp.generated.resources.shuffle
-import simpmusic.composeapp.generated.resources.sync_follow_failed
-import simpmusic.composeapp.generated.resources.subscribed_on_youtube
-import simpmusic.composeapp.generated.resources.unsubscribed_on_youtube
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.radio
+import etune.composeapp.generated.resources.shuffle
+import etune.composeapp.generated.resources.sync_follow_failed
+import etune.composeapp.generated.resources.subscribed_on_youtube
+import etune.composeapp.generated.resources.unsubscribed_on_youtube
 import org.jetbrains.compose.resources.getString
 
 class ArtistViewModel(

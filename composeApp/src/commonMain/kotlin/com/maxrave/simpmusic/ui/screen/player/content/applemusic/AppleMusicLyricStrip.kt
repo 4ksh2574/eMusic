@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.player.content.applemusic
+package com.axo.etune.ui.screen.player.content.applemusic
 
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.SizeTransform
@@ -64,12 +64,12 @@ import androidx.compose.ui.text.style.ResolvedTextDirection
 import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.unit.dp
 import com.maxrave.domain.data.model.metadata.Line
-import com.maxrave.simpmusic.extension.ParsedRichSyncLine
-import com.maxrave.simpmusic.extension.parseRichSyncWords
-import com.maxrave.simpmusic.extension.titleMarquee
-import com.maxrave.simpmusic.ui.component.rememberLyricLayoutDirection
-import com.maxrave.simpmusic.ui.screen.player.content.NowPlayingContentState
-import com.maxrave.simpmusic.ui.screen.player.content.stripRichSyncTimestamps
+import com.axo.etune.extension.ParsedRichSyncLine
+import com.axo.etune.extension.parseRichSyncWords
+import com.axo.etune.extension.titleMarquee
+import com.axo.etune.ui.component.rememberLyricLayoutDirection
+import com.axo.etune.ui.screen.player.content.NowPlayingContentState
+import com.axo.etune.ui.screen.player.content.stripRichSyncTimestamps
 import kotlin.math.abs
 import kotlin.math.max
 import kotlin.math.roundToLong

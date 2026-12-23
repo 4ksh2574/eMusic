@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.player
+package com.axo.etune.ui.screen.player
 
 import androidx.compose.animation.Crossfade
 import androidx.compose.foundation.MarqueeAnimationMode
@@ -79,44 +79,44 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
 import com.maxrave.common.Config.MAIN_PLAYER
-import com.maxrave.simpmusic.expect.ui.MediaPlayerViewWithSubtitle
-import com.maxrave.simpmusic.extension.LeftToRight
-import com.maxrave.simpmusic.extension.artworkScrimBrush
-import com.maxrave.simpmusic.extension.elapsedLabel
-import com.maxrave.simpmusic.extension.formatDuration
-import com.maxrave.simpmusic.extension.lengthLabel
-import com.maxrave.simpmusic.extension.rememberIsInPipMode
-import com.maxrave.simpmusic.extension.smoothScrimBrush
-import com.maxrave.simpmusic.extension.titleMarquee
-import com.maxrave.simpmusic.ui.component.AddLyricsSheet
-import com.maxrave.simpmusic.ui.component.FindLyricsSheet
-import com.maxrave.simpmusic.ui.component.NowPlayingBottomSheet
-import com.maxrave.simpmusic.ui.component.RippleIconButton
-import com.maxrave.simpmusic.ui.component.ValueSlider
-import com.maxrave.simpmusic.ui.icon.ArrowBackIosNew
-import com.maxrave.simpmusic.ui.icon.Forward5
-import com.maxrave.simpmusic.ui.icon.FullscreenExit
-import com.maxrave.simpmusic.ui.icon.KeyboardDoubleArrowLeft
-import com.maxrave.simpmusic.ui.icon.KeyboardDoubleArrowRight
-import com.maxrave.simpmusic.ui.icon.MoreVert
-import com.maxrave.simpmusic.ui.icon.Pause
-import com.maxrave.simpmusic.ui.icon.PlayArrow
-import com.maxrave.simpmusic.ui.icon.Replay5
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.icon.SkipNext
-import com.maxrave.simpmusic.ui.icon.SkipPrevious
-import com.maxrave.simpmusic.ui.icon.Subtitles
-import com.maxrave.simpmusic.ui.icon.SubtitlesOff
-import com.maxrave.simpmusic.ui.theme.overlay
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.SharedViewModel
-import com.maxrave.simpmusic.viewModel.UIEvent
+import com.axo.etune.expect.ui.MediaPlayerViewWithSubtitle
+import com.axo.etune.extension.LeftToRight
+import com.axo.etune.extension.artworkScrimBrush
+import com.axo.etune.extension.elapsedLabel
+import com.axo.etune.extension.formatDuration
+import com.axo.etune.extension.lengthLabel
+import com.axo.etune.extension.rememberIsInPipMode
+import com.axo.etune.extension.smoothScrimBrush
+import com.axo.etune.extension.titleMarquee
+import com.axo.etune.ui.component.AddLyricsSheet
+import com.axo.etune.ui.component.FindLyricsSheet
+import com.axo.etune.ui.component.NowPlayingBottomSheet
+import com.axo.etune.ui.component.RippleIconButton
+import com.axo.etune.ui.component.ValueSlider
+import com.axo.etune.ui.icon.ArrowBackIosNew
+import com.axo.etune.ui.icon.Forward5
+import com.axo.etune.ui.icon.FullscreenExit
+import com.axo.etune.ui.icon.KeyboardDoubleArrowLeft
+import com.axo.etune.ui.icon.KeyboardDoubleArrowRight
+import com.axo.etune.ui.icon.MoreVert
+import com.axo.etune.ui.icon.Pause
+import com.axo.etune.ui.icon.PlayArrow
+import com.axo.etune.ui.icon.Replay5
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.icon.SkipNext
+import com.axo.etune.ui.icon.SkipPrevious
+import com.axo.etune.ui.icon.Subtitles
+import com.axo.etune.ui.icon.SubtitlesOff
+import com.axo.etune.ui.theme.overlay
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.SharedViewModel
+import com.axo.etune.viewModel.UIEvent
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.five_seconds
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.five_seconds
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

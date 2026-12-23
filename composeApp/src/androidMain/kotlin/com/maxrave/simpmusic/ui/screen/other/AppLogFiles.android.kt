@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.other
+package com.axo.etune.ui.screen.other
 
 import java.io.File
 import java.io.RandomAccessFile

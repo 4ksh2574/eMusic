@@ -18,10 +18,10 @@
  */
 
 @file:OptIn(kotlinx.cinterop.ExperimentalForeignApi::class)
-package com.maxrave.simpmusic.expect.ui
+package com.axo.etune.expect.ui
 
 import androidx.compose.runtime.*
-import com.maxrave.simpmusic.expect.topViewController
+import com.axo.etune.expect.topViewController
 import platform.Foundation.*
 import platform.PhotosUI.*
 import platform.darwin.NSObject

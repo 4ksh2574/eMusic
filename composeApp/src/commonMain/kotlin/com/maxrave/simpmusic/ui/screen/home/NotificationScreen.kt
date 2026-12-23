@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.home
+package com.axo.etune.ui.screen.home
 
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.Crossfade
@@ -79,37 +79,37 @@ import coil3.request.CachePolicy
 import coil3.request.ImageRequest
 import coil3.request.crossfade
 import com.maxrave.domain.data.entities.NotificationEntity
-import com.maxrave.simpmusic.expect.ui.DesktopMiniPlayerClearance
-import com.maxrave.simpmusic.expect.ui.VerticalScrollBar
-import com.maxrave.simpmusic.extension.barBlurStyle
-import com.maxrave.simpmusic.extension.formatTimeAgo
-import com.maxrave.simpmusic.extension.mouseDragScroll
-import com.maxrave.simpmusic.extension.titleMarquee
-import com.maxrave.simpmusic.ui.component.AmbientThemeGlow
-import com.maxrave.simpmusic.ui.component.CenterLoadingBox
-import com.maxrave.simpmusic.ui.component.EndOfPage
-import com.maxrave.simpmusic.ui.component.RippleIconButton
-import com.maxrave.simpmusic.ui.component.rememberHolderPainter
-import com.maxrave.simpmusic.ui.icon.ArrowBackIosNew
-import com.maxrave.simpmusic.ui.icon.RssFeed
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.navigation.destination.list.AlbumDestination
-import com.maxrave.simpmusic.ui.navigation.destination.list.ArtistDestination
-import com.maxrave.simpmusic.ui.theme.ArtworkShape
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.NotificationViewModel
+import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
+import com.axo.etune.expect.ui.VerticalScrollBar
+import com.axo.etune.extension.barBlurStyle
+import com.axo.etune.extension.formatTimeAgo
+import com.axo.etune.extension.mouseDragScroll
+import com.axo.etune.extension.titleMarquee
+import com.axo.etune.ui.component.AmbientThemeGlow
+import com.axo.etune.ui.component.CenterLoadingBox
+import com.axo.etune.ui.component.EndOfPage
+import com.axo.etune.ui.component.RippleIconButton
+import com.axo.etune.ui.component.rememberHolderPainter
+import com.axo.etune.ui.icon.ArrowBackIosNew
+import com.axo.etune.ui.icon.RssFeed
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.navigation.destination.list.AlbumDestination
+import com.axo.etune.ui.navigation.destination.list.ArtistDestination
+import com.axo.etune.ui.theme.ArtworkShape
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.NotificationViewModel
 import dev.chrisbanes.haze.HazeInput
 import dev.chrisbanes.haze.blur.hazeBlur
 import dev.chrisbanes.haze.hazeSource
 import dev.chrisbanes.haze.rememberHazeState
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.album
-import simpmusic.composeapp.generated.resources.new_release
-import simpmusic.composeapp.generated.resources.no_notification
-import simpmusic.composeapp.generated.resources.notification
-import simpmusic.composeapp.generated.resources.singles
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.album
+import etune.composeapp.generated.resources.new_release
+import etune.composeapp.generated.resources.no_notification
+import etune.composeapp.generated.resources.notification
+import etune.composeapp.generated.resources.singles
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

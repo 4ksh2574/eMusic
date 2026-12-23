@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
-import com.maxrave.simpmusic.ui.tips.FeatureTip
+import com.axo.etune.ui.tips.FeatureTip
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -67,34 +67,34 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
 import com.kyant.backdrop.highlight.Highlight
 import com.maxrave.domain.repository.ListenTogetherRepository
-import com.maxrave.simpmusic.expect.ui.PlatformBackdrop
-import com.maxrave.simpmusic.ui.icon.Add
-import com.maxrave.simpmusic.ui.icon.Groups
-import com.maxrave.simpmusic.ui.icon.PlaylistAdd
-import com.maxrave.simpmusic.ui.icon.Sensors
-import com.maxrave.simpmusic.ui.icon.Settings
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.navigation.destination.home.ListenTogetherDestination
-import com.maxrave.simpmusic.ui.navigation.destination.home.RadioBuilderDestination
-import com.maxrave.simpmusic.ui.theme.LocalLiquidGlassEnabled
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.SharedViewModel
+import com.axo.etune.expect.ui.PlatformBackdrop
+import com.axo.etune.ui.icon.Add
+import com.axo.etune.ui.icon.Groups
+import com.axo.etune.ui.icon.PlaylistAdd
+import com.axo.etune.ui.icon.Sensors
+import com.axo.etune.ui.icon.Settings
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.navigation.destination.home.ListenTogetherDestination
+import com.axo.etune.ui.navigation.destination.home.RadioBuilderDestination
+import com.axo.etune.ui.theme.LocalLiquidGlassEnabled
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.SharedViewModel
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.getString
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.create
-import simpmusic.composeapp.generated.resources.create_playlist_description
-import simpmusic.composeapp.generated.resources.create_radio_description
-import simpmusic.composeapp.generated.resources.create_room_description
-import simpmusic.composeapp.generated.resources.create_room_live
-import simpmusic.composeapp.generated.resources.listen_together
-import simpmusic.composeapp.generated.resources.local_playlist
-import simpmusic.composeapp.generated.resources.playlist_name
-import simpmusic.composeapp.generated.resources.playlist_name_cannot_be_empty
-import simpmusic.composeapp.generated.resources.radio
-import simpmusic.composeapp.generated.resources.settings
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.create
+import etune.composeapp.generated.resources.create_playlist_description
+import etune.composeapp.generated.resources.create_radio_description
+import etune.composeapp.generated.resources.create_room_description
+import etune.composeapp.generated.resources.create_room_live
+import etune.composeapp.generated.resources.listen_together
+import etune.composeapp.generated.resources.local_playlist
+import etune.composeapp.generated.resources.playlist_name
+import etune.composeapp.generated.resources.playlist_name_cannot_be_empty
+import etune.composeapp.generated.resources.radio
+import etune.composeapp.generated.resources.settings
 
 /**
  * The top-bar "+" (Spotify's Create): a local playlist, a radio built from picked artists, or a

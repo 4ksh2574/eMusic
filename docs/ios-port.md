@@ -17,7 +17,7 @@ xcodebuild -project iosApp/SimpMusic.xcodeproj -scheme SimpMusic \
   -derivedDataPath /tmp/SimpMusicIosBuild \
   SKIP_KOTLIN_BUILD=YES CODE_SIGNING_ALLOWED=NO build
 xcrun simctl install booted /tmp/SimpMusicIosBuild/Build/Products/Debug-iphonesimulator/SimpMusic.app
-xcrun simctl launch booted com.maxrave.simpmusic
+xcrun simctl launch booted com.axo.etune
 ```
 
 Alternatively open `iosApp/SimpMusic.xcodeproj` and run the shared `SimpMusic`

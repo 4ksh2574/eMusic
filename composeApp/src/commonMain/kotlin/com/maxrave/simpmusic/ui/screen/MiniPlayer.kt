@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen
+package com.axo.etune.ui.screen
 
-import com.maxrave.simpmusic.ui.tips.FeatureTip
+import com.axo.etune.ui.tips.FeatureTip
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.Crossfade
@@ -129,47 +129,47 @@ import com.maxrave.domain.data.entities.SongEntity
 import com.maxrave.domain.manager.DataStoreManager
 import com.maxrave.domain.utils.connectArtists
 import com.maxrave.logger.Logger
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.expect.toggleMiniPlayer
-import com.maxrave.simpmusic.expect.ui.PlatformBackdrop
-import com.maxrave.simpmusic.extension.LeftToRight
-import com.maxrave.simpmusic.extension.elapsedLabel
-import com.maxrave.simpmusic.extension.formatDuration
-import com.maxrave.simpmusic.extension.titleMarquee
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.component.ExplicitBadge
-import com.maxrave.simpmusic.ui.component.HeartCheckBox
-import com.maxrave.simpmusic.ui.component.PlayPauseButton
-import com.maxrave.simpmusic.ui.component.PlayerControlLayout
-import com.maxrave.simpmusic.ui.component.QueueBottomSheet
-import com.maxrave.simpmusic.ui.component.ValueSlider
-import com.maxrave.simpmusic.ui.component.liquidGlass
-import com.maxrave.simpmusic.ui.component.rememberGlassLuminance
-import com.maxrave.simpmusic.ui.component.rememberHolderPainter
-import com.maxrave.simpmusic.ui.icon.Close
-import com.maxrave.simpmusic.ui.icon.Headphones
-import com.maxrave.simpmusic.ui.icon.OpenInFull
-import com.maxrave.simpmusic.ui.icon.PictureInPictureAlt
-import com.maxrave.simpmusic.ui.icon.QueueMusic
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.icon.VolumeOff
-import com.maxrave.simpmusic.ui.icon.VolumeUp
-import com.maxrave.simpmusic.ui.screen.player.content.toAudioQualityLabel
-import com.maxrave.simpmusic.ui.theme.ArtworkShape
-import com.maxrave.simpmusic.ui.theme.LocalIsDarkTheme
-import com.maxrave.simpmusic.ui.theme.scaledSp
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.SharedViewModel
-import com.maxrave.simpmusic.viewModel.UIEvent
+import com.axo.etune.Platform
+import com.axo.etune.expect.toggleMiniPlayer
+import com.axo.etune.expect.ui.PlatformBackdrop
+import com.axo.etune.extension.LeftToRight
+import com.axo.etune.extension.elapsedLabel
+import com.axo.etune.extension.formatDuration
+import com.axo.etune.extension.titleMarquee
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.component.ExplicitBadge
+import com.axo.etune.ui.component.HeartCheckBox
+import com.axo.etune.ui.component.PlayPauseButton
+import com.axo.etune.ui.component.PlayerControlLayout
+import com.axo.etune.ui.component.QueueBottomSheet
+import com.axo.etune.ui.component.ValueSlider
+import com.axo.etune.ui.component.liquidGlass
+import com.axo.etune.ui.component.rememberGlassLuminance
+import com.axo.etune.ui.component.rememberHolderPainter
+import com.axo.etune.ui.icon.Close
+import com.axo.etune.ui.icon.Headphones
+import com.axo.etune.ui.icon.OpenInFull
+import com.axo.etune.ui.icon.PictureInPictureAlt
+import com.axo.etune.ui.icon.QueueMusic
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.icon.VolumeOff
+import com.axo.etune.ui.icon.VolumeUp
+import com.axo.etune.ui.screen.player.content.toAudioQualityLabel
+import com.axo.etune.ui.theme.ArtworkShape
+import com.axo.etune.ui.theme.LocalIsDarkTheme
+import com.axo.etune.ui.theme.scaledSp
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.SharedViewModel
+import com.axo.etune.viewModel.UIEvent
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.crossfading
-import simpmusic.composeapp.generated.resources.live_badge
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.crossfading
+import etune.composeapp.generated.resources.live_badge
 import kotlin.math.roundToInt
 import kotlin.math.roundToLong
 
@@ -701,7 +701,7 @@ fun MiniPlayer(
                         horizontalPadding = 0.dp,
                         // Dark keeps the familiar seed; light needs the darker seed-derived
                         // primary or the active state washes out on the light glass.
-                        activeColor = if (isDarkTheme) com.maxrave.simpmusic.ui.theme.seed else MaterialTheme.colorScheme.primary,
+                        activeColor = if (isDarkTheme) com.axo.etune.ui.theme.seed else MaterialTheme.colorScheme.primary,
                         contentColor = textColor,
                     ) {
                         sharedViewModel.onUIEvent(it)

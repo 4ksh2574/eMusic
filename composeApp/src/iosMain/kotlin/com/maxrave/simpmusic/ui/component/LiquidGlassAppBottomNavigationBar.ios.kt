@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -66,15 +66,15 @@ import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.compose.currentBackStackEntryAsState
 import com.maxrave.domain.data.player.GenericMediaItem
 import com.maxrave.logger.Logger
-import com.maxrave.simpmusic.expect.ui.PlatformBackdrop
-import com.maxrave.simpmusic.ui.navigation.destination.home.AnalyticsDestination
-import com.maxrave.simpmusic.ui.navigation.destination.home.HomeDestination
-import com.maxrave.simpmusic.ui.navigation.destination.library.LibraryDestination
-import com.maxrave.simpmusic.ui.navigation.destination.library.MixForYouDestination
-import com.maxrave.simpmusic.ui.navigation.destination.search.SearchDestination
-import com.maxrave.simpmusic.ui.screen.MiniPlayer
-import com.maxrave.simpmusic.ui.theme.LocalIsDarkTheme
-import com.maxrave.simpmusic.viewModel.SharedViewModel
+import com.axo.etune.expect.ui.PlatformBackdrop
+import com.axo.etune.ui.navigation.destination.home.AnalyticsDestination
+import com.axo.etune.ui.navigation.destination.home.HomeDestination
+import com.axo.etune.ui.navigation.destination.library.LibraryDestination
+import com.axo.etune.ui.navigation.destination.library.MixForYouDestination
+import com.axo.etune.ui.navigation.destination.search.SearchDestination
+import com.axo.etune.ui.screen.MiniPlayer
+import com.axo.etune.ui.theme.LocalIsDarkTheme
+import com.axo.etune.viewModel.SharedViewModel
 import kotlin.reflect.KClass
 
 private const val TAG = "LiquidGlassAppBottomNavigationBar"

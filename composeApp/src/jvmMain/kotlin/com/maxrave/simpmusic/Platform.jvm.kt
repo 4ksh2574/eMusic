@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic
+package com.axo.etune
 
 
 actual fun getPlatform(): Platform = Platform.Desktop

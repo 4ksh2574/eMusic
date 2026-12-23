@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.mini_player
+package com.axo.etune.ui.mini_player
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -39,15 +39,15 @@ import androidx.compose.ui.window.WindowPlacement
 import androidx.compose.ui.window.WindowPosition
 import androidx.compose.ui.window.WindowState
 import com.maxrave.logger.Logger
-import com.maxrave.simpmusic.ui.theme.LocalSystemFont
-import com.maxrave.simpmusic.ui.theme.LocalTextScale
-import com.maxrave.simpmusic.ui.theme.LocalTitleMarquee
-import com.maxrave.simpmusic.ui.theme.TextSize
-import com.maxrave.simpmusic.viewModel.SharedViewModel
-import com.maxrave.simpmusic.viewModel.UIEvent
+import com.axo.etune.ui.theme.LocalSystemFont
+import com.axo.etune.ui.theme.LocalTextScale
+import com.axo.etune.ui.theme.LocalTitleMarquee
+import com.axo.etune.ui.theme.TextSize
+import com.axo.etune.viewModel.SharedViewModel
+import com.axo.etune.viewModel.UIEvent
 import org.jetbrains.compose.resources.painterResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.circle_app_icon
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.circle_app_icon
 import java.awt.Dimension
 import java.util.prefs.Preferences
 

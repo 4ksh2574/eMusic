@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.utils
+package com.axo.etune.utils
 
 import coil3.intercept.Interceptor
 import coil3.request.CachePolicy

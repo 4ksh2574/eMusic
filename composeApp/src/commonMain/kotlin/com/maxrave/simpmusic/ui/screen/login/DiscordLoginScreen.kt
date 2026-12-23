@@ -17,11 +17,11 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.login
+package com.axo.etune.ui.screen.login
 
-import com.maxrave.simpmusic.ui.component.OfflineOnlyGate
-import com.maxrave.simpmusic.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
-import com.maxrave.simpmusic.ui.screen.library.LibraryDynamicPlaylistType
+import com.axo.etune.ui.component.OfflineOnlyGate
+import com.axo.etune.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
+import com.axo.etune.ui.screen.library.LibraryDynamicPlaylistType
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -48,22 +48,22 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
-import com.maxrave.simpmusic.expect.ui.DiscordWebView
-import com.maxrave.simpmusic.expect.ui.rememberWebViewState
-import com.maxrave.simpmusic.extension.getStringBlocking
-import com.maxrave.simpmusic.ui.component.DevLogInBottomSheet
-import com.maxrave.simpmusic.ui.component.DevLogInType
-import com.maxrave.simpmusic.ui.component.RippleIconButton
-import com.maxrave.simpmusic.ui.icon.ArrowBackIosNew
-import com.maxrave.simpmusic.ui.icon.LogoDev
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.LogInViewModel
+import com.axo.etune.expect.ui.DiscordWebView
+import com.axo.etune.expect.ui.rememberWebViewState
+import com.axo.etune.extension.getStringBlocking
+import com.axo.etune.ui.component.DevLogInBottomSheet
+import com.axo.etune.ui.component.DevLogInType
+import com.axo.etune.ui.component.RippleIconButton
+import com.axo.etune.ui.icon.ArrowBackIosNew
+import com.axo.etune.ui.icon.LogoDev
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.LogInViewModel
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.log_in_to_discord
-import simpmusic.composeapp.generated.resources.login_success
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.log_in_to_discord
+import etune.composeapp.generated.resources.login_success
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

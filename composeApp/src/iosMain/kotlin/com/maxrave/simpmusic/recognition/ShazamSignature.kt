@@ -1,6 +1,6 @@
 @file:OptIn(kotlin.io.encoding.ExperimentalEncodingApi::class)
 
-package com.maxrave.simpmusic.recognition
+package com.axo.etune.recognition
 
 import kotlin.io.encoding.Base64
 

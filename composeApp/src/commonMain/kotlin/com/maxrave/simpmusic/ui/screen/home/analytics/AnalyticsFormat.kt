@@ -17,10 +17,10 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.home.analytics
+package com.axo.etune.ui.screen.home.analytics
 
 import androidx.compose.runtime.Composable
-import com.maxrave.simpmusic.viewModel.AnalyticsUiState
+import com.axo.etune.viewModel.AnalyticsUiState
 import kotlinx.datetime.DayOfWeek
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.LocalDateTime
@@ -28,45 +28,45 @@ import kotlinx.datetime.Month
 import kotlinx.datetime.number
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.last_30_days
-import simpmusic.composeapp.generated.resources.last_7_days
-import simpmusic.composeapp.generated.resources.last_90_days
-import simpmusic.composeapp.generated.resources.listening_time_hours_minutes
-import simpmusic.composeapp.generated.resources.listening_time_minutes
-import simpmusic.composeapp.generated.resources.listening_time_seconds
-import simpmusic.composeapp.generated.resources.month_full_apr
-import simpmusic.composeapp.generated.resources.month_full_aug
-import simpmusic.composeapp.generated.resources.month_full_dec
-import simpmusic.composeapp.generated.resources.month_full_feb
-import simpmusic.composeapp.generated.resources.month_full_jan
-import simpmusic.composeapp.generated.resources.month_full_jul
-import simpmusic.composeapp.generated.resources.month_full_jun
-import simpmusic.composeapp.generated.resources.month_full_mar
-import simpmusic.composeapp.generated.resources.month_full_may
-import simpmusic.composeapp.generated.resources.month_full_nov
-import simpmusic.composeapp.generated.resources.month_full_oct
-import simpmusic.composeapp.generated.resources.month_full_sep
-import simpmusic.composeapp.generated.resources.month_short_apr
-import simpmusic.composeapp.generated.resources.month_short_aug
-import simpmusic.composeapp.generated.resources.month_short_dec
-import simpmusic.composeapp.generated.resources.month_short_feb
-import simpmusic.composeapp.generated.resources.month_short_jan
-import simpmusic.composeapp.generated.resources.month_short_jul
-import simpmusic.composeapp.generated.resources.month_short_jun
-import simpmusic.composeapp.generated.resources.month_short_mar
-import simpmusic.composeapp.generated.resources.month_short_may
-import simpmusic.composeapp.generated.resources.month_short_nov
-import simpmusic.composeapp.generated.resources.month_short_oct
-import simpmusic.composeapp.generated.resources.month_short_sep
-import simpmusic.composeapp.generated.resources.this_year
-import simpmusic.composeapp.generated.resources.weekday_friday
-import simpmusic.composeapp.generated.resources.weekday_monday
-import simpmusic.composeapp.generated.resources.weekday_saturday
-import simpmusic.composeapp.generated.resources.weekday_sunday
-import simpmusic.composeapp.generated.resources.weekday_thursday
-import simpmusic.composeapp.generated.resources.weekday_tuesday
-import simpmusic.composeapp.generated.resources.weekday_wednesday
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.last_30_days
+import etune.composeapp.generated.resources.last_7_days
+import etune.composeapp.generated.resources.last_90_days
+import etune.composeapp.generated.resources.listening_time_hours_minutes
+import etune.composeapp.generated.resources.listening_time_minutes
+import etune.composeapp.generated.resources.listening_time_seconds
+import etune.composeapp.generated.resources.month_full_apr
+import etune.composeapp.generated.resources.month_full_aug
+import etune.composeapp.generated.resources.month_full_dec
+import etune.composeapp.generated.resources.month_full_feb
+import etune.composeapp.generated.resources.month_full_jan
+import etune.composeapp.generated.resources.month_full_jul
+import etune.composeapp.generated.resources.month_full_jun
+import etune.composeapp.generated.resources.month_full_mar
+import etune.composeapp.generated.resources.month_full_may
+import etune.composeapp.generated.resources.month_full_nov
+import etune.composeapp.generated.resources.month_full_oct
+import etune.composeapp.generated.resources.month_full_sep
+import etune.composeapp.generated.resources.month_short_apr
+import etune.composeapp.generated.resources.month_short_aug
+import etune.composeapp.generated.resources.month_short_dec
+import etune.composeapp.generated.resources.month_short_feb
+import etune.composeapp.generated.resources.month_short_jan
+import etune.composeapp.generated.resources.month_short_jul
+import etune.composeapp.generated.resources.month_short_jun
+import etune.composeapp.generated.resources.month_short_mar
+import etune.composeapp.generated.resources.month_short_may
+import etune.composeapp.generated.resources.month_short_nov
+import etune.composeapp.generated.resources.month_short_oct
+import etune.composeapp.generated.resources.month_short_sep
+import etune.composeapp.generated.resources.this_year
+import etune.composeapp.generated.resources.weekday_friday
+import etune.composeapp.generated.resources.weekday_monday
+import etune.composeapp.generated.resources.weekday_saturday
+import etune.composeapp.generated.resources.weekday_sunday
+import etune.composeapp.generated.resources.weekday_thursday
+import etune.composeapp.generated.resources.weekday_tuesday
+import etune.composeapp.generated.resources.weekday_wednesday
 
 /**
  * A listening total in units a person reads, rather than the raw second count.
@@ -121,7 +121,7 @@ fun monthShortName(month: Month): String =
  *
  * Returned unresolved rather than as a `String` because the two callers read it from opposite
  * sides: the recap header resolves it with `stringResource` inside composition, while
- * [com.maxrave.simpmusic.viewModel.LibraryDynamicPlaylistViewModel] resolves the same twelve names
+ * [com.axo.etune.viewModel.LibraryDynamicPlaylistViewModel] resolves the same twelve names
  * with a suspending `getString` when it names a queue. One table, two ways in — a `@Composable`
  * spelling alone would leave the view model with a second copy of the mapping to drift from.
  */

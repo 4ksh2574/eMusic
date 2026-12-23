@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.home.wrapped.cards
+package com.axo.etune.ui.screen.home.wrapped.cards
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -37,17 +37,17 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
-import com.maxrave.simpmusic.ui.screen.home.wrapped.WrappedTokens
-import com.maxrave.simpmusic.ui.screen.home.wrapped.formatCount
-import com.maxrave.simpmusic.ui.screen.home.wrapped.wholeDays
-import com.maxrave.simpmusic.ui.screen.home.wrapped.wholeMinutes
-import com.maxrave.simpmusic.viewModel.WrappedYear
+import com.axo.etune.ui.screen.home.wrapped.WrappedTokens
+import com.axo.etune.ui.screen.home.wrapped.formatCount
+import com.axo.etune.ui.screen.home.wrapped.wholeDays
+import com.axo.etune.ui.screen.home.wrapped.wholeMinutes
+import com.axo.etune.viewModel.WrappedYear
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.wrapped_minutes_caption
-import simpmusic.composeapp.generated.resources.wrapped_minutes_title
-import simpmusic.composeapp.generated.resources.wrapped_minutes_unit
-import simpmusic.composeapp.generated.resources.wrapped_minutes_whole_days
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.wrapped_minutes_caption
+import etune.composeapp.generated.resources.wrapped_minutes_title
+import etune.composeapp.generated.resources.wrapped_minutes_unit
+import etune.composeapp.generated.resources.wrapped_minutes_whole_days
 
 /**
  * Card 02 — one number, as big as the card will hold it.

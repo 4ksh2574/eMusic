@@ -17,6 +17,6 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ios
+package com.axo.etune.ios
 
-fun startIosPlaybackSmokeTest(url: String) = com.maxrave.simpmusic.startIosPlaybackSmokeTest(url)
+fun startIosPlaybackSmokeTest(url: String) = com.axo.etune.startIosPlaybackSmokeTest(url)

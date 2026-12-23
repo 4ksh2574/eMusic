@@ -18,7 +18,7 @@
  */
 
 @file:OptIn(kotlinx.cinterop.ExperimentalForeignApi::class)
-package com.maxrave.simpmusic.expect.ui
+package com.axo.etune.expect.ui
 
 import kotlinx.cinterop.useContents
 import androidx.compose.foundation.layout.*

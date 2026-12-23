@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.player.content.expressive
+package com.axo.etune.ui.screen.player.content.expressive
 
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween

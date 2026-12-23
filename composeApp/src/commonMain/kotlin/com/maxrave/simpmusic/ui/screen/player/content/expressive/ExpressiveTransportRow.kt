@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.player.content.expressive
+package com.axo.etune.ui.screen.player.content.expressive
 
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.core.animateDpAsState
@@ -49,15 +49,15 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.unit.dp
 import com.maxrave.domain.mediaservice.handler.ControlState
 import com.maxrave.domain.mediaservice.handler.RepeatState
-import com.maxrave.simpmusic.ui.icon.Pause
-import com.maxrave.simpmusic.ui.icon.PlayArrow
-import com.maxrave.simpmusic.ui.icon.Repeat
-import com.maxrave.simpmusic.ui.icon.RepeatOne
-import com.maxrave.simpmusic.ui.icon.Shuffle
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.icon.SkipNext
-import com.maxrave.simpmusic.ui.icon.SkipPrevious
-import com.maxrave.simpmusic.viewModel.UIEvent
+import com.axo.etune.ui.icon.Pause
+import com.axo.etune.ui.icon.PlayArrow
+import com.axo.etune.ui.icon.Repeat
+import com.axo.etune.ui.icon.RepeatOne
+import com.axo.etune.ui.icon.Shuffle
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.icon.SkipNext
+import com.axo.etune.ui.icon.SkipPrevious
+import com.axo.etune.viewModel.UIEvent
 
 // Base weights: prev 0.55 | play 1.2 | next 0.55. A pressed button grows ×1.15; because Row
 // normalizes weights, the other two shrink proportionally without any extra bookkeeping.
@@ -87,7 +87,7 @@ private val TOGGLE_SEPARATION = 8.dp
  *   way the Classic style does: icon at 0.4f alpha and a no-op click.
  *
  * Sends [UIEvent.PlayPause] / [UIEvent.Previous] / [UIEvent.Next] exactly like
- * [com.maxrave.simpmusic.ui.component.PlayerControlLayout].
+ * [com.axo.etune.ui.component.PlayerControlLayout].
  */
 @Composable
 fun ExpressiveTransportRow(

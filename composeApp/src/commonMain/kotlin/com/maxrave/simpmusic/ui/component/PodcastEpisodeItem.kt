@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.animation.animateContentSize
 import androidx.compose.foundation.MarqueeAnimationMode
@@ -50,15 +50,15 @@ import coil3.request.ImageRequest
 import coil3.request.crossfade
 import com.maxrave.domain.data.model.playback.TrackPosition
 import com.maxrave.domain.data.model.podcast.PodcastBrowse
-import com.maxrave.simpmusic.extension.titleMarquee
-import com.maxrave.simpmusic.ui.icon.MoreVert
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.screen.home.analytics.formatListeningTime
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.extension.titleMarquee
+import com.axo.etune.ui.icon.MoreVert
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.screen.home.analytics.formatListeningTime
+import com.axo.etune.ui.theme.typo
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.episode_time_left
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.episode_time_left
 
 @Composable
 fun PodcastEpisodeFullWidthItem(

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.tips
+package com.axo.etune.ui.tips
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.WindowInsets
@@ -37,11 +37,11 @@ import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.simpmusic.ui.theme.LocalIsDarkTheme
+import com.axo.etune.ui.theme.LocalIsDarkTheme
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.tip_got_it
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.tip_got_it
 
 /** The tooltip layer the composables under it belong to: 0 for a page, a pushed one for the player and each sheet. */
 val LocalTipLayer = compositionLocalOf { 0L }

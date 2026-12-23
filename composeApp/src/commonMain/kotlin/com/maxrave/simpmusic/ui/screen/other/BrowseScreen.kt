@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.other
+package com.axo.etune.ui.screen.other
 
 import com.maxrave.ktorext.getEngine
 import androidx.compose.animation.AnimatedContent
@@ -76,30 +76,30 @@ import com.maxrave.domain.data.model.browse.album.Track
 import com.maxrave.domain.data.model.home.Content
 import com.maxrave.domain.utils.toSongEntity
 import com.maxrave.domain.utils.toTrack
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.expect.ui.DesktopMiniPlayerClearance
-import com.maxrave.simpmusic.expect.ui.VerticalScrollBar
-import com.maxrave.simpmusic.extension.angledGradientBackground
-import com.maxrave.simpmusic.extension.artworkScrimBrush
-import com.maxrave.simpmusic.extension.barBlurStyle
-import com.maxrave.simpmusic.extension.rgbFactor
-import com.maxrave.simpmusic.extension.titleMarquee
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.component.AmbientGlowHeight
-import com.maxrave.simpmusic.ui.component.CenterLoadingBox
-import com.maxrave.simpmusic.ui.component.EndOfPage
-import com.maxrave.simpmusic.ui.component.HomeContentCard
-import com.maxrave.simpmusic.ui.component.MoodMomentAndGenreHomeItem
-import com.maxrave.simpmusic.ui.component.NowPlayingBottomSheet
-import com.maxrave.simpmusic.ui.component.RippleIconButton
-import com.maxrave.simpmusic.ui.component.homeCardAspectRatio
-import com.maxrave.simpmusic.ui.icon.ArrowBackIosNew
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.navigation.destination.home.MoodDestination
-import com.maxrave.simpmusic.ui.theme.desktopPanelDark
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.BrowseUIState
-import com.maxrave.simpmusic.viewModel.BrowseViewModel
+import com.axo.etune.Platform
+import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
+import com.axo.etune.expect.ui.VerticalScrollBar
+import com.axo.etune.extension.angledGradientBackground
+import com.axo.etune.extension.artworkScrimBrush
+import com.axo.etune.extension.barBlurStyle
+import com.axo.etune.extension.rgbFactor
+import com.axo.etune.extension.titleMarquee
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.component.AmbientGlowHeight
+import com.axo.etune.ui.component.CenterLoadingBox
+import com.axo.etune.ui.component.EndOfPage
+import com.axo.etune.ui.component.HomeContentCard
+import com.axo.etune.ui.component.MoodMomentAndGenreHomeItem
+import com.axo.etune.ui.component.NowPlayingBottomSheet
+import com.axo.etune.ui.component.RippleIconButton
+import com.axo.etune.ui.component.homeCardAspectRatio
+import com.axo.etune.ui.icon.ArrowBackIosNew
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.navigation.destination.home.MoodDestination
+import com.axo.etune.ui.theme.desktopPanelDark
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.BrowseUIState
+import com.axo.etune.viewModel.BrowseViewModel
 import dev.chrisbanes.haze.HazeInput
 import dev.chrisbanes.haze.blur.hazeBlur
 import dev.chrisbanes.haze.hazeSource

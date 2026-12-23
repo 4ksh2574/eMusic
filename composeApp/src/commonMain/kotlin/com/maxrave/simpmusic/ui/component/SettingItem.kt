@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -52,11 +52,11 @@ import androidx.compose.ui.text.intl.Locale
 import androidx.compose.ui.text.toUpperCase
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.extension.greyScale
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.theme.LocalIsDarkTheme
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.Platform
+import com.axo.etune.extension.greyScale
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.theme.LocalIsDarkTheme
+import com.axo.etune.ui.theme.typo
 import androidx.compose.material3.RadioButton
 
 @Composable

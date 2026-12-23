@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -48,19 +48,19 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
 import com.maxrave.domain.utils.Telemetry
-import com.maxrave.simpmusic.expect.openUrl
-import com.maxrave.simpmusic.expect.ui.PlatformBackdrop
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.icon.ArrowOutward
-import com.maxrave.simpmusic.ui.icon.Close
-import com.maxrave.simpmusic.ui.icon.MicOff
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.utils.LyricsPromo
-import com.maxrave.simpmusic.utils.VersionManager
-import com.maxrave.simpmusic.utils.lyricsPromo
-import com.maxrave.simpmusic.utils.osRequirementOf
-import com.maxrave.simpmusic.viewModel.SharedViewModel
+import com.axo.etune.expect.openUrl
+import com.axo.etune.expect.ui.PlatformBackdrop
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.icon.ArrowOutward
+import com.axo.etune.ui.icon.Close
+import com.axo.etune.ui.icon.MicOff
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.utils.LyricsPromo
+import com.axo.etune.utils.VersionManager
+import com.axo.etune.utils.lyricsPromo
+import com.axo.etune.utils.osRequirementOf
+import com.axo.etune.viewModel.SharedViewModel
 import kotlinx.coroutines.flow.first
 import org.koin.compose.koinInject
 

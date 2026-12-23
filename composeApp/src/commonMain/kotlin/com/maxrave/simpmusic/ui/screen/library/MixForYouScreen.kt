@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.library
+package com.axo.etune.ui.screen.library
 
 import com.maxrave.ktorext.getEngine
 import androidx.compose.animation.AnimatedContent
@@ -59,18 +59,18 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
 import com.kmpalette.loader.rememberNetworkLoader
 import com.kmpalette.rememberDominantColorState
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.extension.angledGradientBackground
-import com.maxrave.simpmusic.extension.artworkScrimBrush
-import com.maxrave.simpmusic.extension.barBlurStyle
-import com.maxrave.simpmusic.extension.copy
-import com.maxrave.simpmusic.extension.rgbFactor
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.component.AmbientGlowHeight
-import com.maxrave.simpmusic.ui.component.GridLibraryPlaylist
-import com.maxrave.simpmusic.ui.theme.desktopPanelDark
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.LibraryViewModel
+import com.axo.etune.Platform
+import com.axo.etune.extension.angledGradientBackground
+import com.axo.etune.extension.artworkScrimBrush
+import com.axo.etune.extension.barBlurStyle
+import com.axo.etune.extension.copy
+import com.axo.etune.extension.rgbFactor
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.component.AmbientGlowHeight
+import com.axo.etune.ui.component.GridLibraryPlaylist
+import com.axo.etune.ui.theme.desktopPanelDark
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.LibraryViewModel
 import dev.chrisbanes.haze.HazeInput
 import dev.chrisbanes.haze.blur.hazeBlur
 import dev.chrisbanes.haze.hazeSource
@@ -79,9 +79,9 @@ import io.ktor.client.HttpClient
 import io.ktor.http.Url
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.mix_for_you
-import simpmusic.composeapp.generated.resources.no_mixes_found
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.mix_for_you
+import etune.composeapp.generated.resources.no_mixes_found
 
 /**
  * The YouTube "Mix for you" playlists, promoted out of the Library chip row into a tab of its own.

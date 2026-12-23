@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.cast
+package com.axo.etune.cast
 
 import com.maxrave.data.player.GoogleCastRemoteRenderer
 import com.maxrave.data.player.IosCastDevice

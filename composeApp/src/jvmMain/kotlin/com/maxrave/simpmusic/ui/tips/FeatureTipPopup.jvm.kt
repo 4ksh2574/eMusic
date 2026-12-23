@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.tips
+package com.axo.etune.ui.tips
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.window.Popup

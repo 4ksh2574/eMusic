@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic
+package com.axo.etune
 
 import com.maxrave.domain.data.model.intent.GenericIntent
 import java.io.File
@@ -49,10 +49,10 @@ class WindowsProtocolAndDeepLinkTest {
     fun msixWindowsAppsPathSkipsRegistrationAndFlagsStaleHkcuForCleanup() {
         val msixPaths =
             listOf(
-                """C:\Program Files\WindowsApps\com.maxrave.simpmusic_2.6.0.0_x64__abc123\SimpMusic.exe""",
-                """C:\Program Files\WindowsApps\com.maxrave.simpmusic_2.6.0.0_x64__abc123\simpmusic.exe""",
-                "C:/Program Files/WindowsApps/com.maxrave.simpmusic_2.6.0.0_x64__abc123/SimpMusic.exe",
-                "\"C:/Program Files/WindowsApps/com.maxrave.simpmusic_2.6.0.0_x64__abc123/simpmusic.exe\"",
+                """C:\Program Files\WindowsApps\com.axo.etune_2.6.0.0_x64__abc123\SimpMusic.exe""",
+                """C:\Program Files\WindowsApps\com.axo.etune_2.6.0.0_x64__abc123\simpmusic.exe""",
+                "C:/Program Files/WindowsApps/com.axo.etune_2.6.0.0_x64__abc123/SimpMusic.exe",
+                "\"C:/Program Files/WindowsApps/com.axo.etune_2.6.0.0_x64__abc123/simpmusic.exe\"",
             )
 
         msixPaths.forEach { path ->

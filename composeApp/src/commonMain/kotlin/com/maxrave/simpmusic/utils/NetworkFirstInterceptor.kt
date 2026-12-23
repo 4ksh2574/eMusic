@@ -17,10 +17,10 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.utils
+package com.axo.etune.utils
 
-import com.maxrave.simpmusic.extension.currentTimeMillisNow
-import com.maxrave.simpmusic.extension.randomUuidString
+import com.axo.etune.extension.currentTimeMillisNow
+import com.axo.etune.extension.randomUuidString
 import coil3.ImageLoader
 import coil3.annotation.InternalCoilApi
 import coil3.disk.DiskCache

@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component.selection
+package com.axo.etune.ui.component.selection
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -41,28 +41,28 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.unit.dp
-import com.maxrave.simpmusic.ui.component.ActionButton
-import com.maxrave.simpmusic.ui.component.EndOfModalBottomSheet
-import com.maxrave.simpmusic.ui.component.SheetSurface
-import com.maxrave.simpmusic.ui.component.addToQueueLabel
-import com.maxrave.simpmusic.ui.component.rememberAddToQueueBlock
-import com.maxrave.simpmusic.ui.component.rememberSurfaceDarkColors
-import com.maxrave.simpmusic.ui.icon.Download
-import com.maxrave.simpmusic.ui.icon.Favorite
-import com.maxrave.simpmusic.ui.icon.PlaylistAdd
-import com.maxrave.simpmusic.ui.icon.QueueMusic
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.icon.SkipNext
-import com.maxrave.simpmusic.ui.theme.SheetTheme
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.ui.component.ActionButton
+import com.axo.etune.ui.component.EndOfModalBottomSheet
+import com.axo.etune.ui.component.SheetSurface
+import com.axo.etune.ui.component.addToQueueLabel
+import com.axo.etune.ui.component.rememberAddToQueueBlock
+import com.axo.etune.ui.component.rememberSurfaceDarkColors
+import com.axo.etune.ui.icon.Download
+import com.axo.etune.ui.icon.Favorite
+import com.axo.etune.ui.icon.PlaylistAdd
+import com.axo.etune.ui.icon.QueueMusic
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.icon.SkipNext
+import com.axo.etune.ui.theme.SheetTheme
+import com.axo.etune.ui.theme.typo
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.add_to_a_playlist
-import simpmusic.composeapp.generated.resources.download
-import simpmusic.composeapp.generated.resources.favorite
-import simpmusic.composeapp.generated.resources.n_songs_selected
-import simpmusic.composeapp.generated.resources.play_next
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.add_to_a_playlist
+import etune.composeapp.generated.resources.download
+import etune.composeapp.generated.resources.favorite
+import etune.composeapp.generated.resources.n_songs_selected
+import etune.composeapp.generated.resources.play_next
 
 /**
  * One row in [SelectedSongsBottomSheet] that only some screens have — "remove from playlist"

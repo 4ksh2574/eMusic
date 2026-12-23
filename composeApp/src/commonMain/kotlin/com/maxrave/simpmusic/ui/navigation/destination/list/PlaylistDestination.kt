@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.navigation.destination.list
+package com.axo.etune.ui.navigation.destination.list
 
 import kotlinx.serialization.Serializable
 

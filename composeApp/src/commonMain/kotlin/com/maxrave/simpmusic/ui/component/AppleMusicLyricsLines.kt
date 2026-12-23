@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.animateFloatAsState
@@ -40,10 +40,10 @@ import androidx.compose.ui.graphics.Shadow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.ui.theme.scaledSp
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.Platform
+import com.axo.etune.getPlatform
+import com.axo.etune.ui.theme.scaledSp
+import com.axo.etune.ui.theme.typo
 import kotlin.math.abs
 
 /**

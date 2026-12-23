@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic
+package com.axo.etune
 
 import com.maxrave.data.player.IosStreamRelay
 import com.maxrave.data.player.handleBackgroundDownloadEvents
@@ -25,7 +25,7 @@ import com.maxrave.domain.data.player.AppOnScreen
 import com.maxrave.domain.utils.Telemetry
 import com.maxrave.domain.utils.TelemetrySink
 import com.maxrave.data.io.migrateIosStorage
-import com.maxrave.simpmusic.background.IosBackgroundWork
+import com.axo.etune.background.IosBackgroundWork
 import org.koin.mp.KoinPlatform
 import platform.WebKit.WKNavigationDelegateProtocol
 import kotlin.experimental.ExperimentalObjCName
@@ -67,12 +67,12 @@ fun iosHandleBackgroundSessionEvents(
 ) = handleBackgroundDownloadEvents(identifier, completion)
 
 /** From the app delegate once GoogleCast's context exists. */
-fun iosSetCastBridge(bridge: com.maxrave.simpmusic.cast.CastBridge) = com.maxrave.simpmusic.cast.installCastBridge(bridge)
+fun iosSetCastBridge(bridge: com.axo.etune.cast.CastBridge) = com.axo.etune.cast.installCastBridge(bridge)
 
 /**
  * Usage statistics, implemented in Swift (SimpMusicApp.swift): Sentry's metrics API is Swift-only, with no
  * Objective-C side Kotlin/Native could call. What is sent and when stays in common code (Telemetry).
- * Exported through :iosFramework under this exact name, as [com.maxrave.simpmusic.cast.CastBridge] is.
+ * Exported through :iosFramework under this exact name, as [com.axo.etune.cast.CastBridge] is.
  */
 @OptIn(ExperimentalObjCName::class)
 @ObjCName("MetricsBridge", exact = true)

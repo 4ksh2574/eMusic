@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.viewModel
+package com.axo.etune.viewModel
 
 import androidx.lifecycle.viewModelScope
 import com.maxrave.common.Config
@@ -36,9 +36,9 @@ import com.maxrave.domain.repository.SongRepository
 import com.maxrave.domain.utils.REPLAY_MIX_PLAYLIST_ID
 import com.maxrave.domain.utils.toArrayListTrack
 import com.maxrave.domain.utils.toTrack
-import com.maxrave.simpmusic.ui.screen.home.analytics.monthFullNameResource
-import com.maxrave.simpmusic.ui.screen.library.LibraryDynamicPlaylistType
-import com.maxrave.simpmusic.viewModel.base.BaseViewModel
+import com.axo.etune.ui.screen.home.analytics.monthFullNameResource
+import com.axo.etune.ui.screen.library.LibraryDynamicPlaylistType
+import com.axo.etune.viewModel.base.BaseViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO
 import kotlinx.coroutines.Job
@@ -58,11 +58,11 @@ import kotlinx.datetime.atTime
 import kotlinx.datetime.minus
 import kotlinx.datetime.plus
 import org.koin.core.component.inject
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.playlist
-import simpmusic.composeapp.generated.resources.removed_download
-import simpmusic.composeapp.generated.resources.wrapped_recap_month
-import simpmusic.composeapp.generated.resources.wrapped_recap_month_year
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.playlist
+import etune.composeapp.generated.resources.removed_download
+import etune.composeapp.generated.resources.wrapped_recap_month
+import etune.composeapp.generated.resources.wrapped_recap_month_year
 import com.maxrave.domain.data.entities.PendingDownloadEntity
 import kotlinx.coroutines.flow.combine
 

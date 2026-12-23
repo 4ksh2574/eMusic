@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.widget
+package com.axo.etune.ui.widget
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -73,10 +73,10 @@ import com.maxrave.common.Config
 import com.maxrave.domain.repository.AnalyticsRepository
 import com.maxrave.domain.repository.ArtistRepository
 import com.maxrave.domain.repository.SongRepository
-import com.maxrave.simpmusic.MainActivity
-import com.maxrave.simpmusic.R
-import com.maxrave.simpmusic.extension.getColorFromPalette
-import com.maxrave.simpmusic.viewModel.SharedViewModel
+import com.axo.etune.MainActivity
+import com.axo.etune.R
+import com.axo.etune.extension.getColorFromPalette
+import com.axo.etune.viewModel.SharedViewModel
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.distinctUntilChanged

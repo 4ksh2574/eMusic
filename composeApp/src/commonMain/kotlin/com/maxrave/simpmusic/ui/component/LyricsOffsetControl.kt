@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.background
@@ -42,16 +42,16 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.maxrave.simpmusic.expect.ui.PlatformBackdrop
-import com.maxrave.simpmusic.ui.icon.Add
-import com.maxrave.simpmusic.ui.icon.Remove
-import com.maxrave.simpmusic.ui.icon.RestartAlt
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.NowPlayingScreenData
+import com.axo.etune.expect.ui.PlatformBackdrop
+import com.axo.etune.ui.icon.Add
+import com.axo.etune.ui.icon.Remove
+import com.axo.etune.ui.icon.RestartAlt
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.NowPlayingScreenData
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.lyrics_offset_value
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.lyrics_offset_value
 
 // One tap moves the lyrics by this much: fine enough for Bluetooth latency, which is what the
 // offset exists for. A sheet that is seconds off is still quicker to type in Settings.

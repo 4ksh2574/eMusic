@@ -45,7 +45,7 @@ kotlin {
         freeCompilerArgs.add("-Xexpect-actual-classes")
     }
     android {
-        namespace = "com.maxrave.simpmusic.composeapp"
+        namespace = "com.axo.etune.composeapp"
         compileSdk {
             version = release(37) { minorApiLevel = 2 }
         }
@@ -851,7 +851,7 @@ val mpvSetupAll by tasks.registering {
 }
 
 buildkonfig {
-    packageName = "com.maxrave.simpmusic"
+    packageName = "com.axo.etune"
     exposeObjectWithName = "BuildKonfig"
     defaultConfigs {
         val versionName =

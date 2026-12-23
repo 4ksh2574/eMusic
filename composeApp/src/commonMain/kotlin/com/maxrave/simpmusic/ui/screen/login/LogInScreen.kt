@@ -17,11 +17,11 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.login
+package com.axo.etune.ui.screen.login
 
-import com.maxrave.simpmusic.ui.component.OfflineOnlyGate
-import com.maxrave.simpmusic.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
-import com.maxrave.simpmusic.ui.screen.library.LibraryDynamicPlaylistType
+import com.axo.etune.ui.component.OfflineOnlyGate
+import com.axo.etune.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
+import com.axo.etune.ui.screen.library.LibraryDynamicPlaylistType
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Arrangement
@@ -68,30 +68,30 @@ import com.maxrave.domain.repository.BrowserLoginTarget
 import com.maxrave.domain.repository.BrowserProfile
 import com.maxrave.domain.repository.BrowserProfileStatus
 import com.maxrave.logger.Logger
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.expect.ui.DesktopMiniPlayerClearance
-import com.maxrave.simpmusic.expect.ui.VerticalScrollBar
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.expect.openUrl
-import com.maxrave.simpmusic.expect.ui.PlatformWebView
-import com.maxrave.simpmusic.expect.ui.createWebViewCookieManager
-import com.maxrave.simpmusic.expect.ui.rememberWebViewState
-import com.maxrave.simpmusic.extension.ultraThinBarStyle
-import com.maxrave.simpmusic.ui.component.DevLogInBottomSheet
-import com.maxrave.simpmusic.ui.component.DevLogInType
-import com.maxrave.simpmusic.ui.component.EndOfPage
-import com.maxrave.simpmusic.ui.component.RippleIconButton
-import com.maxrave.simpmusic.ui.component.SettingGroup
-import com.maxrave.simpmusic.ui.component.SettingItem
-import com.maxrave.simpmusic.ui.icon.ArrowBackIosNew
-import com.maxrave.simpmusic.ui.icon.LogoDev
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.LogInViewModel
-import com.maxrave.simpmusic.viewModel.SettingsViewModel
-import com.maxrave.simpmusic.viewModel.BrowserLoginViewModel
-import com.maxrave.simpmusic.viewModel.BrowserLoginUiState
-import com.maxrave.simpmusic.viewModel.requiresFileAccess
+import com.axo.etune.Platform
+import com.axo.etune.expect.ui.DesktopMiniPlayerClearance
+import com.axo.etune.expect.ui.VerticalScrollBar
+import com.axo.etune.getPlatform
+import com.axo.etune.expect.openUrl
+import com.axo.etune.expect.ui.PlatformWebView
+import com.axo.etune.expect.ui.createWebViewCookieManager
+import com.axo.etune.expect.ui.rememberWebViewState
+import com.axo.etune.extension.ultraThinBarStyle
+import com.axo.etune.ui.component.DevLogInBottomSheet
+import com.axo.etune.ui.component.DevLogInType
+import com.axo.etune.ui.component.EndOfPage
+import com.axo.etune.ui.component.RippleIconButton
+import com.axo.etune.ui.component.SettingGroup
+import com.axo.etune.ui.component.SettingItem
+import com.axo.etune.ui.icon.ArrowBackIosNew
+import com.axo.etune.ui.icon.LogoDev
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.LogInViewModel
+import com.axo.etune.viewModel.SettingsViewModel
+import com.axo.etune.viewModel.BrowserLoginViewModel
+import com.axo.etune.viewModel.BrowserLoginUiState
+import com.axo.etune.viewModel.requiresFileAccess
 import dev.chrisbanes.haze.HazeInput
 import dev.chrisbanes.haze.blur.hazeBlur
 import dev.chrisbanes.haze.hazeSource
@@ -100,26 +100,26 @@ import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.getString
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.browser_login_busy
-import simpmusic.composeapp.generated.resources.browser_login_description
-import simpmusic.composeapp.generated.resources.browser_login_found
-import simpmusic.composeapp.generated.resources.browser_login_full_disk_access
-import simpmusic.composeapp.generated.resources.browser_login_importing
-import simpmusic.composeapp.generated.resources.browser_login_key_unavailable
-import simpmusic.composeapp.generated.resources.browser_login_missing
-import simpmusic.composeapp.generated.resources.browser_login_permission
-import simpmusic.composeapp.generated.resources.browser_login_open_settings
-import simpmusic.composeapp.generated.resources.browser_login_refresh
-import simpmusic.composeapp.generated.resources.browser_login_rejected
-import simpmusic.composeapp.generated.resources.browser_login_unreadable
-import simpmusic.composeapp.generated.resources.browser_login_unsupported
-import simpmusic.composeapp.generated.resources.browser_login_youtube
-import simpmusic.composeapp.generated.resources.spotify
-import simpmusic.composeapp.generated.resources.loading
-import simpmusic.composeapp.generated.resources.log_in
-import simpmusic.composeapp.generated.resources.login_failed
-import simpmusic.composeapp.generated.resources.login_success
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.browser_login_busy
+import etune.composeapp.generated.resources.browser_login_description
+import etune.composeapp.generated.resources.browser_login_found
+import etune.composeapp.generated.resources.browser_login_full_disk_access
+import etune.composeapp.generated.resources.browser_login_importing
+import etune.composeapp.generated.resources.browser_login_key_unavailable
+import etune.composeapp.generated.resources.browser_login_missing
+import etune.composeapp.generated.resources.browser_login_permission
+import etune.composeapp.generated.resources.browser_login_open_settings
+import etune.composeapp.generated.resources.browser_login_refresh
+import etune.composeapp.generated.resources.browser_login_rejected
+import etune.composeapp.generated.resources.browser_login_unreadable
+import etune.composeapp.generated.resources.browser_login_unsupported
+import etune.composeapp.generated.resources.browser_login_youtube
+import etune.composeapp.generated.resources.spotify
+import etune.composeapp.generated.resources.loading
+import etune.composeapp.generated.resources.log_in
+import etune.composeapp.generated.resources.login_failed
+import etune.composeapp.generated.resources.login_success
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -187,8 +187,8 @@ fun LoginScreen(
                 "LogInScreen",
                 "WebViewState: ${
                     when (it) {
-                        is com.maxrave.simpmusic.expect.ui.WebViewState.Finished -> "Finished"
-                        is com.maxrave.simpmusic.expect.ui.WebViewState.Loading -> "Loading ${it.progress}%"
+                        is com.axo.etune.expect.ui.WebViewState.Finished -> "Finished"
+                        is com.axo.etune.expect.ui.WebViewState.Loading -> "Loading ${it.progress}%"
                     }
                 }",
             )

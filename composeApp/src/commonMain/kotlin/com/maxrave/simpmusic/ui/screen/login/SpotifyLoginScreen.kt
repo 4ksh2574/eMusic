@@ -17,11 +17,11 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.login
+package com.axo.etune.ui.screen.login
 
-import com.maxrave.simpmusic.ui.component.OfflineOnlyGate
-import com.maxrave.simpmusic.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
-import com.maxrave.simpmusic.ui.screen.library.LibraryDynamicPlaylistType
+import com.axo.etune.ui.component.OfflineOnlyGate
+import com.axo.etune.ui.navigation.destination.library.LibraryDynamicPlaylistDestination
+import com.axo.etune.ui.screen.library.LibraryDynamicPlaylistType
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.Column
@@ -55,26 +55,26 @@ import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.navigation.NavController
 import com.maxrave.common.Config
 import com.maxrave.domain.repository.BrowserLoginTarget
-import com.maxrave.simpmusic.Platform
-import com.maxrave.simpmusic.getPlatform
-import com.maxrave.simpmusic.expect.openUrl
-import com.maxrave.simpmusic.expect.ui.PlatformWebView
-import com.maxrave.simpmusic.expect.ui.createWebViewCookieManager
-import com.maxrave.simpmusic.expect.ui.rememberWebViewState
-import com.maxrave.simpmusic.extension.getStringBlocking
-import com.maxrave.simpmusic.extension.ultraThinBarStyle
-import com.maxrave.simpmusic.ui.component.DevCookieLogInBottomSheet
-import com.maxrave.simpmusic.ui.component.DevLogInBottomSheet
-import com.maxrave.simpmusic.ui.component.DevLogInType
-import com.maxrave.simpmusic.ui.component.RippleIconButton
-import com.maxrave.simpmusic.ui.icon.ArrowBackIosNew
-import com.maxrave.simpmusic.ui.icon.Cookie
-import com.maxrave.simpmusic.ui.icon.LogoDev
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.viewModel.LogInViewModel
-import com.maxrave.simpmusic.viewModel.SettingsViewModel
-import com.maxrave.simpmusic.viewModel.BrowserLoginViewModel
+import com.axo.etune.Platform
+import com.axo.etune.getPlatform
+import com.axo.etune.expect.openUrl
+import com.axo.etune.expect.ui.PlatformWebView
+import com.axo.etune.expect.ui.createWebViewCookieManager
+import com.axo.etune.expect.ui.rememberWebViewState
+import com.axo.etune.extension.getStringBlocking
+import com.axo.etune.extension.ultraThinBarStyle
+import com.axo.etune.ui.component.DevCookieLogInBottomSheet
+import com.axo.etune.ui.component.DevLogInBottomSheet
+import com.axo.etune.ui.component.DevLogInType
+import com.axo.etune.ui.component.RippleIconButton
+import com.axo.etune.ui.icon.ArrowBackIosNew
+import com.axo.etune.ui.icon.Cookie
+import com.axo.etune.ui.icon.LogoDev
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.viewModel.LogInViewModel
+import com.axo.etune.viewModel.SettingsViewModel
+import com.axo.etune.viewModel.BrowserLoginViewModel
 import dev.chrisbanes.haze.HazeInput
 import dev.chrisbanes.haze.blur.hazeBlur
 import dev.chrisbanes.haze.hazeSource
@@ -82,9 +82,9 @@ import dev.chrisbanes.haze.rememberHazeState
 import org.jetbrains.compose.resources.getString
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.log_in_to_spotify
-import simpmusic.composeapp.generated.resources.login_success
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.log_in_to_spotify
+import etune.composeapp.generated.resources.login_success
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

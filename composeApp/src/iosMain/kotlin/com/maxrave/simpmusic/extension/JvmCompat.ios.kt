@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.extension
+package com.axo.etune.extension
 
 import com.maxrave.data.io.fileSystem
 import okio.Path.Companion.toPath

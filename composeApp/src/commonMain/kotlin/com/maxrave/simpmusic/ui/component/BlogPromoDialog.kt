@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -28,15 +28,15 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.window.DialogProperties
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.ui.theme.typo
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.blog_promo_message
-import simpmusic.composeapp.generated.resources.blog_promo_title
-import simpmusic.composeapp.generated.resources.later
-import simpmusic.composeapp.generated.resources.mono
-import simpmusic.composeapp.generated.resources.visit_blog
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.blog_promo_message
+import etune.composeapp.generated.resources.blog_promo_title
+import etune.composeapp.generated.resources.later
+import etune.composeapp.generated.resources.mono
+import etune.composeapp.generated.resources.visit_blog
 
 @Composable
 @ExperimentalMaterial3Api

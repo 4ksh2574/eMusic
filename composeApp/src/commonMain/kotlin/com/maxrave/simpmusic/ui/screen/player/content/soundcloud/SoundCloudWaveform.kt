@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.screen.player.content.soundcloud
+package com.axo.etune.ui.screen.player.content.soundcloud
 
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.LinearEasing
@@ -62,8 +62,8 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import com.maxrave.domain.mediaservice.player.WAVEFORM_BARS_PER_SECOND
-import com.maxrave.simpmusic.extension.formatDuration
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.extension.formatDuration
+import com.axo.etune.ui.theme.typo
 import kotlinx.coroutines.launch
 import kotlin.math.abs
 import kotlin.math.ceil

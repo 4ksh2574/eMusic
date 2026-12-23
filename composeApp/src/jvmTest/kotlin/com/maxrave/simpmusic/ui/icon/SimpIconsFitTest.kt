@@ -1,4 +1,4 @@
-package com.maxrave.simpmusic.ui.icon
+package com.axo.etune.ui.icon
 
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.VectorGroup
@@ -67,7 +67,7 @@ class SimpIconsFitTest {
     /** `val SimpIcons.X` compiles to a static getX(SimpIcons) on the file class XKt. */
     private fun icon(name: String): ImageVector =
         Class
-            .forName("com.maxrave.simpmusic.ui.icon.${name}Kt")
+            .forName("com.axo.etune.ui.icon.${name}Kt")
             .getMethod("get$name", SimpIcons::class.java)
             .invoke(null, SimpIcons) as ImageVector
 

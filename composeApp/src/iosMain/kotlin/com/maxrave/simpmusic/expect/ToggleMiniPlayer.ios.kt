@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.expect
+package com.axo.etune.expect
 
 // No-op on iOS - mini player is desktop only
 actual fun toggleMiniPlayer() {

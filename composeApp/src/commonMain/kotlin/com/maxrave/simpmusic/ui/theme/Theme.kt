@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.theme
+package com.axo.etune.ui.theme
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -39,8 +39,8 @@ import androidx.compose.ui.unit.dp
 import com.materialkolor.PaletteStyle
 import com.materialkolor.rememberDynamicColorScheme
 import com.maxrave.domain.manager.DataStoreManager
-import com.maxrave.simpmusic.expect.ui.SystemBarAppearanceEffect
-import com.maxrave.simpmusic.expect.ui.platformDynamicColorScheme
+import com.axo.etune.expect.ui.SystemBarAppearanceEffect
+import com.axo.etune.expect.ui.platformDynamicColorScheme
 
 /**
  * Semantic colors that sit outside the Material 3 ColorScheme.
@@ -91,7 +91,7 @@ val LocalIsDarkTheme = staticCompositionLocalOf { true }
 val LocalLiquidGlassEnabled = staticCompositionLocalOf { true }
 
 /**
- * Whether long text may scroll ([com.maxrave.simpmusic.extension.titleMarquee]). Provided by
+ * Whether long text may scroll ([com.axo.etune.extension.titleMarquee]). Provided by
  * [AppTheme] from the "Scroll long text" setting, and by the Desktop mini player window, which sits
  * outside it; true elsewhere, which is today's behaviour.
  */
@@ -320,7 +320,7 @@ fun ForceDarkContent(content: @Composable () -> Unit) {
  * Dialogs opened from a sheet take it too. Outside a forced-dark screen, and nested in another
  * [SheetTheme], it changes nothing.
  *
- * [com.maxrave.simpmusic.ui.component.SheetSurface] applies it to its content. A sheet that reads the
+ * [com.axo.etune.ui.component.SheetSurface] applies it to its content. A sheet that reads the
  * theme outside that content (a colour taken before the sheet opens, a full-screen sheet without a
  * SheetSurface, a dialog declared beside the sheet) wraps that part itself.
  */

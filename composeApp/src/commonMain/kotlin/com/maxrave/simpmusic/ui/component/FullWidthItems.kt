@@ -17,9 +17,9 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component
+package com.axo.etune.ui.component
 
-import com.maxrave.simpmusic.ui.component.share.ShareCardItem
+import com.axo.etune.ui.component.share.ShareCardItem
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.animateContentSize
@@ -97,33 +97,33 @@ import com.maxrave.domain.repository.SongRepository
 import com.maxrave.domain.utils.connectArtists
 import com.maxrave.domain.utils.isLive
 import com.maxrave.domain.utils.toListName
-import com.maxrave.simpmusic.extension.titleMarquee
-import com.maxrave.simpmusic.ui.icon.Add
-import com.maxrave.simpmusic.ui.icon.Check
-import com.maxrave.simpmusic.ui.icon.DownloadForOffline
-import com.maxrave.simpmusic.ui.icon.DragHandle
-import com.maxrave.simpmusic.ui.icon.MoreVert
-import com.maxrave.simpmusic.ui.icon.PushPin
-import com.maxrave.simpmusic.ui.icon.QueueMusic
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.ui.icon.SkipNext
-import com.maxrave.simpmusic.ui.theme.ArtworkShape
-import com.maxrave.simpmusic.ui.theme.LocalForceDarkText
-import com.maxrave.simpmusic.ui.theme.seed
-import com.maxrave.simpmusic.ui.theme.typo
+import com.axo.etune.extension.titleMarquee
+import com.axo.etune.ui.icon.Add
+import com.axo.etune.ui.icon.Check
+import com.axo.etune.ui.icon.DownloadForOffline
+import com.axo.etune.ui.icon.DragHandle
+import com.axo.etune.ui.icon.MoreVert
+import com.axo.etune.ui.icon.PushPin
+import com.axo.etune.ui.icon.QueueMusic
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.ui.icon.SkipNext
+import com.axo.etune.ui.theme.ArtworkShape
+import com.axo.etune.ui.theme.LocalForceDarkText
+import com.axo.etune.ui.theme.seed
+import com.axo.etune.ui.theme.typo
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.add_to_queue
-import simpmusic.composeapp.generated.resources.album
-import simpmusic.composeapp.generated.resources.artists
-import simpmusic.composeapp.generated.resources.play_next
-import simpmusic.composeapp.generated.resources.playlist
-import simpmusic.composeapp.generated.resources.podcasts
-import simpmusic.composeapp.generated.resources.radio
-import simpmusic.composeapp.generated.resources.you
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.add_to_queue
+import etune.composeapp.generated.resources.album
+import etune.composeapp.generated.resources.artists
+import etune.composeapp.generated.resources.play_next
+import etune.composeapp.generated.resources.playlist
+import etune.composeapp.generated.resources.podcasts
+import etune.composeapp.generated.resources.radio
+import etune.composeapp.generated.resources.you
 import kotlin.math.roundToInt
 
 /**
@@ -131,7 +131,7 @@ import kotlin.math.roundToInt
  *
  * Multi-selection is opt-in per screen: pass [onLongClick] to let a long press start it, then
  * drive [selectionMode] and [isSelected] from the screen's
- * [com.maxrave.simpmusic.ui.component.selection.SongSelectionState].
+ * [com.axo.etune.ui.component.selection.SongSelectionState].
  */
 @OptIn(ExperimentalFoundationApi::class)
 @Composable

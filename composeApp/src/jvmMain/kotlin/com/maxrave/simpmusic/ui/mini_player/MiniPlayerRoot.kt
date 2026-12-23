@@ -17,7 +17,7 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.mini_player
+package com.axo.etune.ui.mini_player
 
 import androidx.compose.foundation.gestures.detectDragGestures
 import androidx.compose.foundation.layout.Box
@@ -47,10 +47,10 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.WindowState
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.maxrave.simpmusic.ui.component.MacWindowDrag
-import com.maxrave.simpmusic.ui.icon.Close
-import com.maxrave.simpmusic.ui.icon.SimpIcons
-import com.maxrave.simpmusic.viewModel.SharedViewModel
+import com.axo.etune.ui.component.MacWindowDrag
+import com.axo.etune.ui.icon.Close
+import com.axo.etune.ui.icon.SimpIcons
+import com.axo.etune.viewModel.SharedViewModel
 import java.awt.Cursor
 import java.awt.MouseInfo
 import java.awt.Window

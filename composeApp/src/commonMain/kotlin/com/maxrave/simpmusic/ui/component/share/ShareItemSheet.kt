@@ -17,14 +17,14 @@
  * hosting service or app store.
  */
 
-package com.maxrave.simpmusic.ui.component.share
+package com.axo.etune.ui.component.share
 
-import com.maxrave.simpmusic.expect.ui.toImageBitmap
-import com.maxrave.simpmusic.expect.ui.toReadableBitmap
+import com.axo.etune.expect.ui.toImageBitmap
+import com.axo.etune.expect.ui.toReadableBitmap
 import androidx.compose.ui.graphics.ImageBitmap
 import kotlin.coroutines.cancellation.CancellationException
-import com.maxrave.simpmusic.ui.theme.typo
-import com.maxrave.simpmusic.ui.component.painterPlaylistThumbnail
+import com.axo.etune.ui.theme.typo
+import com.axo.etune.ui.component.painterPlaylistThumbnail
 import com.maxrave.logger.Logger
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
@@ -55,15 +55,15 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.kmpalette.rememberDominantColorState
-import com.maxrave.simpmusic.ui.component.ShareImageSheet
-import com.maxrave.simpmusic.ui.component.lyrics.ShareCardSignature
-import com.maxrave.simpmusic.ui.component.lyrics.ShareLyricsCardMaxWidth
-import com.maxrave.simpmusic.ui.component.lyrics.ShareLyricsPalette
-import com.maxrave.simpmusic.ui.component.lyrics.shareCardContentColor
-import com.maxrave.simpmusic.ui.theme.ArtworkShape
+import com.axo.etune.ui.component.ShareImageSheet
+import com.axo.etune.ui.component.lyrics.ShareCardSignature
+import com.axo.etune.ui.component.lyrics.ShareLyricsCardMaxWidth
+import com.axo.etune.ui.component.lyrics.ShareLyricsPalette
+import com.axo.etune.ui.component.lyrics.shareCardContentColor
+import com.axo.etune.ui.theme.ArtworkShape
 import org.jetbrains.compose.resources.stringResource
-import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.share_as_image
+import etune.composeapp.generated.resources.Res
+import etune.composeapp.generated.resources.share_as_image
 
 /**
  * What a share card shows: a song, an album, a playlist or an artist. [circle] draws the picture
