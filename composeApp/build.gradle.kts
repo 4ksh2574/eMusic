@@ -35,6 +35,7 @@ plugins {
 // Force it to `always` so `Res` is generated for this app module.
 compose.resources {
     generateResClass = always
+    packageOfResClass = "com.axo.emusic.composeapp.generated.resources"
 }
 
 kotlin {
