@@ -34,6 +34,7 @@ jobs:
         run: |
           rsync -a --delete \
             --exclude='.git' \
+            --exclude='.github/workflows/' \
             --exclude='.github/workflows/import-simpmusic.yml' \
             /tmp/simpmusic/ ./
           rm -f .gitmodules
