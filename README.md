@@ -1,10 +1,10 @@
-# eTune
+# eMusic
 
-eTune is an open-source music application.
+eMusic is an open-source music application.
 
 This repository contains the full application source imported from the
 SimpMusic dev codebase and its initialized source submodule. The code
-is being maintained and adapted as eTune.
+is being maintained and adapted as eMusic.
 
 **Required upstream attribution:** Based on SimpMusic by maxrave-dev.
 
