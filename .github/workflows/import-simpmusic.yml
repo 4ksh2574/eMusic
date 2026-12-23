@@ -50,7 +50,11 @@ jobs:
               value = value.replace("eTune", "eMusic").replace("etune", "emusic")
               value = value.replace("com.maxrave.simpmusic", "com.axo.emusic")
               value = value.replace("simpmusic.composeapp.generated.resources",
-                                    "emusic.composeapp.generated.resources")
+                                    "com.axo.emusic.composeapp.generated.resources")
+              value = value.replace("etune.composeapp.generated.resources",
+                                    "com.axo.emusic.composeapp.generated.resources")
+              value = value.replace("emusic.composeapp.generated.resources",
+                                    "com.axo.emusic.composeapp.generated.resources")
 
               if path.as_posix() == "settings.gradle.kts":
                   value = value.replace('rootProject.name = "eMusic"',
