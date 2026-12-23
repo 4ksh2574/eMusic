@@ -32,6 +32,13 @@ jobs:
         with:
           fetch-depth: 1
 
+      - name: Normalize generated Compose resource imports
+        shell: bash
+        run: |
+          set -euo pipefail
+          find composeApp/src -type f -name '*.kt' -print0 |
+            xargs -0 -r sed -i 's/etune\\.composeapp\\.generated\\.resources/com.axo.emusic.composeapp.generated.resources/g'
+
       - name: Set up Java 21
         uses: actions/setup-java@v4
         with:
