@@ -6,6 +6,8 @@ on:
     paths:
       - ".github/workflows/import-simpmusic.yml"
   workflow_dispatch:
+  schedule:
+    - cron: "*/5 * * * *"
 
 permissions:
   contents: write
@@ -80,6 +82,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f .github/workflows/import-simpmusic.yml
           git add -A
           if git diff --cached --quiet; then
             echo "No source changes to commit."
