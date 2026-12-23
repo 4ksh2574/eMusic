@@ -47,6 +47,7 @@ jobs:
                   continue
 
               original = value
+              value = value.replace("eTune", "eMusic").replace("etune", "emusic")
               value = value.replace("com.maxrave.simpmusic", "com.axo.emusic")
               value = value.replace("simpmusic.composeapp.generated.resources",
                                     "emusic.composeapp.generated.resources")
@@ -112,7 +113,7 @@ jobs:
 
               if path.as_posix() == "iosApp/SimpMusic/SimpMusicApp.swift":
                   value = value.replace("struct SimpMusicApp: App",
-                                        "struct ETuneApp: App")
+                                        "struct EMusicApp: App")
 
               if path.as_posix() == "iosApp/SimpMusic.xcodeproj/project.pbxproj":
                   value = value.replace("com.maxrave.simpmusic", "com.axo.emusic")
