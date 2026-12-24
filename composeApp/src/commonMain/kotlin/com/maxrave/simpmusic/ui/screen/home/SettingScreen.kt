@@ -240,8 +240,6 @@ import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
 import com.axo.emusic.composeapp.generated.resources.Res
 import com.axo.emusic.composeapp.generated.resources.help_and_feedback
-import com.axo.emusic.composeapp.generated.resources.help_discord
-import com.axo.emusic.composeapp.generated.resources.help_discord_description
 import com.axo.emusic.composeapp.generated.resources.help_reddit
 import com.axo.emusic.composeapp.generated.resources.help_reddit_description
 import com.axo.emusic.composeapp.generated.resources.help_report_bug
@@ -952,11 +950,6 @@ fun SettingScreen(
                     )
                     // First of all, so a user with a problem finds where to ask before anything else.
                     SettingGroup(title = stringResource(Res.string.help_and_feedback)) {
-                        SettingItem(
-                            title = stringResource(Res.string.help_discord),
-                            subtitle = stringResource(Res.string.help_discord_description),
-                            onClick = { uriHandler.openUri(HelpLinks.DISCORD) },
-                        )
                         SettingItem(
                             title = stringResource(Res.string.help_report_bug),
                             subtitle = stringResource(Res.string.help_report_bug_description),
