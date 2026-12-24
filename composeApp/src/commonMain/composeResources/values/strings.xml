@@ -156,9 +156,9 @@
     <string name="buy_me_a_coffee">Buy me a coffee</string>
     <string name="developer_blog">Developer Blog</string>
     <string name="developer_blog_tagline">Read dev notes, tutorials &amp; behind-the-scenes</string>
-    <string name="blog_promo_title">Something new from the dev</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
     <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
-    <string name="visit_blog">Visit blog</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">PayPal</string>
     <string name="title">Title</string>
     <string name="custom_order">Custom order</string>
@@ -334,7 +334,7 @@
     <string name="credit_app">eMusic is an open-source music app.
 
 Based on SimpMusic by maxrave-dev.
-Maintained by Λκsη Sηαrmα.</string>
+Maintained by Λκsη Sαnκηyααn.</string>
     <string name="issue_tracker">Issue Tracker</string>
     <string name="copyright" translatable="false">©2023-%1$s Tuan Minh Nguyen Duc (maxrave-dev)</string>
     <string name="featured_playlists">Featured Playlists</string>
@@ -758,8 +758,8 @@ Maintained by Λκsη Sηαrmα.</string>
     <string name="contributor_name">Contributor name</string>
     <string name="contributor_email">Contributor email</string>
     <string name="anonymous">Anonymous</string>
-    <string name="simpmusic_lyrics">SimpMusic Lyrics</string>
-    <string name="lyrics_provider_simpmusic">Lyrics provided by SimpMusic Lyrics</string>
+    <string name="simpmusic_lyrics">eMusic Lyrics</string>
+    <string name="lyrics_provider_simpmusic">Lyrics provided by eMusic Lyrics</string>
     <string name="backup_in_progress">Backup in progress</string>
     <string name="restore_in_progress">Restore in progress</string>
     <string name="backup_downloaded">Backup downloaded data</string>
@@ -1233,7 +1233,7 @@ Maintained by Λκsη Sηαrmα.</string>
     <string name="library_sync_logins_waiting">Waiting for %1$s to accept. Confirm on the computer.</string>
     <string name="library_sync_logins_declined">%1$s didn't accept the sign-ins.</string>
     <string name="modified_build_title">Unofficial app</string>
-    <string name="modified_build_message">You are using an unofficial copy of eMusic that was modified or repackaged by someone else. It cannot be used. Download the official version from simpmusic.org.</string>
+    <string name="modified_build_message">You are using an unofficial copy of eMusic that was modified or repackaged by someone else. It cannot be used. Download the official version from https://github.com/4ksh2574/eMusic/releases.</string>
     <string name="taste_title">What's your music taste?</string>
     <string name="taste_invite">Let AI read the last 12 months of your listening and tell you.</string>
     <string name="taste_loading_title">Reading your music taste…</string>
