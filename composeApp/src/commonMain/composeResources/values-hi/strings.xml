@@ -144,9 +144,9 @@
     <string name="buy_me_a_coffee">मुझे एक कॉफी खरीदें</string>
     <string name="developer_blog">डेवलपर ब्लॉग</string>
     <string name="developer_blog_tagline">डेव नोट्स, ट्यूटोरियल और पर्दे के पीछे की बातें पढ़ें</string>
-    <string name="blog_promo_title">डेवलपर की ओर से कुछ नया</string>
-    <string name="blog_promo_message">eMusic के विकास और अपडेट के लिए GitHub पर eMusic रिपॉज़िटरी देखें।</string>
-    <string name="visit_blog">ब्लॉग पर जाएँ</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">पेयपाल</string>
     <string name="title">शीर्षक</string>
     <string name="custom_order">कस्टम क्रम</string>
