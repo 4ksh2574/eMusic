@@ -57,7 +57,7 @@ fun BlogPromoDialog(
         confirmButton = {
             TextButton(onClick = {
                 onVisitBlog.invoke()
-                uriHandler.openUri("https://www.simpmusic.org/blogs")
+                uriHandler.openUri("https://github.com/4ksh2574/eMusic")
             }) {
                 Text(
                     stringResource(Res.string.visit_blog),
