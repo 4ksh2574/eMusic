@@ -36,7 +36,6 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.withLink
 import androidx.compose.ui.window.DialogProperties
-import com.axo.emusic.expect.openUrl
 import com.axo.emusic.ui.theme.seed
 import com.axo.emusic.ui.theme.typo
 import org.jetbrains.compose.resources.painterResource
@@ -62,7 +61,7 @@ fun ReviewDialog(
         confirmButton = {
             TextButton(onClick = {
                 onDoneReview.invoke()
-                uriHandler.openUri("https://github.com/maxrave-dev/SimpMusic")
+                uriHandler.openUri("https://github.com/4ksh2574/eMusic")
             }) {
                 Text(
                     stringResource(Res.string.give_a_star),
@@ -93,45 +92,28 @@ fun ReviewDialog(
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 Text(
                     buildAnnotatedString {
-                        append(stringResource(Res.string.if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on))
+                        append("Enjoying eMusic? ")
                         withLink(
                             LinkAnnotation.Url(
-                                "https://www.producthunt.com/products/simpmusic",
+                                "https://github.com/4ksh2574/eMusic",
                                 TextLinkStyles(style = SpanStyle(textDecoration = TextDecoration.Underline, color = seed)),
                             ) {
                                 onDoneReview.invoke()
                                 onDismissRequest.invoke()
-                                uriHandler.openUri("https://www.producthunt.com/products/simpmusic")
+                                uriHandler.openUri("https://github.com/4ksh2574/eMusic")
                             },
                         ) {
-                            append(" ProductHunt")
+                            append("Star eMusic on GitHub")
                         }
-                        append("\n")
-                        // Every locale wraps this in quotes to keep the trailing space, Android style, and Compose
-                        // Resources prints them as text. Strip them and add the space here, like " ProductHunt" above.
-                        append(stringResource(Res.string.if_you_love_my_work_consider).removeSurrounding("\"").trimEnd() + " ")
+                        append("\\n")
                         withLink(
                             LinkAnnotation.Url(
-                                "https://buymeacoffee.com/maxrave",
+                                "https://x.com/4ksh2574",
                                 TextLinkStyles(style = SpanStyle(textDecoration = TextDecoration.Underline, color = seed)),
                             ) {
                                 onDoneReview.invoke()
                                 onDismissRequest.invoke()
-                                uriHandler.openUri("https://buymeacoffee.com/maxrave")
-                            },
-                        ) {
-                            append(stringResource(Res.string.buying_me_a_coffee))
-                        }
-                        append("\n")
-                        withLink(
-                            LinkAnnotation.Url(
-                                "https://x.com/maxrave_dev",
-                                TextLinkStyles(style = SpanStyle(textDecoration = TextDecoration.Underline, color = seed)),
-                            ) {
-                                onDoneReview.invoke()
-                                onDismissRequest.invoke()
-                                // openUrl rather than the uri handler, which throws where no browser answers.
-                                runCatching { openUrl("https://x.com/maxrave_dev") }
+                                uriHandler.openUri("https://x.com/4ksh2574")
                             },
                         ) {
                             append(stringResource(Res.string.follow_me_on_x))
