@@ -268,27 +268,23 @@ class MainActivity : AppCompatActivity() {
             }
         }
 
-        if (!EasyPermissions.hasPermissions(this, Manifest.permission.POST_NOTIFICATIONS)) {
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-                val doNotAsk = getString("notification_permission_do_not_ask")
-                if (doNotAsk != "true") {
-                    val wasAsked = getString("notification_permission_asked")
-                    if (wasAsked != "true") {
-                        // First time: request system permission
-                        EasyPermissions.requestPermissions(
-                            this,
-                            runBlocking { ComposeResUtils.getResString(ComposeResUtils.StringType.NOTIFICATION_REQUEST) },
-                            1,
-                            Manifest.permission.POST_NOTIFICATIONS,
-                        )
-                        putString("notification_permission_asked", "true")
-                    } else {
-                        // Already asked before: show custom dialog with "Don't show again"
-                        viewModel.showNotificationPermissionDialog()
-                    }
-                }
+        // Ask Android for notification permission once. If declined, do not show a recurring
+        // in-app reminder; users can still enable notifications from system app settings.
+        if (!EasyPermissions.hasPermissions(this, Manifest.permission.POST_NOTIFICATIONS) &&
+            Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
+        ) {
+            val wasAsked = getString("notification_permission_asked")
+            if (wasAsked != "true") {
+                EasyPermissions.requestPermissions(
+                    this,
+                    runBlocking { ComposeResUtils.getResString(ComposeResUtils.StringType.NOTIFICATION_REQUEST) },
+                    1,
+                    Manifest.permission.POST_NOTIFICATIONS,
+                )
+                putString("notification_permission_asked", "true")
             }
         }
+
         viewModel.getLocation()
 
         if (!BuildConfig.DEBUG) viewModel.checkOfficialBuild(packageName, signingCertSha256())
