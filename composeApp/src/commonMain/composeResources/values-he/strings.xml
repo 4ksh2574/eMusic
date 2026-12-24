@@ -147,9 +147,9 @@
     <string name="buy_me_a_coffee">קנה לי קפה</string>
     <string name="developer_blog">בלוג המפתח</string>
     <string name="developer_blog_tagline">קרא הערות מפתח, מדריכים &amp; ומאחורי-הקלעים</string>
-    <string name="blog_promo_title">משהו חדש מהמפתח</string>
-    <string name="blog_promo_message">השקתי את הבלוג של eMusic ב-simpmusic.org - אני משתף את הסיפור מאחורי eMusic, צלילות מעמיקות בטכנולוגיית מוזיקה והערות הנדסיות. קראו אותו אם אתם סקרנים ✨</string>
-    <string name="visit_blog">בקרו בבלוג</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">PayPal</string>
     <string name="title">כותרת</string>
     <string name="custom_order">הזמנה מותאמת אישית</string>
@@ -621,7 +621,7 @@ eMusic תמיד בחינם וללא פרסומות \n\nנבנה ב-❤️ מאת
     <string name="contributor_email">אימייל התורם</string>
     <string name="anonymous">אנונימי</string>
     <string name="simpmusic_lyrics">מילים של eMusic</string>
-    <string name="lyrics_provider_simpmusic">מילים מסופקות על ידי SimpMusic Lyrics</string>
+    <string name="lyrics_provider_simpmusic">מילים מסופקות על ידי eMusic Lyrics</string>
     <string name="backup_in_progress">גיבוי בתהליך</string>
     <string name="restore_in_progress">שחזור בתהליך</string>
     <string name="backup_downloaded">גבה מידע שהורד</string>
@@ -811,7 +811,7 @@ eMusic תמיד בחינם וללא פרסומות \n\nנבנה ב-❤️ מאת
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">יבא פלייליסטים</string>
     <string name="import_playlists_from_other_apps">יבא פלייליסטים מאפליקציה אחרת</string>
-    <string name="import_data_intro">ייבוא מביא פלייליסטים שהומרו מ-Spotify, מ-Apple Music או מאפליקציית לקוח אחרת של YT Music, כולל פלייליסטים ואלבומים מקישור של Spotify או Apple Music.\nכלי המרה: https://www.simpmusic.org/tools\nב-eMusic ניתן לייבא רק קובצי פלייליסטים בפורמט שלנו</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">קורא קובץ…</string>
     <string name="import_progress_matching">מחפש שירים ב-YouTube Music: %1$d מתוך %2$d</string>
     <string name="import_progress_songs">%1$d מתוך %2$d שירים</string>
