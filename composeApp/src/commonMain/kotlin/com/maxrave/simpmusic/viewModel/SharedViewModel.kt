@@ -417,38 +417,8 @@ class SharedViewModel(
     // ---- Usage statistics (Full builds only: FOSS installs no sink). Every event is a log line; see Telemetry. ----
 
     private fun startUsageStatistics() {
-        if (!Telemetry.isAvailable) return
-        viewModelScope.launch(Dispatchers.IO) {
-            val persona =
-                combine(dataStoreManager.location, dataStoreManager.language, dataStoreManager.loggedIn) {
-                    region,
-                    language,
-                    loggedIn,
-                    ->
-                    mapOf(
-                        "channel" to if (appIdentity.isDevBuild) "dev" else "release",
-                        // Ours, unlike the SDK's release: it rides the settings ledger, so an update mid-day takes the old version's row back.
-                        "app_version" to VersionManager.getVersionName(),
-                        "yt_region" to region,
-                        "app_language" to language,
-                        "signed_in" to (loggedIn == TRUE).toString(),
-                    )
-                }
-            // Set before the switch opens, so no event leaves without it.
-            Telemetry.appPersona = persona.first()
-            launch { persona.collect { Telemetry.appPersona = it } }
-            dataStoreManager
-                .getString(USAGE_STATISTICS_KEY)
-                .map { it != FALSE }
-                .distinctUntilChanged()
-                .collect { enabled ->
-                    Telemetry.enabled = enabled
-                    if (enabled) {
-                        reportSettings()
-                        Telemetry.flush()
-                    }
-                }
-        }
+        // Usage statistics sharing is disabled in eMusic.
+        Telemetry.enabled = false
     }
 
     /** Every setting on the Settings screen, one group each, checked once per launch (and when the switch is turned on). */
