@@ -146,9 +146,9 @@
     <string name="buy_me_a_coffee">Buy me a coffee</string>
     <string name="developer_blog">Developer Blog</string>
     <string name="developer_blog_tagline">Read dev notes, tutorials &amp; behind-the-scenes</string>
-    <string name="blog_promo_title">Something new from the dev</string>
-    <string name="blog_promo_message">Upravo sam pokrenuo eMusic blog na simpmusic.org — dijelim priču iza eMusica, detaljne tekstove o glazbenoj tehnologiji i inženjerske bilješke. Pročitaj ako te zanima ✨</string>
-    <string name="visit_blog">Visit blog</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">PayPal</string>
     <string name="title">Title</string>
     <string name="custom_order">Prilagođeno order</string>
@@ -809,7 +809,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Import playlists</string>
     <string name="import_playlists_from_other_apps">Import playlists from another app</string>
-    <string name="import_data_intro">Uvoz donosi popise za reprodukciju pretvorene iz Spotifyja, Apple Musica ili druge YT Music klijentske aplikacije, uključujući popise i albume s poveznice na Spotify ili Apple Music.\nAlat za pretvorbu: https://www.simpmusic.org/tools\nU eMusic se mogu uvesti samo datoteke popisa za reprodukciju u našem vlastitom formatu</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">Reading file…</string>
     <string name="import_progress_matching">Traženje pjesama na YouTube Musicu: %1$d od %2$d</string>
     <string name="import_progress_songs">%1$d of %2$d songs</string>
@@ -817,7 +817,7 @@
     <string name="import_result_not_found">%1$d pjesama nije pronađeno na YouTube Musicu pa su izostavljene.</string>
     <string name="import_result_skipped">%1$d entries were skipped because their song was missing from the file.</string>
     <string name="import_failed">Import failed</string>
-    <string name="import_invalid_file">This file is not a valid eMusic import file. Convert your library at simpmusic.org first.</string>
+    <string name="import_invalid_file">This file is not a valid eMusic import file. Export a compatible playlist file first.</string>
     <string name="analytics">Analytics</string>
     <string name="select_all">Select all</string>
     <string name="n_selected">%1$d selected</string>
