@@ -190,11 +190,7 @@ class MainActivity : AppCompatActivity() {
                     }",
                 )
                 putString(SELECTED_LANGUAGE, Locale.getDefault().toLanguageTag())
-                if (SUPPORTED_LOCATION.items.contains(Locale.getDefault().country)) {
-                    putString("location", Locale.getDefault().country)
-                } else {
-                    putString("location", "US")
-                }
+                putString("location", "IN")
             } else {
                 putString(SELECTED_LANGUAGE, "en-US")
             }
