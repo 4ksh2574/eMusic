@@ -144,9 +144,9 @@
     <string name="buy_me_a_coffee">برای من یک قهوه بخر</string>
     <string name="developer_blog">وبلاگ توسعه دهنده</string>
     <string name="developer_blog_tagline">یادداشت‌های توسعه، آموزش‌ها و پشت صحنه را بخوانید</string>
-    <string name="blog_promo_title">چیزی تازه از توسعه‌دهنده</string>
-    <string name="blog_promo_message">وبلاگ eMusic را در simpmusic.org راه انداختم — داستان پشت eMusic، نوشته‌های عمیق دربارهٔ فناوری موسیقی و یادداشت‌های مهندسی را آنجا به اشتراک می‌گذارم. اگر کنجکاوید سری بزنید ✨</string>
-    <string name="visit_blog">دیدن وبلاگ</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">پی‌پال</string>
     <string name="title">عنوان</string>
     <string name="custom_order">مرتب‌سازی سفارشی</string>
@@ -818,7 +818,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">وارد کردن لیست‌های پخش</string>
     <string name="import_playlists_from_other_apps">وارد کردن لیست‌های پخش از برنامهٔ دیگر</string>
-    <string name="import_data_intro">درون‌ریزی فهرست‌های پخشی را می‌آورد که از Spotify، Apple Music یا یک برنامه کلاینت دیگر YT Music تبدیل شده‌اند، از جمله فهرست‌های پخش و آلبوم‌ها از پیوند Spotify یا Apple Music.\nابزار تبدیل: https://www.simpmusic.org/tools\nدر eMusic فقط فایل‌های فهرست پخش با قالب خودمان قابل درون‌ریزی هستند</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">در حال خواندن فایل…</string>
     <string name="import_progress_matching">جستجوی آهنگ‌ها در YouTube Music: %1$d از %2$d</string>
     <string name="import_progress_songs">%1$d از %2$d آهنگ</string>
@@ -826,7 +826,7 @@
     <string name="import_result_not_found">%1$d آهنگ در YouTube Music پیدا نشد و کنار گذاشته شد.</string>
     <string name="import_result_skipped">%1$d مورد رد شد چون آهنگشان در فایل نبود.</string>
     <string name="import_failed">وارد کردن ناموفق بود</string>
-    <string name="import_invalid_file">این فایل، فایل واردکردنی معتبر eMusic نیست. ابتدا کتابخانهٔ خود را در simpmusic.org تبدیل کنید.</string>
+    <string name="import_invalid_file">This file is not a valid eMusic import file. Export a compatible playlist file first.</string>
     <string name="analytics">آمار</string>
     <string name="select_all">انتخاب همه</string>
     <string name="n_selected">%1$d انتخاب شد</string>
