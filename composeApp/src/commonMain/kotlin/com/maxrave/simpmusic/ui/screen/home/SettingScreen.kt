@@ -2744,7 +2744,7 @@ fun SettingScreen(
                                             listSelect =
                                                 listOf(
                                                     (updateChannel == DataStoreManager.FDROID) to "F-Droid",
-                                                    (updateChannel == DataStoreManager.GITHUB) to "SimpMusic GitHub Release",
+                                                    (updateChannel == DataStoreManager.GITHUB) to "eMusic GitHub Release",
                                                 ),
                                         ),
                                     confirm =
@@ -2752,7 +2752,7 @@ fun SettingScreen(
                                             viewModel.setUpdateChannel(
                                                 when (state.selectOne?.getSelected()) {
                                                     "F-Droid" -> DataStoreManager.FDROID
-                                                    "SimpMusic GitHub Release" -> DataStoreManager.GITHUB
+                                                    "eMusic GitHub Release" -> DataStoreManager.GITHUB
                                                     else -> DataStoreManager.GITHUB
                                                 },
                                             )
