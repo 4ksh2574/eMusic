@@ -266,8 +266,7 @@ fun App(
     // Every dialog this file raises on its own. Home's launch banner waits until none is up; see
     // LocalAppDialogOpen. (The banner waits for a running update check by itself.)
     val otherAppDialogOpen =
-        shouldShowUpdateDialog || showNotificationPermissionDialog ||
-            showDesktopNotificationPermissionDialog || sleepTimerState.isDone
+        shouldShowUpdateDialog || showDesktopNotificationPermissionDialog || sleepTimerState.isDone
     val showYouTubeSessionExpiredDialog = youTubeSessionExpired && !otherAppDialogOpen
     val appDialogOpen = otherAppDialogOpen || showYouTubeSessionExpiredDialog
     val tipCoordinator = koinInject<FeatureTipCoordinator>()
@@ -1247,7 +1246,8 @@ fun App(
                             }
                         },
                     )
-                }            },
+                }
+            },
         )
     }
 }
