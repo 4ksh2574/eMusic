@@ -37,6 +37,17 @@ fun CreatorFooter() {
             color = muted,
             textAlign = TextAlign.Center,
         )
+        Spacer(Modifier.height(5.dp))
+        Text(
+            text = "Λκsη Sαnκηyααn",
+            style = typo().titleLarge.copy(
+                fontSize = 22.sp,
+                fontWeight = FontWeight.Bold,
+                letterSpacing = 0.4.sp,
+            ),
+            color = muted,
+            textAlign = TextAlign.Center,
+        )
         Spacer(Modifier.height(12.dp))
         Text(
             text = "EMUSIC • VERSION ${VersionManager.getVersionName()}",
