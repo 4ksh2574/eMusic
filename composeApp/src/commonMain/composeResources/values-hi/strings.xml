@@ -145,7 +145,7 @@
     <string name="developer_blog">डेवलपर ब्लॉग</string>
     <string name="developer_blog_tagline">डेव नोट्स, ट्यूटोरियल और पर्दे के पीछे की बातें पढ़ें</string>
     <string name="blog_promo_title">डेवलपर की ओर से कुछ नया</string>
-    <string name="blog_promo_message">मैंने अभी simpmusic.org पर eMusic ब्लॉग शुरू किया है — eMusic के पीछे की कहानी, म्यूज़िक-टेक पर गहराई से लेख और इंजीनियरिंग नोट्स। अगर आप उत्सुक हैं तो ज़रूर पढ़ें ✨</string>
+    <string name="blog_promo_message">eMusic के विकास और अपडेट के लिए GitHub पर eMusic रिपॉज़िटरी देखें।</string>
     <string name="visit_blog">ब्लॉग पर जाएँ</string>
     <string name="paypal">पेयपाल</string>
     <string name="title">शीर्षक</string>
@@ -304,7 +304,7 @@
     <string name="older_first">पुराने पहले</string>
     <string name="newer_first">नए पहले</string>
     <string name="added_date">जोड़ने की तिथि</string>
-    <string name="credit_app">बैकएंड के लिए YouTube Music का उपयोग करने वाला एक सरल संगीत ऐप \n\neMusic YouTube और YouTube Music से बिना विज्ञापनों और ट्रैकिंग के संगीत स्ट्रीम करने के लिए एक ओपन सोर्स प्रोजेक्ट है। eMusic कई सुविधाएं प्रदान करता है:\n\n - संगीत स्ट्रीमिंग \n - सिंक किए गए गाने के बोल\n - व्यक्तिगत डेटा\n - और बहुत कुछ… \n\neMusic हमेशा मुफ्त और बिना विज्ञापनों के है\n\nतुआन मिन्ह न्गुयेन डक (maxrave-dev) द्वारा ❤️ से बनाया गया</string>
+    <string name="credit_app">बैकएंड के लिए YouTube Music का उपयोग करने वाला एक सरल संगीत ऐप \n\neMusic YouTube और YouTube Music से बिना विज्ञापनों और ट्रैकिंग के संगीत स्ट्रीम करने के लिए एक ओपन सोर्स प्रोजेक्ट है। eMusic कई सुविधाएं प्रदान करता है:\n\n - संगीत स्ट्रीमिंग \n - सिंक किए गए गाने के बोल\n - व्यक्तिगत डेटा\n - और बहुत कुछ… \n\neMusic हमेशा मुफ्त और बिना विज्ञापनों के है\n\nSimpMusic by maxrave-dev पर आधारित। Maintained by Λκsη Sαnκηyααn.</string>
     <string name="issue_tracker">समस्या ट्रैकर</string>
     <string name="featured_playlists">विशेष प्लेलिस्ट</string>
     <string name="featured_inArtist">पर प्रदर्शित</string>
@@ -615,8 +615,8 @@
     <string name="contributor_name">योगदानकर्ता नाम</string>
     <string name="contributor_email">योगदानकर्ता ईमेल</string>
     <string name="anonymous">अनाम</string>
-    <string name="simpmusic_lyrics">गीत SimpMusic Lyrics द्वारा प्रदान किए गए</string>
-    <string name="lyrics_provider_simpmusic">गीत के बोल सिम्पम्यूज़िक लिरिक्स द्वारा प्रदान किए गए</string>
+    <string name="simpmusic_lyrics">eMusic Lyrics</string>
+    <string name="lyrics_provider_simpmusic">गीत eMusic Lyrics द्वारा प्रदान किए गए</string>
     <string name="backup_in_progress">बैकप चल रहा है</string>
     <string name="restore_in_progress">पुनर्स्थापना प्रगति पर है</string>
     <string name="backup_downloaded">डाउनलोड किए गए डेटा का बैकअप लें</string>
@@ -806,7 +806,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">प्लेलिस्ट इम्पोर्ट करें</string>
     <string name="import_playlists_from_other_apps">किसी दूसरे ऐप से प्लेलिस्ट इम्पोर्ट करें</string>
-    <string name="import_data_intro">इम्पोर्ट से Spotify, Apple Music या किसी दूसरे YT Music क्लाइंट ऐप से बदली गई प्लेलिस्ट आती हैं, जिनमें Spotify या Apple Music लिंक से प्लेलिस्ट और एल्बम भी शामिल हैं।\nबदलने का टूल: https://www.simpmusic.org/tools\neMusic में सिर्फ़ हमारे अपने फ़ॉर्मैट की प्लेलिस्ट फ़ाइलें इम्पोर्ट की जा सकती हैं</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">फ़ाइल पढ़ी जा रही है…</string>
     <string name="import_progress_matching">YouTube Music पर गाने खोजे जा रहे हैं: %2$d में से %1$d</string>
     <string name="import_progress_songs">%2$d में से %1$d गाने</string>
@@ -814,7 +814,7 @@
     <string name="import_result_not_found">%1$d गाने YouTube Music पर नहीं मिले और छोड़ दिए गए।</string>
     <string name="import_result_skipped">%1$d प्रविष्टियाँ छोड़ी गईं क्योंकि उनका गाना फ़ाइल में नहीं था।</string>
     <string name="import_failed">इम्पोर्ट विफल रहा</string>
-    <string name="import_invalid_file">यह फ़ाइल मान्य eMusic इम्पोर्ट फ़ाइल नहीं है। पहले simpmusic.org पर अपनी लाइब्रेरी कन्वर्ट करें।</string>
+    <string name="import_invalid_file">यह फ़ाइल मान्य eMusic इम्पोर्ट फ़ाइल नहीं है। पहले eMusic के अनुकूल प्लेलिस्ट फ़ाइल निर्यात करें।</string>
     <string name="analytics">आँकड़े</string>
     <string name="select_all">सभी चुनें</string>
     <string name="n_selected">%1$d चुने गए</string>
@@ -1051,7 +1051,7 @@
     <string name="library_sync_logins_waiting">%1$s के स्वीकार करने का इंतज़ार। कंप्यूटर पर पुष्टि करें।</string>
     <string name="library_sync_logins_declined">%1$s ने साइन-इन स्वीकार नहीं किए।</string>
     <string name="modified_build_title">अनौपचारिक ऐप</string>
-    <string name="modified_build_message">आप eMusic की एक अनौपचारिक कॉपी इस्तेमाल कर रहे हैं जिसे किसी और ने बदला या दोबारा पैक किया है। इसका इस्तेमाल नहीं किया जा सकता। आधिकारिक संस्करण simpmusic.org से डाउनलोड करें।</string>
+    <string name="modified_build_message">आप eMusic की एक अनौपचारिक कॉपी इस्तेमाल कर रहे हैं जिसे किसी और ने बदला या दोबारा पैक किया है। इसका इस्तेमाल नहीं किया जा सकता। आधिकारिक संस्करण https://github.com/4ksh2574/eMusic/releases से डाउनलोड करें।</string>
     <string name="taste_title">आपका संगीत का स्वाद कैसा है?</string>
     <string name="taste_invite">AI को आपके पिछले 12 महीनों की सुनवाई पढ़कर बताने दें।</string>
     <string name="taste_loading_title">आपका संगीत स्वाद पढ़ा जा रहा है…</string>
