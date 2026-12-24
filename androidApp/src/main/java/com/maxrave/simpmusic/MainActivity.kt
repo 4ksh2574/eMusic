@@ -62,6 +62,7 @@ import com.axo.emusic.service.test.notification.NotifyWork
 import com.axo.emusic.utils.ComposeResUtils
 import com.axo.emusic.utils.VersionManager
 import com.axo.emusic.viewModel.SharedViewModel
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import org.koin.android.ext.android.inject
@@ -231,67 +232,74 @@ class MainActivity : AppCompatActivity() {
             App(viewModel)
         }
 
-        checkForUpdate()
-        viewModel.checkIsRestoring()
-        val request =
-            PeriodicWorkRequestBuilder<NotifyWork>(
-                12L,
-                TimeUnit.HOURS,
-            ).addTag("Worker Test")
-                .setConstraints(
-                    Constraints
-                        .Builder()
-                        .setRequiredNetworkType(NetworkType.CONNECTED)
-                        .build(),
-                ).build()
-        WorkManager.getInstance(this).enqueueUniquePeriodicWork(
-            "Artist Worker",
-            ExistingPeriodicWorkPolicy.KEEP,
-            request,
-        )
+        // Defer non-visual startup work until after Android has had a chance to draw the
+        // first frame. In particular, do not let preference reads, WorkManager setup or a
+        // permission dialog hold the app on its launch screen.
         lifecycleScope.launch {
-            dataStoreManager.blogNotificationEnabled.collect { enabled ->
-                if (enabled == DataStoreManager.TRUE) {
-                    val rssRequest =
-                        PeriodicWorkRequestBuilder<RssFeedNotifyWork>(
-                            24L,
-                            TimeUnit.HOURS,
-                        ).addTag("Blog RSS Worker")
-                            .setConstraints(
-                                Constraints
-                                    .Builder()
-                                    .setRequiredNetworkType(NetworkType.CONNECTED)
-                                    .build(),
-                            ).build()
-                    WorkManager.getInstance(this@MainActivity).enqueueUniquePeriodicWork(
-                        "Blog RSS Worker",
-                        ExistingPeriodicWorkPolicy.KEEP,
-                        rssRequest,
-                    )
-                } else {
-                    WorkManager.getInstance(this@MainActivity).cancelUniqueWork("Blog RSS Worker")
+            delay(100)
+            checkForUpdate()
+            viewModel.checkIsRestoring()
+
+            val request =
+                PeriodicWorkRequestBuilder<NotifyWork>(
+                    12L,
+                    TimeUnit.HOURS,
+                ).addTag("Worker Test")
+                    .setConstraints(
+                        Constraints
+                            .Builder()
+                            .setRequiredNetworkType(NetworkType.CONNECTED)
+                            .build(),
+                    ).build()
+            WorkManager.getInstance(this@MainActivity).enqueueUniquePeriodicWork(
+                "Artist Worker",
+                ExistingPeriodicWorkPolicy.KEEP,
+                request,
+            )
+            launch {
+                dataStoreManager.blogNotificationEnabled.collect { enabled ->
+                    if (enabled == DataStoreManager.TRUE) {
+                        val rssRequest =
+                            PeriodicWorkRequestBuilder<RssFeedNotifyWork>(
+                                24L,
+                                TimeUnit.HOURS,
+                            ).addTag("Blog RSS Worker")
+                                .setConstraints(
+                                    Constraints
+                                        .Builder()
+                                        .setRequiredNetworkType(NetworkType.CONNECTED)
+                                        .build(),
+                                ).build()
+                        WorkManager.getInstance(this@MainActivity).enqueueUniquePeriodicWork(
+                            "Blog RSS Worker",
+                            ExistingPeriodicWorkPolicy.KEEP,
+                            rssRequest,
+                        )
+                    } else {
+                        WorkManager.getInstance(this@MainActivity).cancelUniqueWork("Blog RSS Worker")
+                    }
                 }
             }
-        }
 
-        // Ask Android for notification permission once. If declined, do not show a recurring
-        // in-app reminder; users can still enable notifications from system app settings.
-        if (!EasyPermissions.hasPermissions(this, Manifest.permission.POST_NOTIFICATIONS) &&
-            Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
-        ) {
-            val wasAsked = getString("notification_permission_asked")
-            if (wasAsked != "true") {
-                EasyPermissions.requestPermissions(
-                    this,
-                    runBlocking { ComposeResUtils.getResString(ComposeResUtils.StringType.NOTIFICATION_REQUEST) },
-                    1,
-                    Manifest.permission.POST_NOTIFICATIONS,
-                )
-                putString("notification_permission_asked", "true")
+            // Ask Android for notification permission once. If declined, do not show a recurring
+            // in-app reminder; users can still enable notifications from system app settings.
+            if (!EasyPermissions.hasPermissions(this@MainActivity, Manifest.permission.POST_NOTIFICATIONS) &&
+                Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
+            ) {
+                val wasAsked = getString("notification_permission_asked")
+                if (wasAsked != "true") {
+                    EasyPermissions.requestPermissions(
+                        this@MainActivity,
+                        runBlocking { ComposeResUtils.getResString(ComposeResUtils.StringType.NOTIFICATION_REQUEST) },
+                        1,
+                        Manifest.permission.POST_NOTIFICATIONS,
+                    )
+                    putString("notification_permission_asked", "true")
+                }
             }
-        }
 
-        if (!BuildConfig.DEBUG) viewModel.checkOfficialBuild(packageName, signingCertSha256())
+            if (!BuildConfig.DEBUG) viewModel.checkOfficialBuild(packageName, signingCertSha256())
+        }
     }
 
     override fun onDestroy() {
