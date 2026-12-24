@@ -148,9 +148,9 @@
     <string name="buy_me_a_coffee">Kup mi kawę</string>
     <string name="developer_blog">Blog dewelopera</string>
     <string name="developer_blog_tagline">Czytaj notatki deweloperów &amp; poradniki i materiały zza kulis</string>
-    <string name="blog_promo_title">Nowości od dewelopera</string>
-    <string name="blog_promo_message">​Właśnie wystartowałem z moim osobistym blogiem pod adresem simpmusic.org – dzielę się tam historią powstania eMusic, technicznymi analizami ze świata music-tech oraz notatkami inżynieryjnymi. Zajrzyj, jeśli jesteś ciekawy ✨</string>
-    <string name="visit_blog">Odwiedź blog</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">PayPal</string>
     <string name="title">Tytuł</string>
     <string name="custom_order">Kolejność niestandardowa</string>
@@ -812,7 +812,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Importuj playlisty</string>
     <string name="import_playlists_from_other_apps">Importuj playlisty z innej aplikacji</string>
-    <string name="import_data_intro">Import wprowadza playlisty skonwertowane ze Spotify, Apple Music lub innego klienta YT Music, w tym playlisty i albumy z linku do Spotify lub Apple Music.\nNarzędzie do konwersji: https://www.simpmusic.org/tools\nW eMusic można importować tylko pliki playlist w naszym własnym formacie</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">Odczytywanie pliku...</string>
     <string name="import_progress_matching">Wyszukiwanie utworów w YouTube Music: %1$d z %2$d</string>
     <string name="import_progress_songs">​%1$d z %2$d utworów</string>
@@ -820,7 +820,7 @@
     <string name="import_result_not_found">Nie znaleziono %1$d utworów w YouTube Music, więc zostały pominięte.</string>
     <string name="import_result_skipped">%1$d pozycje zostały pominięte, ponieważ w pliku brakowało odpowiadającego im utworu.</string>
     <string name="import_failed">Import nie powiódł się</string>
-    <string name="import_invalid_file">Ten plik nie jest prawidłowym plikiem importu eMusic. Najpierw skonwertuj swoją bibliotekę na simpmusic.org.</string>
+    <string name="import_invalid_file">This file is not a valid eMusic import file. Export a compatible playlist file first.</string>
     <string name="analytics">​Analityka</string>
     <string name="select_all">Zaznacz wszystko</string>
     <string name="n_selected">Zaznaczono: %1$d</string>
