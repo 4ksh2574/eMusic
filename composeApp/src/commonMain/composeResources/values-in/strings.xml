@@ -142,9 +142,9 @@
     <string name="buy_me_a_coffee">Belikan Aku secangkir kopi</string>
     <string name="developer_blog">Blog Pengembang</string>
     <string name="developer_blog_tagline">Baca catatan pengembang, tutorial &amp; cerita di balik layar</string>
-    <string name="blog_promo_title">Sesuatu yang baru dari pengembang</string>
-    <string name="blog_promo_message">Saya baru saja meluncurkan blog eMusic di simpmusic.org — berbagi cerita di balik eMusic, ulasan mendalam soal teknologi musik, dan catatan teknik. Silakan baca kalau Anda penasaran ✨</string>
-    <string name="visit_blog">Kunjungi blog</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">PayPal</string>
     <string name="title">Judul</string>
     <string name="custom_order">Urutan khusus</string>
@@ -613,7 +613,7 @@
     <string name="contributor_email">Email kontributor</string>
     <string name="anonymous">Anonim</string>
     <string name="simpmusic_lyrics">Lirik eMusic</string>
-    <string name="lyrics_provider_simpmusic">Lirik disediakan oleh SimpMusic Lyrics</string>
+    <string name="lyrics_provider_simpmusic">Lirik disediakan oleh eMusic Lyrics</string>
     <string name="backup_in_progress">Pencadangan sedang berlangsung</string>
     <string name="restore_in_progress">Pemulihan sedang berlangsung</string>
     <string name="backup_downloaded">Cadangkan data yang diunduh</string>
@@ -803,7 +803,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Impor daftar putar</string>
     <string name="import_playlists_from_other_apps">Impor daftar putar dari aplikasi lain</string>
-    <string name="import_data_intro">Impor memasukkan playlist yang dikonversi dari Spotify, Apple Music, atau aplikasi klien YT Music lain, termasuk playlist dan album dari tautan Spotify atau Apple Music.\nAlat konversi: https://www.simpmusic.org/tools\nDi eMusic, hanya file playlist dalam format kami sendiri yang bisa diimpor</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">Membaca file…</string>
     <string name="import_progress_matching">Mencari lagu di YouTube Music: %1$d dari %2$d</string>
     <string name="import_progress_songs">%1$d dari %2$d lagu</string>
@@ -811,7 +811,7 @@
     <string name="import_result_not_found">%1$d lagu tidak ditemukan di YouTube Music dan dilewati.</string>
     <string name="import_result_skipped">%1$d entri dilewati karena lagunya tidak ada di file.</string>
     <string name="import_failed">Impor gagal</string>
-    <string name="import_invalid_file">File ini bukan file impor eMusic yang valid. Konversikan pustaka Anda di simpmusic.org terlebih dahulu.</string>
+    <string name="import_invalid_file">This file is not a valid eMusic import file. Export a compatible playlist file first.</string>
     <string name="analytics">Analitik</string>
     <string name="select_all">Pilih semua</string>
     <string name="n_selected">%1$d dipilih</string>
