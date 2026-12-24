@@ -144,9 +144,9 @@
     <string name="buy_me_a_coffee">Offrez-moi un café ! ☕</string>
     <string name="developer_blog">Blog des développeurs</string>
     <string name="developer_blog_tagline">Lisez les notes des développeurs, les tutoriels &amp; les coulisses du projet</string>
-    <string name="blog_promo_title">Une nouveauté du développeur</string>
-    <string name="blog_promo_message">Je viens de lancer le blog eMusic sur simpmusic.org — j'y partage l'histoire de eMusic, des analyses approfondies sur les technologies musicales et des notes d'ingénierie. N'hésitez pas à y jeter un œil si ça vous intéresse. ✨</string>
-    <string name="visit_blog">Consultez le blog</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">PayPal</string>
     <string name="title">Titre</string>
     <string name="custom_order">Commande personnalisée</string>
@@ -806,7 +806,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Importer des playlists</string>
     <string name="import_playlists_from_other_apps">Importer des playlists depuis une autre application</string>
-    <string name="import_data_intro">La fonction d'importation permet d'importer des playlists converties depuis Spotify, Apple Music ou une autre application cliente YouTube Music, y compris les playlists et les albums provenant d'un lien Spotify ou Apple Music.\nOutil de conversion : https://www.simpmusic.org/tools\nDans eMusic, seuls les fichiers de playlist au format propre à notre application peuvent être importés</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">Lecture du fichier…</string>
     <string name="import_progress_matching">Recherche de titres sur YouTube Music : %1$d sur %2$d</string>
     <string name="import_progress_songs">%1$d sur %2$d titres</string>
@@ -814,7 +814,7 @@
     <string name="import_result_not_found">%1$d titres n'ont pas été trouvés sur YouTube Music et ont été ignorés.</string>
     <string name="import_result_skipped">%1$d entrées ont été ignorées car le titre correspondant était absente du fichier.</string>
     <string name="import_failed">Échec de l'importation</string>
-    <string name="import_invalid_file">Ce fichier n'est pas un fichier d'importation eMusic valide. Commencez par convertir votre bibliothèque sur simpmusic.org.</string>
+    <string name="import_invalid_file">This file is not a valid eMusic import file. Export a compatible playlist file first.</string>
     <string name="analytics">Analyse</string>
     <string name="select_all">Tout sélectionner</string>
     <string name="n_selected">%1$d sélectionnés</string>
