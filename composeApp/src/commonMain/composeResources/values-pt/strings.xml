@@ -144,9 +144,9 @@
     <string name="buy_me_a_coffee">Compre-me um café</string>
     <string name="developer_blog">Blog do Desenvolvedor</string>
     <string name="developer_blog_tagline">Leia notas de desenvolvimento, tutoriais &amp; nos bastidores</string>
-    <string name="blog_promo_title">Algo novo do desenvolvimento</string>
-    <string name="blog_promo_message">Acabei de lançar o blog da eMusic em simpmusic.org — partilho a história por trás da eMusic, análises aprofundadas de tecnologia musical e notas de engenharia. Dê uma vista de olhos se tiver curiosidade ✨</string>
-    <string name="visit_blog">Visite o Blog</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">PayPal</string>
     <string name="title">Título</string>
     <string name="custom_order">Manual</string>
@@ -616,7 +616,7 @@
     <string name="contributor_email">E-mail do colaborador</string>
     <string name="anonymous">Anônimo</string>
     <string name="simpmusic_lyrics">eMusic Letras</string>
-    <string name="lyrics_provider_simpmusic">Lyrics provided by SimpMusic Lyrics</string>
+    <string name="lyrics_provider_simpmusic">Lyrics provided by eMusic Lyrics</string>
     <string name="backup_in_progress">Recuperação Em Progresso</string>
     <string name="restore_in_progress">Restauração Em Progresso</string>
     <string name="backup_downloaded">Recuperação dos dados baixados</string>
@@ -806,7 +806,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Importar listas de reprodução</string>
     <string name="import_playlists_from_other_apps">Importar listas de reprodução de outra app</string>
-    <string name="import_data_intro">A importação traz listas de reprodução convertidas a partir do Spotify, Apple Music ou outra aplicação cliente do YT Music, incluindo listas de reprodução e álbuns a partir de uma ligação do Spotify ou Apple Music.\nFerramenta de conversão: https://www.simpmusic.org/tools\nNo eMusic, só podem ser importados ficheiros de listas de reprodução no nosso próprio formato</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">A ler o ficheiro…</string>
     <string name="import_progress_matching">A procurar músicas no YouTube Music: %1$d de %2$d</string>
     <string name="import_progress_songs">%1$d de %2$d músicas</string>
@@ -814,7 +814,7 @@
     <string name="import_result_not_found">%1$d músicas não foram encontradas no YouTube Music e foram excluídas.</string>
     <string name="import_result_skipped">Foram ignoradas %1$d entradas porque a música não estava no ficheiro.</string>
     <string name="import_failed">A importação falhou</string>
-    <string name="import_invalid_file">Este ficheiro não é um ficheiro de importação válido da eMusic. Converta primeiro a sua biblioteca em simpmusic.org.</string>
+    <string name="import_invalid_file">This file is not a valid eMusic import file. Export a compatible playlist file first.</string>
     <string name="analytics">Estatísticas</string>
     <string name="select_all">Selecionar tudo</string>
     <string name="n_selected">%1$d selecionados</string>
