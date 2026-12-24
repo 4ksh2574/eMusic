@@ -34,7 +34,6 @@ import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.unit.dp
 import com.axo.emusic.ui.icon.BugReport
 import com.axo.emusic.ui.icon.Forum
-import com.axo.emusic.ui.icon.Groups
 import com.axo.emusic.ui.icon.SimpIcons
 import com.axo.emusic.ui.theme.typo
 import org.jetbrains.compose.resources.stringResource
@@ -42,8 +41,6 @@ import com.axo.emusic.composeapp.generated.resources.Res
 import com.axo.emusic.composeapp.generated.resources.help_and_feedback
 import com.axo.emusic.composeapp.generated.resources.help_discord
 import com.axo.emusic.composeapp.generated.resources.help_discord_description
-import com.axo.emusic.composeapp.generated.resources.help_reddit
-import com.axo.emusic.composeapp.generated.resources.help_reddit_description
 import com.axo.emusic.composeapp.generated.resources.help_report_bug
 import com.axo.emusic.composeapp.generated.resources.help_report_bug_description
 
@@ -51,7 +48,6 @@ import com.axo.emusic.composeapp.generated.resources.help_report_bug_description
 object HelpLinks {
     const val DISCORD = "https://discord.gg/Rq5tWVM9Hg"
     const val GITHUB_ISSUES = "https://github.com/4ksh2574/eMusic/issues"
-    const val REDDIT = "https://www.reddit.com/r/simpmusic_app/"
 }
 
 /** Help & feedback from the Home avatar menu, shaped like the Create sheet. Each row opens its link. */
@@ -93,12 +89,6 @@ fun HelpFeedbackSheet(onDismiss: () -> Unit) {
                     title = stringResource(Res.string.help_report_bug),
                     subtitle = stringResource(Res.string.help_report_bug_description),
                     onClick = { open(HelpLinks.GITHUB_ISSUES) },
-                )
-                CreateRow(
-                    icon = SimpIcons.Groups,
-                    title = stringResource(Res.string.help_reddit),
-                    subtitle = stringResource(Res.string.help_reddit_description),
-                    onClick = { open(HelpLinks.REDDIT) },
                 )
                 EndOfModalBottomSheet()
             }
