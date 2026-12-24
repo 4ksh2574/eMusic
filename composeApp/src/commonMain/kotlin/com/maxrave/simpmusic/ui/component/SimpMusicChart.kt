@@ -71,7 +71,7 @@ fun SimpMusicChartButton(
 
             // Text
             Text(
-                text = "Introducing SimpMusic Chart",
+                text = "Introducing eMusic Charts",
                 fontSize = scaledSp(13),
                 color = labelColor,
                 fontWeight = FontWeight.Normal
