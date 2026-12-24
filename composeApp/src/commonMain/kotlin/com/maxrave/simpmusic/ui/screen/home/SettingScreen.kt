@@ -141,7 +141,6 @@ import com.maxrave.common.SponsorBlockType
 import com.maxrave.domain.extension.now
 import com.maxrave.domain.data.model.lyrics.RomanizationDictionaryState
 import com.maxrave.domain.data.model.lyrics.RomanizationLanguage
-import com.maxrave.domain.data.model.librarysync.LibrarySyncProblem
 import com.maxrave.domain.manager.DataStoreManager
 import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
 import com.maxrave.domain.repository.ImportProgress
@@ -152,10 +151,7 @@ import com.axo.emusic.expect.AppIconStyle
 import com.axo.emusic.expect.currentAppIcon
 import com.axo.emusic.expect.setAppIcon
 import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
-import com.axo.emusic.expect.ui.LibrarySyncDialog
-import com.axo.emusic.expect.ui.LoginSyncDialog
 import com.axo.emusic.expect.ui.VerticalScrollBar
-import com.axo.emusic.expect.ui.syncedAgo
 import com.axo.emusic.expect.ui.filePickerResult
 import com.axo.emusic.expect.ui.fileSaverResult
 import com.axo.emusic.expect.ui.isLyricsBlurSupported
@@ -701,7 +697,6 @@ fun SettingScreen(
 
     val language by viewModel.language.collectAsStateWithLifecycle()
     val location by viewModel.location.collectAsStateWithLifecycle()
-    val librarySyncState by viewModel.librarySyncState.collectAsStateWithLifecycle()
     val quality by viewModel.quality.collectAsStateWithLifecycle()
     val downloadQuality by viewModel.downloadQuality.collectAsStateWithLifecycle()
     val autoDownloadLikedSongs by viewModel.autoDownloadLikedSongs.collectAsStateWithLifecycle()
@@ -849,12 +844,6 @@ fun SettingScreen(
     var showYouTubeAccountDialog by rememberSaveable {
         mutableStateOf(false)
     }
-    var showLoginSyncDialog by rememberSaveable {
-        mutableStateOf(false)
-    }
-    var showLibrarySyncDialog by rememberSaveable {
-        mutableStateOf(false)
-    }
     var showThirdPartyLibraries by rememberSaveable {
         mutableStateOf(false)
     }
@@ -873,14 +862,12 @@ fun SettingScreen(
     // against it through LocalSettingSearch, so nothing below has to know the search exists.
     var searchQuery by rememberSaveable { mutableStateOf("") }
     val searchText = remember(searchQuery) { searchKey(searchQuery.trim()) }
-    // The toolbar is part of the list and scrolls away with it; a pinned, frosted copy takes over
-    // once the Devices group has gone under it — Playlist's and Artist's way. The group's height
-    // (top padding, header, card) is the scroll that carries it fully under the bar.
-    var devicesGroupHeightPx by remember { mutableIntStateOf(0) }
+    // The toolbar is part of the list and scrolls away with it; the frosted copy takes over
+    // as soon as the settings list starts scrolling.
     val showPinnedBar by remember {
         derivedStateOf {
             settingListState.firstVisibleItemIndex > 0 ||
-                settingListState.firstVisibleItemScrollOffset > devicesGroupHeightPx
+                settingListState.firstVisibleItemScrollOffset > 0
         }
     }
     // The list's side margin, which the in-list toolbar stretches back across.
@@ -955,55 +942,6 @@ fun SettingScreen(
                             title = stringResource(Res.string.tips_show_again),
                             subtitle = stringResource(Res.string.tips_show_again_info),
                             onClick = { tipCoordinator.showAgain() },
-                        )
-                    }
-                    // Above every section, and inside item 0 rather than an item of its own, for the
-                    // glow reason above.
-                    SettingGroup(
-                        title = stringResource(Res.string.login_sync_section),
-                        modifier = Modifier.onSizeChanged { devicesGroupHeightPx = it.height },
-                    ) {
-                        val syncPeer = librarySyncState.peers.firstOrNull()
-                        FeatureTip("settings_devices") {
-                            SettingItem(
-                                title =
-                                    stringResource(
-                                        if (getPlatform() == Platform.Android || getPlatform() == Platform.iOS) Res.string.login_sync_android_title else Res.string.login_sync_desktop_title,
-                                    ),
-                                subtitle =
-                                    when {
-                                        getPlatform() != Platform.Android && getPlatform() != Platform.iOS -> stringResource(Res.string.login_sync_desktop_description)
-                                        syncPeer != null -> stringResource(Res.string.library_sync_send_logins_paired, syncPeer.name)
-                                        else -> stringResource(Res.string.login_sync_android_description)
-                                    },
-                                onClick = { showLoginSyncDialog = true },
-                            )
-                        }
-                        SettingItem(
-                            title = stringResource(Res.string.library_sync_title),
-                            subtitle =
-                                when {
-                                    librarySyncState.problem == LibrarySyncProblem.WINDOWS_PUBLIC_NETWORK -> {
-                                        stringResource(Res.string.library_sync_windows_public)
-                                    }
-
-                                    syncPeer == null -> {
-                                        stringResource(
-                                            if (getPlatform() == Platform.Android || getPlatform() == Platform.iOS) {
-                                                Res.string.library_sync_not_paired_android
-                                            } else {
-                                                Res.string.library_sync_not_paired_desktop
-                                            },
-                                        )
-                                    }
-
-                                    else -> {
-                                        val names = librarySyncState.peers.joinToString { it.name }
-                                        librarySyncState.lastSyncAt?.let { stringResource(Res.string.library_sync_peer_synced, names, syncedAgo(it)) }
-                                            ?: stringResource(Res.string.library_sync_peer_not_synced, names)
-                                    }
-                                },
-                            onClick = { showLibrarySyncDialog = true },
                         )
                     }
                     SettingGroup(title = stringResource(Res.string.user_interface)) {
@@ -3364,12 +3302,6 @@ fun SettingScreen(
                 }
             },
         )
-    }
-    if (showLoginSyncDialog) {
-        LoginSyncDialog(onDismiss = { showLoginSyncDialog = false })
-    }
-    if (showLibrarySyncDialog) {
-        LibrarySyncDialog(onDismiss = { showLibrarySyncDialog = false })
     }
     if (showYouTubeAccountDialog) {
         BasicAlertDialog(
