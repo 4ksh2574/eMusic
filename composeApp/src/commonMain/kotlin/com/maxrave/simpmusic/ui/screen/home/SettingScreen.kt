@@ -174,6 +174,7 @@ import com.axo.emusic.ui.component.ActionButton
 import com.axo.emusic.ui.component.AmbientThemeGlow
 import com.axo.emusic.ui.component.BlockedContentSheet
 import com.axo.emusic.ui.component.CenterLoadingBox
+import com.axo.emusic.ui.component.CreatorFooter
 import com.axo.emusic.ui.component.LoadingDialog
 import com.axo.emusic.ui.component.LocalSettingSearch
 import com.axo.emusic.ui.component.LyricsSourcesSheet
@@ -3237,6 +3238,9 @@ fun SettingScreen(
                         },
                     )
                 }
+            }
+            item(key = "creator_footer") {
+                CreatorFooter()
             }
         }
     }
