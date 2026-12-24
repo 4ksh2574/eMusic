@@ -144,9 +144,9 @@
     <string name="buy_me_a_coffee">Buy me a coffee</string>
     <string name="developer_blog">Блог на разработчика</string>
     <string name="developer_blog_tagline">Бележки от разработката, ръководства &amp; задкулисие</string>
-    <string name="blog_promo_title">Нещо ново от разработчика</string>
-    <string name="blog_promo_message">Току-що пуснах блога на eMusic на simpmusic.org — разказвам историята зад eMusic, пиша задълбочени статии за музикални технологии и инженерни бележки. Прочети го, ако ти е интересно ✨</string>
-    <string name="visit_blog">Към блога</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">PayPal</string>
     <string name="title">Заглавие</string>
     <string name="custom_order">Персонализирана поръчка</string>
@@ -615,8 +615,8 @@
     <string name="contributor_name">Име на сътрудника</string>
     <string name="contributor_email">Имейл на сътрудника</string>
     <string name="anonymous">Анонимен</string>
-    <string name="simpmusic_lyrics">SimpMusic Lyrics</string>
-    <string name="lyrics_provider_simpmusic">Текст от SimpMusic Lyrics</string>
+    <string name="simpmusic_lyrics">eMusic Lyrics</string>
+    <string name="lyrics_provider_simpmusic">Текст от eMusic Lyrics</string>
     <string name="backup_in_progress">Създаване на резервно копие</string>
     <string name="restore_in_progress">Възстановяване</string>
     <string name="backup_downloaded">Резервно копие на изтеглените данни</string>
@@ -806,7 +806,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Импортиране на плейлисти</string>
     <string name="import_playlists_from_other_apps">Импортирай плейлисти от друго приложение</string>
-    <string name="import_data_intro">Импортирането добавя плейлисти, преобразувани от Spotify, Apple Music или друго клиентско приложение за YT Music, включително плейлисти и албуми от връзка към Spotify или Apple Music.\nИнструмент за преобразуване: https://www.simpmusic.org/tools\nВ eMusic могат да се импортират само файлове с плейлисти в нашия собствен формат</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">Четене на файла…</string>
     <string name="import_progress_matching">Търсене на песни в YouTube Music: %1$d от %2$d</string>
     <string name="import_progress_songs">%1$d от %2$d песни</string>
@@ -814,7 +814,7 @@
     <string name="import_result_not_found">%1$d песни не бяха намерени в YouTube Music и са пропуснати.</string>
     <string name="import_result_skipped">%1$d записа са пропуснати, защото песента им липсва във файла.</string>
     <string name="import_failed">Импортирането не успя</string>
-    <string name="import_invalid_file">Този файл не е валиден файл за импортиране в eMusic. Първо преобразувай библиотеката си на simpmusic.org.</string>
+    <string name="import_invalid_file">This file is not a valid eMusic import file. Export a compatible playlist file first.</string>
     <string name="analytics">Статистика</string>
     <string name="select_all">Избери всички</string>
     <string name="n_selected">%1$d избрани</string>
