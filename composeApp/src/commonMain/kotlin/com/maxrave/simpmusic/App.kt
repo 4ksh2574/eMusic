@@ -204,7 +204,6 @@ fun App(
     val nowPlayingData by viewModel.nowPlayingState.collectAsStateWithLifecycle()
     val updateData by viewModel.updateResponse.collectAsStateWithLifecycle()
     val intent by viewModel.intent.collectAsStateWithLifecycle()
-    val showNotificationPermissionDialog by viewModel.showNotificationPermissionDialog.collectAsStateWithLifecycle()
     val youTubeSessionExpired by viewModel.youTubeSessionExpired.collectAsStateWithLifecycle()
     // Every time the app comes on screen; the ViewModel stops asking once it has an answer.
     LifecycleEventEffect(Lifecycle.Event.ON_START) { viewModel.checkYouTubeSession() }
@@ -1186,54 +1185,35 @@ fun App(
                     )
                 }
 
-                if (showNotificationPermissionDialog || showDesktopNotificationPermissionDialog) {
+                // Desktop-only notification settings help. Android uses the native permission
+                // request once and does not show a recurring in-app reminder.
+                if (showDesktopNotificationPermissionDialog) {
                     var doNotShowAgain by remember { mutableStateOf(false) }
                     val dismissPermissionDialog = {
-                        if (showDesktopNotificationPermissionDialog) {
-                            onDismissDesktopNotificationPermissionDialog(doNotShowAgain)
-                        } else {
-                            viewModel.dismissNotificationPermissionDialog(doNotShowAgain)
-                        }
+                        onDismissDesktopNotificationPermissionDialog(doNotShowAgain)
                     }
                     AlertDialog(
-                        onDismissRequest = {
-                            dismissPermissionDialog()
-                        },
+                        onDismissRequest = dismissPermissionDialog,
                         confirmButton = {
                             TextButton(
                                 onClick = {
-                                    if (showDesktopNotificationPermissionDialog) {
-                                        onOpenDesktopNotificationSettings(doNotShowAgain)
-                                    } else {
-                                        viewModel.dismissNotificationPermissionDialog(doNotShowAgain)
-                                    }
+                                    onOpenDesktopNotificationSettings(doNotShowAgain)
                                 },
                             ) {
                                 Text(
-                                    stringResource(
-                                        if (showDesktopNotificationPermissionDialog) {
-                                            Res.string.settings
-                                        } else {
-                                            Res.string.yes
-                                        },
-                                    ),
+                                    stringResource(Res.string.settings),
                                     style = typo().bodySmall,
                                 )
                             }
                         },
-                        dismissButton =
-                            if (showDesktopNotificationPermissionDialog) {
-                                {
-                                    TextButton(onClick = dismissPermissionDialog) {
-                                        Text(
-                                            stringResource(Res.string.cancel),
-                                            style = typo().bodySmall,
-                                        )
-                                    }
-                                }
-                            } else {
-                                null
-                            },
+                        dismissButton = {
+                            TextButton(onClick = dismissPermissionDialog) {
+                                Text(
+                                    stringResource(Res.string.cancel),
+                                    style = typo().bodySmall,
+                                )
+                            }
+                        },
                         title = {
                             Text(
                                 stringResource(Res.string.notification),
@@ -1267,8 +1247,7 @@ fun App(
                             }
                         },
                     )
-                }
-            },
+                }            },
         )
     }
 }
