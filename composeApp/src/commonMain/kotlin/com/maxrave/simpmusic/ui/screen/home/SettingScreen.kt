@@ -322,7 +322,6 @@ import com.axo.emusic.composeapp.generated.resources.text_size_large
 import com.axo.emusic.composeapp.generated.resources.text_size_small
 import com.axo.emusic.composeapp.generated.resources.usage_statistics
 import com.axo.emusic.composeapp.generated.resources.usage_statistics_description
-import com.maxrave.domain.utils.Telemetry
 import com.axo.emusic.composeapp.generated.resources.auto_download_liked_songs
 import com.axo.emusic.composeapp.generated.resources.auto_download_liked_songs_description
 import com.axo.emusic.composeapp.generated.resources.backup
@@ -735,7 +734,6 @@ fun SettingScreen(
     val offlineOnly by viewModel.offlineOnly.collectAsStateWithLifecycle()
     val mobileQuality by viewModel.mobileQuality.collectAsStateWithLifecycle()
     val autoCheckUpdate by viewModel.autoCheckUpdate.collectAsStateWithLifecycle()
-    val usageStatistics by viewModel.usageStatistics.collectAsStateWithLifecycle()
     val aiProvider by viewModel.aiProvider.collectAsStateWithLifecycle()
     // Stored provider → its name, in the order the picker lists them: OpenAI and Gemini, the presets,
     // then the compatible endpoint the user configures.
@@ -2576,25 +2574,6 @@ fun SettingScreen(
             item(key = "backup") {
                 SettingGroup(
                     title = stringResource(Res.string.backup),
-                    footer = {
-                        val beforeUrl = stringResource(Res.string.import_data_intro).substringBefore("https://www.simpmusic.org/tools")
-                        val afterUrl = stringResource(Res.string.import_data_intro).substringAfter("https://www.simpmusic.org/tools")
-                        Text(
-                            buildAnnotatedString {
-                                append(beforeUrl)
-                                withLink(
-                                    LinkAnnotation.Url(
-                                        "https://www.simpmusic.org/tools",
-                                        TextLinkStyles(style = SpanStyle(color = MaterialTheme.colorScheme.primary)),
-                                    ),
-                                ) {
-                                    append("https://www.simpmusic.org/tools")
-                                }
-                                append(afterUrl)
-                            },
-                            style = typo().bodySmall,
-                        )
-                    },
                 ) {
                     SettingItem(
                         title = stringResource(Res.string.backup_downloaded),
@@ -2748,21 +2727,13 @@ fun SettingScreen(
                         subtitle = stringResource(Res.string.auto_check_for_update_description),
                         switch = (autoCheckUpdate to { viewModel.setAutoCheckUpdate(it) }),
                     )
-                    // Only builds that can report have the switch: FOSS installs no sink.
-                    if (Telemetry.isAvailable) {
-                        SettingItem(
-                            title = stringResource(Res.string.usage_statistics),
-                            subtitle = stringResource(Res.string.usage_statistics_description),
-                            switch = (usageStatistics to { viewModel.setUsageStatistics(it) }),
-                        )
-                    }
                     SettingItem(
                         title = stringResource(Res.string.update_channel),
                         subtitle =
                             if (updateChannel == DataStoreManager.FDROID) {
                                 "F-Droid"
                             } else {
-                                "SimpMusic GitHub Release"
+                                "eMusic GitHub Release"
                             },
                         onClick = {
                             viewModel.setAlertData(
@@ -2802,14 +2773,14 @@ fun SettingScreen(
                         title = stringResource(Res.string.author),
                         subtitle = stringResource(Res.string.maxrave_dev),
                         onClick = {
-                            uriHandler.openUri("https://github.com/maxrave-dev")
+                            uriHandler.openUri("https://github.com/4ksh2574")
                         },
                     )
                     SettingItem(
                         title = stringResource(Res.string.follow_me_on_x),
-                        subtitle = "@maxrave_dev",
+                        subtitle = "@4ksh2574",
                         onClick = {
-                            uriHandler.openUri("https://x.com/maxrave_dev")
+                            uriHandler.openUri("https://x.com/4ksh2574")
                         },
                     )
                     SettingItem(
