@@ -174,7 +174,6 @@ import com.axo.emusic.ui.component.ActionButton
 import com.axo.emusic.ui.component.AmbientThemeGlow
 import com.axo.emusic.ui.component.BlockedContentSheet
 import com.axo.emusic.ui.component.CenterLoadingBox
-import com.axo.emusic.ui.component.EndOfPage
 import com.axo.emusic.ui.component.LoadingDialog
 import com.axo.emusic.ui.component.LocalSettingSearch
 import com.axo.emusic.ui.component.LyricsSourcesSheet
@@ -3238,9 +3237,6 @@ fun SettingScreen(
                         },
                     )
                 }
-            }
-            item(key = "end") {
-                EndOfPage(withoutCredit = true)
             }
         }
     }
