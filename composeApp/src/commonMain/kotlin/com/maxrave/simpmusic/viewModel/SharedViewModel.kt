@@ -296,9 +296,6 @@ class SharedViewModel(
     private val _intent: MutableStateFlow<GenericIntent?> = MutableStateFlow(null)
     val intent: StateFlow<GenericIntent?> = _intent
 
-    private val _showNotificationPermissionDialog = MutableStateFlow(false)
-    val showNotificationPermissionDialog: StateFlow<Boolean> = _showNotificationPermissionDialog
-
     private val _isOfficialBuild = MutableStateFlow(true)
     val isOfficialBuild: StateFlow<Boolean> = _isOfficialBuild
 
@@ -1012,17 +1009,6 @@ class SharedViewModel(
             } else {
                 makeToast(getString(Res.string.discord_login_failed))
             }
-        }
-    }
-
-    fun showNotificationPermissionDialog() {
-        _showNotificationPermissionDialog.value = true
-    }
-
-    fun dismissNotificationPermissionDialog(doNotShowAgain: Boolean) {
-        _showNotificationPermissionDialog.value = false
-        if (doNotShowAgain) {
-            putString("notification_permission_do_not_ask", "true")
         }
     }
 
