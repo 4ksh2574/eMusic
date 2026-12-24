@@ -144,9 +144,9 @@
     <string name="buy_me_a_coffee">Compra'm un cafè</string>
     <string name="developer_blog">Blog del desenvolupador</string>
     <string name="developer_blog_tagline">Llegir notes de desenvolupament, tutorials &amp; continguts entre bastidors</string>
-    <string name="blog_promo_title">Novetats del desenvolupador</string>
-    <string name="blog_promo_message">Acabo de llançar el blog de eMusic a simpmusic.org — hi comparteixo la història de eMusic, articles a fons sobre tecnologia musical i notes d'enginyeria. Doni-hi un cop d'ull si té curiositat ✨</string>
-    <string name="visit_blog">Visita el blog</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">PayPal</string>
     <string name="title">Títol</string>
     <string name="custom_order">Ordre personalitzat</string>
@@ -615,8 +615,8 @@
     <string name="contributor_name">Nom de contribuïdor</string>
     <string name="contributor_email">Email de contribuïdor</string>
     <string name="anonymous">Anònim</string>
-    <string name="simpmusic_lyrics">SimpMusic Lyrics</string>
-    <string name="lyrics_provider_simpmusic">Lletra de cançó proporcionada per SimpMusic Lyrics</string>
+    <string name="simpmusic_lyrics">eMusic Lyrics</string>
+    <string name="lyrics_provider_simpmusic">Lletra de cançó proporcionada per eMusic Lyrics</string>
     <string name="backup_in_progress">Còpia de seguretat en progrés</string>
     <string name="restore_in_progress">Restauració en progrés</string>
     <string name="backup_downloaded">Fer una còpia de seguretat de les dades descarregades</string>
@@ -806,7 +806,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Importa llistes de reproducció</string>
     <string name="import_playlists_from_other_apps">Importa llistes de reproducció d'una altra aplicació</string>
-    <string name="import_data_intro">La importació afegeix llistes de reproducció convertides des de Spotify, Apple Music o una altra aplicació client de YT Music, incloses llistes i àlbums des d'un enllaç de Spotify o Apple Music.\nEina de conversió: https://www.simpmusic.org/tools\nA eMusic només es poden importar fitxers de llistes de reproducció en el nostre propi format</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">S'està llegint el fitxer…</string>
     <string name="import_progress_matching">Cercant cançons a YouTube Music: %1$d de %2$d</string>
     <string name="import_progress_songs">%1$d de %2$d cançons</string>
@@ -814,7 +814,7 @@
     <string name="import_result_not_found">No s'han trobat %1$d cançons a YouTube Music i s'han omès.</string>
     <string name="import_result_skipped">S'han omès %1$d entrades perquè la cançó no era al fitxer.</string>
     <string name="import_failed">La importació ha fallat</string>
-    <string name="import_invalid_file">Aquest fitxer no és un fitxer d'importació vàlid de eMusic. Converteixi primer la biblioteca a simpmusic.org.</string>
+    <string name="import_invalid_file">This file is not a valid eMusic import file. Export a compatible playlist file first.</string>
     <string name="analytics">Estadístiques</string>
     <string name="select_all">Selecciona-ho tot</string>
     <string name="n_selected">%1$d seleccionats</string>
