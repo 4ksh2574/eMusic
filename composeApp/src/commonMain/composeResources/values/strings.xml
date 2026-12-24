@@ -151,7 +151,7 @@
     <string name="about_us">About us</string>
     <string name="version">Version</string>
     <string name="github">Github</string>
-    <string name="maxrave_dev">eMusic</string>
+    <string name="maxrave_dev">Λκsη Sαnκηyααn</string>
     <string name="follow_me_on_x">Follow me on X</string>
     <string name="buy_me_a_coffee">Buy me a coffee</string>
     <string name="developer_blog">Developer Blog</string>
@@ -983,7 +983,7 @@ Maintained by Λκsη Sηαrmα.</string>
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Import playlists</string>
     <string name="import_playlists_from_other_apps">Import playlists from another app</string>
-    <string name="import_data_intro">Import brings in playlists converted from Spotify, Apple Music or another YT Music client app, including playlists and albums from a Spotify or Apple Music link.\nUse a compatible playlist converter to prepare your file.\nIn eMusic, only playlist files in our own format can be imported</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">Reading file…</string>
     <string name="import_progress_matching">Finding songs on YouTube Music: %1$d of %2$d</string>
     <string name="import_progress_songs">%1$d of %2$d songs</string>
