@@ -240,8 +240,6 @@ import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
 import com.axo.emusic.composeapp.generated.resources.Res
 import com.axo.emusic.composeapp.generated.resources.help_and_feedback
-import com.axo.emusic.composeapp.generated.resources.help_reddit
-import com.axo.emusic.composeapp.generated.resources.help_reddit_description
 import com.axo.emusic.composeapp.generated.resources.help_report_bug
 import com.axo.emusic.composeapp.generated.resources.help_report_bug_description
 import com.axo.emusic.composeapp.generated.resources.app_icon_close_warning
@@ -954,11 +952,6 @@ fun SettingScreen(
                             title = stringResource(Res.string.help_report_bug),
                             subtitle = stringResource(Res.string.help_report_bug_description),
                             onClick = { uriHandler.openUri(HelpLinks.GITHUB_ISSUES) },
-                        )
-                        SettingItem(
-                            title = stringResource(Res.string.help_reddit),
-                            subtitle = stringResource(Res.string.help_reddit_description),
-                            onClick = { uriHandler.openUri(HelpLinks.REDDIT) },
                         )
                         SettingItem(
                             title = stringResource(Res.string.tips_turn_off),
