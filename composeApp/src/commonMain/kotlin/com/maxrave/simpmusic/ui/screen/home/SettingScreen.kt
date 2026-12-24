@@ -199,7 +199,6 @@ import com.axo.emusic.ui.icon.Error
 import com.axo.emusic.ui.icon.PeopleAlt
 import com.axo.emusic.ui.icon.PlaylistAdd
 import com.axo.emusic.ui.icon.SimpIcons
-import com.axo.emusic.ui.navigation.destination.home.AppLogDestination
 import com.axo.emusic.ui.navigation.destination.home.CreditDestination
 import com.axo.emusic.ui.navigation.destination.login.DiscordLoginDestination
 import com.axo.emusic.ui.navigation.destination.login.LastfmLoginDestination
@@ -350,9 +349,6 @@ import com.axo.emusic.composeapp.generated.resources.backup_downloaded
 import com.axo.emusic.composeapp.generated.resources.backup_downloaded_description
 import com.axo.emusic.composeapp.generated.resources.backup_frequency
 import com.axo.emusic.composeapp.generated.resources.balance_media_loudness
-import com.axo.emusic.composeapp.generated.resources.blog_notification_description
-import com.axo.emusic.composeapp.generated.resources.blog_notification_title
-import com.axo.emusic.composeapp.generated.resources.buy_me_a_coffee
 import com.axo.emusic.composeapp.generated.resources.cancel
 import com.axo.emusic.composeapp.generated.resources.animated_artwork_info
 import com.axo.emusic.composeapp.generated.resources.canvas_info
@@ -389,8 +385,6 @@ import com.axo.emusic.composeapp.generated.resources.daily
 import com.axo.emusic.composeapp.generated.resources.database
 import com.axo.emusic.composeapp.generated.resources.default_models
 import com.axo.emusic.composeapp.generated.resources.description_and_licenses
-import com.axo.emusic.composeapp.generated.resources.developer_blog
-import com.axo.emusic.composeapp.generated.resources.developer_blog_tagline
 import com.axo.emusic.composeapp.generated.resources.discord_integration
 import com.axo.emusic.composeapp.generated.resources.donation
 import com.axo.emusic.composeapp.generated.resources.downloaded_cache
@@ -715,7 +709,6 @@ fun SettingScreen(
     val smartDownloadsCount by viewModel.smartDownloadsCount.collectAsStateWithLifecycle()
     val keepYoutubePlaylistOffline by viewModel.keepYouTubePlaylistOffline.collectAsStateWithLifecycle()
     val localTrackingEnabled by viewModel.localTrackingEnabled.collectAsStateWithLifecycle(initialValue = false)
-    val blogNotificationEnabled by viewModel.blogNotificationEnabled.collectAsStateWithLifecycle()
     val combineLocalAndYouTubeLiked by viewModel.combineLocalAndYouTubeLiked.collectAsStateWithLifecycle()
     val playVideo by remember { viewModel.playVideoInsteadOfAudio.map { it == TRUE } }.collectAsStateWithLifecycle(initialValue = false)
     val radioAudioOnly by remember { viewModel.radioAudioOnly.map { it == TRUE } }.collectAsStateWithLifecycle(initialValue = false)
@@ -3238,27 +3231,6 @@ fun SettingScreen(
                         },
                     )
                     SettingItem(
-                        title = stringResource(Res.string.developer_blog),
-                        subtitle = stringResource(Res.string.developer_blog_tagline),
-                        onClick = {
-                            uriHandler.openUri("https://www.simpmusic.org/blogs")
-                        },
-                    )
-                    if (getPlatform() == Platform.Android || getPlatform() == Platform.iOS) {
-                        SettingItem(
-                            title = stringResource(Res.string.blog_notification_title),
-                            subtitle = stringResource(Res.string.blog_notification_description),
-                            switch = (blogNotificationEnabled to { viewModel.setBlogNotificationEnabled(it) }),
-                        )
-                    }
-                    SettingItem(
-                        title = stringResource(Res.string.buy_me_a_coffee),
-                        subtitle = stringResource(Res.string.donation),
-                        onClick = {
-                            uriHandler.openUri("https://github.com/sponsors/maxrave-dev")
-                        },
-                    )
-                    SettingItem(
                         title = stringResource(Res.string.third_party_libraries),
                         subtitle = stringResource(Res.string.description_and_licenses),
                         onClick = {
@@ -3267,19 +3239,8 @@ fun SettingScreen(
                     )
                 }
             }
-            item(key = "developer_option") {
-                SettingGroup(title = stringResource(Res.string.developer_option)) {
-                    SettingItem(
-                        title = stringResource(Res.string.app_log),
-                        subtitle = stringResource(Res.string.app_log_description),
-                        onClick = {
-                            navController.navigate(AppLogDestination)
-                        },
-                    )
-                }
-            }
             item(key = "end") {
-                EndOfPage()
+                EndOfPage(withoutCredit = true)
             }
         }
     }
