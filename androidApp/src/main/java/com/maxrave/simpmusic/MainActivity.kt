@@ -158,7 +158,6 @@ class MainActivity : AppCompatActivity() {
         // fetched lyrics, canvas and the AI translation once per leftover instance.
         if (!isFirstActivity) viewModel.countAppOpen()
         VersionManager.initialize()
-        checkForUpdate()
         if (viewModel.recreateActivity.value || viewModel.isServiceRunning) {
             viewModel.activityRecreateDone()
         } else {
@@ -226,6 +225,13 @@ class MainActivity : AppCompatActivity() {
                     scrim = Color.Transparent.toArgb(),
                 ),
         )
+        // Render the first frame before running optional startup work (updates, restore checks,
+        // WorkManager setup and permission prompts). These tasks must not delay the home screen.
+        setContent {
+            App(viewModel)
+        }
+
+        checkForUpdate()
         viewModel.checkIsRestoring()
         val request =
             PeriodicWorkRequestBuilder<NotifyWork>(
@@ -285,12 +291,7 @@ class MainActivity : AppCompatActivity() {
             }
         }
 
-        viewModel.getLocation()
-
         if (!BuildConfig.DEBUG) viewModel.checkOfficialBuild(packageName, signingCertSha256())
-        setContent {
-            App(viewModel)
-        }
     }
 
     override fun onDestroy() {
