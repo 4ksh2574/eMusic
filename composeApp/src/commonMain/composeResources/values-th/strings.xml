@@ -142,9 +142,9 @@
     <string name="buy_me_a_coffee">เลี้ยงกาแฟให้ฉัน</string>
     <string name="developer_blog">บล็อกนักพัฒนา</string>
     <string name="developer_blog_tagline">อ่านบันทึกจากผู้พัฒนา บทแนะนำ &amp; เบื้องหลังการทำงาน</string>
-    <string name="blog_promo_title">สิ่งใหม่จากผู้พัฒนา</string>
-    <string name="blog_promo_message">ฉันเพิ่งเปิดบล็อก eMusic ที่ simpmusic.org — แบ่งปันเรื่องราวเบื้องหลัง eMusic เจาะลึกเทคโนโลยีดนตรี และบันทึกด้านวิศวกรรม ลองอ่านดูถ้าคุณสนใจ ✨</string>
-    <string name="visit_blog">เยี่ยมชมบล็อก</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">PayPal</string>
     <string name="title">ชื่อ</string>
     <string name="custom_order">กำหนดลำดับเอง</string>
@@ -230,8 +230,8 @@
     <string name="skip_sponsor_part_of_video">ข้ามส่วนผู้สนับสนุนของวิดีโอ</string>
     <string name="customactivityoncrash_error_activity_error_occurred_explanation">เกิดข้อผิดพลาดที่ไม่คาดคิด ขออภัยในความไม่สะดวก</string>
     <string name="customactivityoncrash_error_activity_restart_app">รีสตาร์ทแอป</string>
-    <string name="help_build_lyrics_database">มีส่วนร่วมในการสร้างฐานข้อมูลเนื้อเพลงกับ SimpMusic Lyrics</string>
-    <string name="help_build_lyrics_database_description">อัปโหลดเนื้อเพลงที่คุณบันทึกไว้ไปยังฐานข้อมูล SimpMusic Lyrics</string>
+    <string name="help_build_lyrics_database">มีส่วนร่วมในการสร้างฐานข้อมูลเนื้อเพลงกับ eMusic Lyrics</string>
+    <string name="help_build_lyrics_database_description">อัปโหลดเนื้อเพลงที่คุณบันทึกไว้ไปยังฐานข้อมูล eMusic Lyrics</string>
     <string name="customactivityoncrash_error_activity_close_app">ปิดแอป</string>
     <string name="customactivityoncrash_error_activity_error_details">รายละเอียดข้อผิดพลาด</string>
     <string name="customactivityoncrash_error_activity_error_details_title">รายละเอียดข้อผิดพลาด</string>
@@ -612,8 +612,8 @@
     <string name="contributor_name">ชื่อผู้มีส่วนร่วม</string>
     <string name="contributor_email">อีเมลผู้ร่วมสนับสนุน</string>
     <string name="anonymous">ไม่ระบุชื่อ</string>
-    <string name="simpmusic_lyrics">SimpMusic Lyrics</string>
-    <string name="lyrics_provider_simpmusic">เนื้อเพลงจัดทำโดย SimpMusic Lyrics</string>
+    <string name="simpmusic_lyrics">eMusic Lyrics</string>
+    <string name="lyrics_provider_simpmusic">เนื้อเพลงจัดทำโดย eMusic Lyrics</string>
     <string name="backup_in_progress">กำลังสำรองข้อมูล</string>
     <string name="restore_in_progress">การกู้คืนกำลังดำเนินการ</string>
     <string name="backup_downloaded">สำรองข้อมูลที่ดาวน์โหลด</string>
@@ -803,7 +803,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">นำเข้าเพลย์ลิสต์</string>
     <string name="import_playlists_from_other_apps">นำเข้าเพลย์ลิสต์จากแอปอื่น</string>
-    <string name="import_data_intro">การนำเข้าจะนำเพลย์ลิสต์ที่แปลงมาจาก Spotify, Apple Music หรือแอปไคลเอนต์ YT Music อื่นเข้ามา รวมถึงเพลย์ลิสต์และอัลบั้มจากลิงก์ Spotify หรือ Apple Music\nเครื่องมือแปลง: https://www.simpmusic.org/tools\nใน eMusic นำเข้าได้เฉพาะไฟล์เพลย์ลิสต์ในรูปแบบของเราเท่านั้น</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">กำลังอ่านไฟล์...</string>
     <string name="import_progress_matching">กำลังค้นหาเพลงใน YouTube Music: %1$d จาก %2$d</string>
     <string name="import_progress_songs">%1$d จาก %2$d เพลง</string>
@@ -811,7 +811,7 @@
     <string name="import_result_not_found">ไม่พบ %1$d เพลงใน YouTube Music จึงไม่ได้นำเข้า</string>
     <string name="import_result_skipped">ข้าม %1$d รายการเพราะไม่มีเพลงนั้นในไฟล์</string>
     <string name="import_failed">นำเข้าไม่สำเร็จ</string>
-    <string name="import_invalid_file">ไฟล์นี้ไม่ใช่ไฟล์นำเข้า eMusic ที่ถูกต้อง โปรดแปลงคลังเพลงของคุณที่ simpmusic.org ก่อน</string>
+    <string name="import_invalid_file">This file is not a valid eMusic import file. Export a compatible playlist file first.</string>
     <string name="analytics">การวิเคราะห์</string>
     <string name="select_all">เลือกทั้งหมด</string>
     <string name="n_selected">เลือกแล้ว %1$d รายการ</string>
