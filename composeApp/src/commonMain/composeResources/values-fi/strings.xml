@@ -144,9 +144,9 @@
     <string name="buy_me_a_coffee">Osta minulle kahvi</string>
     <string name="developer_blog">Kehittäjän blogi</string>
     <string name="developer_blog_tagline">Kehitysmuistiinpanoja, ohjeita &amp; kulissien takaa</string>
-    <string name="blog_promo_title">Uutta kehittäjältä</string>
-    <string name="blog_promo_message">Julkaisin juuri eMusic-blogin osoitteessa simpmusic.org — kerron siellä eMusicin taustoista, kirjoitan syvällisesti musiikkiteknologiasta ja jaan teknisiä muistiinpanoja. Kurkkaa, jos kiinnostaa ✨</string>
-    <string name="visit_blog">Siirry blogiin</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">PayPal</string>
     <string name="title">Otsikko</string>
     <string name="custom_order">Mukautettu järjestys</string>
@@ -232,8 +232,8 @@
     <string name="skip_sponsor_part_of_video">Ohita videon sponsoriosa</string>
     <string name="customactivityoncrash_error_activity_error_occurred_explanation">Tapahtui odottamaton virhe. Pahoittelemme.</string>
     <string name="customactivityoncrash_error_activity_restart_app">Käynnistä sovellus uudelleen</string>
-    <string name="help_build_lyrics_database">Auta SimpMusic Lyricsiä kasvattamaan sanoitustietokantaa</string>
-    <string name="help_build_lyrics_database_description">Lähetä tallentamasi sanoitukset SimpMusic Lyricsin tietokantaan</string>
+    <string name="help_build_lyrics_database">Auta eMusic Lyricsiä kasvattamaan sanoitustietokantaa</string>
+    <string name="help_build_lyrics_database_description">Lähetä tallentamasi sanoitukset eMusic Lyricsin tietokantaan</string>
     <string name="customactivityoncrash_error_activity_close_app">Sulje sovellus</string>
     <string name="customactivityoncrash_error_activity_error_details">Virhetiedot</string>
     <string name="customactivityoncrash_error_activity_error_details_title">Virhetiedot</string>
@@ -615,8 +615,8 @@
     <string name="contributor_name">Osallistujan nimi</string>
     <string name="contributor_email">Osallistujan sähköposti</string>
     <string name="anonymous">Nimetön</string>
-    <string name="simpmusic_lyrics">SimpMusic Lyrics</string>
-    <string name="lyrics_provider_simpmusic">Sanoitukset: SimpMusic Lyrics</string>
+    <string name="simpmusic_lyrics">eMusic Lyrics</string>
+    <string name="lyrics_provider_simpmusic">Sanoitukset: eMusic Lyrics</string>
     <string name="backup_in_progress">Varmuuskopiointi käynnissä</string>
     <string name="restore_in_progress">Palautus käynnissä</string>
     <string name="backup_downloaded">Varmuuskopioi ladatut tiedot</string>
@@ -806,7 +806,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Tuo soittolistoja</string>
     <string name="import_playlists_from_other_apps">Tuo soittolistoja toisesta sovelluksesta</string>
-    <string name="import_data_intro">Tuonti tuo soittolistoja, jotka on muunnettu Spotifysta, Apple Musicista tai muusta YT Music -sovelluksesta, mukaan lukien soittolistat ja albumit Spotify- tai Apple Music -linkistä.\nMuunnostyökalu: https://www.simpmusic.org/tools\neMusiciin voi tuoda vain omassa muodossamme olevia soittolistatiedostoja</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">Luetaan tiedostoa…</string>
     <string name="import_progress_matching">Haetaan kappaleita YouTube Musicista: %1$d / %2$d</string>
     <string name="import_progress_songs">%1$d / %2$d kappaletta</string>
@@ -814,7 +814,7 @@
     <string name="import_result_not_found">%1$d kappaletta ei löytynyt YouTube Musicista, joten ne jätettiin pois.</string>
     <string name="import_result_skipped">%1$d merkintää ohitettiin, koska niiden kappale puuttui tiedostosta.</string>
     <string name="import_failed">Tuonti epäonnistui</string>
-    <string name="import_invalid_file">Tämä ei ole kelvollinen eMusic-tuontitiedosto. Muunna kirjastosi ensin osoitteessa simpmusic.org.</string>
+    <string name="import_invalid_file">This file is not a valid eMusic import file. Export a compatible playlist file first.</string>
     <string name="analytics">Tilastot</string>
     <string name="select_all">Valitse kaikki</string>
     <string name="n_selected">%1$d valittu</string>
