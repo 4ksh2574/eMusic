@@ -144,9 +144,9 @@
     <string name="buy_me_a_coffee">Bana bir kahve ısmarla</string>
     <string name="developer_blog">Geliştirici Günlüğü</string>
     <string name="developer_blog_tagline">Geliştirici notlarını, eğitim videolarını ve perde arkası bilgilerini okuyun &amp;</string>
-    <string name="blog_promo_title">Geliştiriciden yeni şeyler</string>
-    <string name="blog_promo_message">eMusic blogunu simpmusic.org'da yayına aldım; burada eMusic’in ardındaki hikâyeyi, müzik teknolojileri üzerine derinlemesine incelemeleri ve mühendislik notlarımı paylaşıyorum. Merak ediyorsanız bir göz atın! ✨</string>
-    <string name="visit_blog">Blog'u ziyaret et</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">PayPal</string>
     <string name="title">Başlık</string>
     <string name="custom_order">Özel sipariş</string>
@@ -806,7 +806,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Çalma listelerini içe aktar</string>
     <string name="import_playlists_from_other_apps">Başka uygulamadan çalma listeleri aktar</string>
-    <string name="import_data_intro">İçe aktarma, Spotify, Apple Music veya başka bir YT Music istemci uygulamasından dönüştürülmüş çalma listelerini, Spotify ya da Apple Music bağlantısındaki çalma listeleri ve albümler dahil getirir.\nDönüştürme aracı: https://www.simpmusic.org/tools\neMusic'te yalnızca kendi biçimimizdeki çalma listesi dosyaları içe aktarılabilir</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">Dosya okunuyor...</string>
     <string name="import_progress_matching">YouTube Music'te şarkılar aranıyor: %1$d / %2$d</string>
     <string name="import_progress_songs">%1$d / %2$d şarkı</string>
@@ -814,7 +814,7 @@
     <string name="import_result_not_found">%1$d şarkı YouTube Music'te bulunamadı ve dışarıda bırakıldı.</string>
     <string name="import_result_skipped">%1$d şarkının dosyası olmaması nedeniyle atlandı.</string>
     <string name="import_failed">Aktarma tamamlanmadı</string>
-    <string name="import_invalid_file">Bu dosya geçerli bir eMusic içe aktarma dosyası değil. Önce kitaplığınızı simpmusic.org'da dönüştürün.</string>
+    <string name="import_invalid_file">This file is not a valid eMusic import file. Export a compatible playlist file first.</string>
     <string name="analytics">İstatistikler</string>
     <string name="select_all">Tümünü seç</string>
     <string name="n_selected">%1$d seçildi</string>
