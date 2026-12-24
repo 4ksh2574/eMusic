@@ -320,8 +320,6 @@ import com.axo.emusic.composeapp.generated.resources.text_size
 import com.axo.emusic.composeapp.generated.resources.text_size_default
 import com.axo.emusic.composeapp.generated.resources.text_size_large
 import com.axo.emusic.composeapp.generated.resources.text_size_small
-import com.axo.emusic.composeapp.generated.resources.usage_statistics
-import com.axo.emusic.composeapp.generated.resources.usage_statistics_description
 import com.axo.emusic.composeapp.generated.resources.auto_download_liked_songs
 import com.axo.emusic.composeapp.generated.resources.auto_download_liked_songs_description
 import com.axo.emusic.composeapp.generated.resources.backup
@@ -395,7 +393,6 @@ import com.axo.emusic.composeapp.generated.resources.help_build_lyrics_database
 import com.axo.emusic.composeapp.generated.resources.help_build_lyrics_database_description
 import com.axo.emusic.composeapp.generated.resources.http
 import com.axo.emusic.composeapp.generated.resources.import_data
-import com.axo.emusic.composeapp.generated.resources.import_data_intro
 import com.axo.emusic.composeapp.generated.resources.import_failed
 import com.axo.emusic.composeapp.generated.resources.import_playlists_from_other_apps
 import com.axo.emusic.composeapp.generated.resources.import_progress_matching
