@@ -144,9 +144,9 @@
     <string name="buy_me_a_coffee">Bjud mig på en kaffe</string>
     <string name="developer_blog">Utvecklarblogg</string>
     <string name="developer_blog_tagline">Läs utvecklarens anteckningar, guider och berättelser om arbetet bakom kulisserna</string>
-    <string name="blog_promo_title">Nytt från utvecklaren</string>
-    <string name="blog_promo_message">Jag har precis startat eMusic-bloggen på simpmusic.org. Där berättar jag om hur eMusic kom till, fördjupar mig i musikteknik och delar anteckningar från utvecklingen. Ta en titt om du är nyfiken ✨</string>
-    <string name="visit_blog">Besök bloggen</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">PayPal</string>
     <string name="title">Titel</string>
     <string name="custom_order">Egen ordning</string>
@@ -615,8 +615,8 @@
     <string name="contributor_name">Bidragsgivarens namn</string>
     <string name="contributor_email">Bidragsgivarens e-postadress</string>
     <string name="anonymous">Anonym</string>
-    <string name="simpmusic_lyrics">SimpMusic Lyrics</string>
-    <string name="lyrics_provider_simpmusic">Låttexter tillhandahålls av SimpMusic Lyrics</string>
+    <string name="simpmusic_lyrics">eMusic Lyrics</string>
+    <string name="lyrics_provider_simpmusic">Låttexter tillhandahålls av eMusic Lyrics</string>
     <string name="backup_in_progress">Säkerhetskopiering pågår</string>
     <string name="restore_in_progress">Återställning pågår</string>
     <string name="backup_downloaded">Säkerhetskopiera hämtade data</string>
@@ -806,7 +806,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Importera spellistor</string>
     <string name="import_playlists_from_other_apps">Importera spellistor från en annan app</string>
-    <string name="import_data_intro">Du kan importera spellistor som konverterats från Spotify, Apple Music eller en annan YouTube Music-klient, inklusive spellistor och album från en Spotify- eller Apple Music-länk.\nKonverteringsverktyg: https://www.simpmusic.org/tools\nI eMusic kan bara spellistfiler i vårt eget format importeras</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">Läser filen…</string>
     <string name="import_progress_matching">Söker efter låtar på YouTube Music: %1$d av %2$d</string>
     <string name="import_progress_songs">Låtar: %1$d av %2$d</string>
@@ -814,7 +814,7 @@
     <string name="import_result_not_found">%1$d låtar hittades inte på YouTube Music och utelämnades.</string>
     <string name="import_result_skipped">Poster som hoppades över eftersom motsvarande låt saknades i filen: %1$d.</string>
     <string name="import_failed">Importen misslyckades</string>
-    <string name="import_invalid_file">Filen är inte en giltig eMusic-importfil. Konvertera först ditt bibliotek på simpmusic.org.</string>
+    <string name="import_invalid_file">This file is not a valid eMusic import file. Export a compatible playlist file first.</string>
     <string name="analytics">Statistik</string>
     <string name="select_all">Markera alla</string>
     <string name="n_selected">Markerade: %1$d</string>
