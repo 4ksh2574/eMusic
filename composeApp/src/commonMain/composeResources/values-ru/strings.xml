@@ -148,9 +148,9 @@
     <string name="buy_me_a_coffee">Купите мне кофе</string>
     <string name="developer_blog">Блог разработчика</string>
     <string name="developer_blog_tagline">Читайте заметки разработчика, руководства и информацию о процессе разработки</string>
-    <string name="blog_promo_title">Что-то новое из разработки</string>
-    <string name="blog_promo_message">Я только что запустил свой персональный блог на simpmusic.org — поделитесь историей за eMusic, музыкальными погружениями и инженерными заметками. Читайте, если интересно ✨</string>
-    <string name="visit_blog">Посетить блог</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">PayPal</string>
     <string name="title">Название</string>
     <string name="custom_order">Свой порядок</string>
@@ -236,7 +236,7 @@
     <string name="skip_sponsor_part_of_video">Пропустить спонсорскую часть видео</string>
     <string name="customactivityoncrash_error_activity_error_occurred_explanation">Неизвестная ошибка. Извините за неудобства.</string>
     <string name="customactivityoncrash_error_activity_restart_app">Перезапустить приложение</string>
-    <string name="help_build_lyrics_database">Помогите SimpMusic Lyrics создать базу данных текстов песен</string>
+    <string name="help_build_lyrics_database">Помогите eMusic Lyrics создать базу данных текстов песен</string>
     <string name="help_build_lyrics_database_description">Отправить сохраненные тексты песен в базу данных eMusic lyrics</string>
     <string name="customactivityoncrash_error_activity_close_app">Закрыть приложение</string>
     <string name="customactivityoncrash_error_activity_error_details">Подробные сведения об ошибке</string>
@@ -621,8 +621,8 @@
     <string name="contributor_name">Имя участника</string>
     <string name="contributor_email">Почта участника</string>
     <string name="anonymous">Анонимно</string>
-    <string name="simpmusic_lyrics">SimpMusic Lyrics</string>
-    <string name="lyrics_provider_simpmusic">Текст песни предоставлен SimpMusic Lyrics</string>
+    <string name="simpmusic_lyrics">eMusic Lyrics</string>
+    <string name="lyrics_provider_simpmusic">Текст песни предоставлен eMusic Lyrics</string>
     <string name="backup_in_progress">Выполняется резервное копирование</string>
     <string name="restore_in_progress">Выполняется восстановление</string>
     <string name="backup_downloaded">Резервное копирование загруженных данных</string>
@@ -813,7 +813,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Импортировать плейлист</string>
     <string name="import_playlists_from_other_apps">Импортирует плейлисты из других приложений</string>
-    <string name="import_data_intro">Импорт добавляет плейлисты, сконвертированные из Spotify, Apple Music или другого клиента YT Music, включая плейлисты и альбомы по ссылке Spotify или Apple Music.\nИнструмент для конвертации: https://www.simpmusic.org/tools\nВ eMusic можно импортировать только файлы плейлистов в нашем собственном формате</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">Чтение файла…</string>
     <string name="import_progress_matching">Поиск песен в YouTube Music: %1$d из %2$d</string>
     <string name="import_progress_songs">%1$d из %2$d песен</string>
@@ -821,7 +821,7 @@
     <string name="import_result_not_found">%1$d песен не найдено в YouTube Music, они пропущены.</string>
     <string name="import_result_skipped">%1$d записей было пропущено, потому что такой песни нет в файле.</string>
     <string name="import_failed">Сбой импорта</string>
-    <string name="import_invalid_file">Этот файл не является допустимым файлом импорта eMusic. Сначала конвертируйте вашу библиотеку на simpmusic.org.</string>
+    <string name="import_invalid_file">This file is not a valid eMusic import file. Export a compatible playlist file first.</string>
     <string name="analytics">Статистика</string>
     <string name="select_all">Выделить все</string>
     <string name="n_selected">%1$d выбрано</string>
