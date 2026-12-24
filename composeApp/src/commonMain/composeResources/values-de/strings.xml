@@ -144,9 +144,9 @@
     <string name="buy_me_a_coffee">Spendiere mir einen Kaffee</string>
     <string name="developer_blog">Entwickler-Blog</string>
     <string name="developer_blog_tagline">Lesen Sie Entwicklernotizen, Tutorials &amp; hinter den Kulissen</string>
-    <string name="blog_promo_title">Neues vom Entwickler</string>
-    <string name="blog_promo_message">Ich habe gerade den eMusic-Blog unter simpmusic.org gestartet – dort erzähle ich die Geschichte hinter eMusic, gehe ausführlich auf Musiktechnologie ein und teile technische Einblicke. Schaut doch mal rein, wenn ihr neugierig seid ✨</string>
-    <string name="visit_blog">Blog besuchen</string>
+    <string name="blog_promo_title">Updates from eMusic</string>
+    <string name="blog_promo_message">Follow eMusic development and updates in the eMusic repository.</string>
+    <string name="visit_blog">View on GitHub</string>
     <string name="paypal">PayPal</string>
     <string name="title">Titel</string>
     <string name="custom_order">Individuelle Reinfolge</string>
@@ -806,7 +806,7 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Playlists importieren</string>
     <string name="import_playlists_from_other_apps">Playlisten von einer anderen App importieren</string>
-    <string name="import_data_intro">Mit der Importfunktion kannst Du Playlists einlesen, die aus Spotify, Apple Music oder einer anderen YT Music-Client-App konvertiert wurden, auch Playlists und Alben aus einem Spotify- oder Apple Music-Link.\nKonvertierungstool: https://www.simpmusic.org/tools\nIn eMusic können nur Playlist-Dateien in unserem eigenen Format importiert werden</string>
+    <string name="import_data_intro"></string>
     <string name="import_reading_file">Datei wird gelesen…</string>
     <string name="import_progress_matching">Songs auf YouTube Music suchen: %1$d von %2$d</string>
     <string name="import_progress_songs">%1$d von %2$d Songs</string>
@@ -814,7 +814,7 @@
     <string name="import_result_not_found">%1$d Songs wurden auf YouTube Music nicht gefunden und ausgelassen.</string>
     <string name="import_result_skipped">%1$d Einträge wurden übersprungen, da der entsprechende Titel in der Datei fehlte.</string>
     <string name="import_failed">Import fehlgeschlagen</string>
-    <string name="import_invalid_file">Diese Datei ist keine gültige eMusic Importdatei. Konvertiere zuerst deine Bibliothek auf simpmusic.org.</string>
+    <string name="import_invalid_file">This file is not a valid eMusic import file. Export a compatible playlist file first.</string>
     <string name="analytics">Statistiken</string>
     <string name="select_all">Alles auswählen</string>
     <string name="n_selected">%1$d ausgewählt</string>
