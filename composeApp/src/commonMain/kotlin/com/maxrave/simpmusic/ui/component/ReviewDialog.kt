@@ -105,7 +105,7 @@ fun ReviewDialog(
                         ) {
                             append("Star eMusic on GitHub")
                         }
-                        append("\\n")
+                        append("\n")
                         withLink(
                             LinkAnnotation.Url(
                                 "https://x.com/4ksh2574",
