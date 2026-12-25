@@ -541,8 +541,8 @@
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Оценете eMusic в GitHub или оставете ревю ако сте доволни</string>
     <string name="if_you_love_my_work_consider">"Ако сте доволни от работата ми, моля помислете да "</string>
     <string name="buying_me_a_coffee">ме почерпите кафе.</string>
-    <string name="footguns_promo_title">Всеки капан, в който съм падал</string>
-    <string name="footguns_promo_message">eMusic ми струваше много нощи заради капани в Kotlin и Compose, за които нито една документация не ме предупреди. Записах всеки от тях в kotlin-footguns, за да не губиш същите нощи. Ако спести дори една от твоите, една звезда би означавала много за мен.</string>
+    <string name="footguns_promo_title">Support eMusic</string>
+    <string name="footguns_promo_message">eMusic is maintained by Λκsη Sαnκηyααn. Enjoying the app? Give the eMusic project a star on GitHub. Your support helps us keep improving eMusic.</string>
     <string name="fade_audio_effect">Постепенно намаляване на звука</string>
     <string name="disabled">Деактивиране</string>
     <string name="fade_audio_effect_duration">Продължителност на заглъхването (ms) (0 за изключване)</string>
