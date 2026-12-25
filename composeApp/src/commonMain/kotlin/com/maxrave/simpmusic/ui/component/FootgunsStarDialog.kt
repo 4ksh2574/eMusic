@@ -52,11 +52,10 @@ import com.axo.emusic.composeapp.generated.resources.footguns_promo_title
 import com.axo.emusic.composeapp.generated.resources.give_a_star
 import com.axo.emusic.composeapp.generated.resources.later
 
-private const val FOOTGUNS_REPO_URL = "https://github.com/maxrave-dev/kotlin-footguns"
+private const val FOOTGUNS_REPO_URL = "https://github.com/4ksh2574/eMusic"
 
-// GitHub renders this on demand for any public repo - repo name, description, avatar and the LIVE
-// star count, so the banner sells itself and stays current without shipping an asset.
-private const val FOOTGUNS_SOCIAL_IMAGE_URL = "https://opengraph.githubassets.com/1/maxrave-dev/kotlin-footguns"
+// GitHub renders the eMusic repository preview on demand, keeping the project card current without shipping an asset.
+private const val FOOTGUNS_SOCIAL_IMAGE_URL = "https://opengraph.githubassets.com/1/4ksh2574/eMusic"
 
 // The rendered image is 1200x600.
 private const val SOCIAL_IMAGE_ASPECT_RATIO = 2f
