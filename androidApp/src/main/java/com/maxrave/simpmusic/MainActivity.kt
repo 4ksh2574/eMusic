@@ -314,12 +314,21 @@ class MainActivity : AppCompatActivity() {
     private fun runAfterFirstDraw(action: () -> Unit) {
         val decorView = window.decorView
         val observer = decorView.viewTreeObserver
+        var actionPosted = false
         val listener = object : android.view.ViewTreeObserver.OnDrawListener {
             override fun onDraw() {
-                if (decorView.viewTreeObserver.isAlive) {
-                    decorView.viewTreeObserver.removeOnDrawListener(this)
+                if (actionPosted) return
+                actionPosted = true
+
+                // ViewTreeObserver forbids removing an OnDrawListener from inside onDraw().
+                // Post the removal and startup action to the next main-loop turn instead.
+                decorView.post {
+                    val currentObserver = decorView.viewTreeObserver
+                    if (currentObserver.isAlive) {
+                        currentObserver.removeOnDrawListener(this)
+                    }
+                    action()
                 }
-                decorView.post(action)
             }
         }
         observer.addOnDrawListener(listener)
