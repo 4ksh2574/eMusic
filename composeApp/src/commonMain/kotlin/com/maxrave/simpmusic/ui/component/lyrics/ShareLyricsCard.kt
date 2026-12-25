@@ -52,7 +52,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import org.jetbrains.compose.resources.painterResource
 import com.axo.emusic.composeapp.generated.resources.Res
-import com.axo.emusic.composeapp.generated.resources.mono
+import com.axo.emusic.composeapp.generated.resources.emusic_app
 
 /**
  * The card's preferred width — a ceiling, not a fixed size.
@@ -187,7 +187,7 @@ internal fun ShareCardSignature(
             contentAlignment = Alignment.Center,
         ) {
             Icon(
-                painter = painterResource(Res.drawable.mono),
+                painter = painterResource(Res.drawable.emusic_app),
                 contentDescription = null,
                 tint = background.shareTintOn(content),
                 modifier = Modifier.size(10.dp),

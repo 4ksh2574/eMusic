@@ -35,7 +35,7 @@ import com.axo.emusic.composeapp.generated.resources.Res
 import com.axo.emusic.composeapp.generated.resources.blog_promo_message
 import com.axo.emusic.composeapp.generated.resources.blog_promo_title
 import com.axo.emusic.composeapp.generated.resources.later
-import com.axo.emusic.composeapp.generated.resources.mono
+import com.axo.emusic.composeapp.generated.resources.emusic_app
 import com.axo.emusic.composeapp.generated.resources.visit_blog
 
 @Composable
@@ -76,7 +76,7 @@ fun BlogPromoDialog(
             }
         },
         icon = {
-            Icon(painterResource(Res.drawable.mono), "App Icon")
+            Icon(painterResource(Res.drawable.emusic_app), "App Icon")
         },
         title = {
             Text(

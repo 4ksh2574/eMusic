@@ -67,7 +67,7 @@ import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import com.axo.emusic.composeapp.generated.resources.Res
-import com.axo.emusic.composeapp.generated.resources.mono
+import com.axo.emusic.composeapp.generated.resources.emusic_app
 import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_deep_diver
 import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_devotee
 import com.axo.emusic.composeapp.generated.resources.wrapped_archetype_explorer
@@ -355,7 +355,7 @@ private fun PosterLabel(
  * the ink the panel writes in (`onSurface`) and the logo prints back through it in the panel's own
  * ground (`surface`), which is what keeps the mark readable whatever the artwork seeded.
  *
- * `Res.drawable.mono` is the app's logo, not an icon: `SimpIcons` is the Material Symbols set and
+ * `Res.drawable.emusic_app` is the app's logo, not an icon: `SimpIcons` is the Material Symbols set and
  * has no wordmark in it, and CLAUDE.md keeps the two logos as drawables on purpose. This is the
  * only `painterResource` left in the file.
  */
@@ -386,7 +386,7 @@ private fun PosterSignature(wrapped: WrappedYear) {
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(
-                    painter = painterResource(Res.drawable.mono),
+                    painter = painterResource(Res.drawable.emusic_app),
                     contentDescription = null,
                     tint = MaterialTheme.colorScheme.surface,
                     modifier = Modifier.size(10.dp),
