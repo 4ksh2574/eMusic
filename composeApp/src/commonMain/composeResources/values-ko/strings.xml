@@ -538,8 +538,8 @@
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">eMusic을 잘 이용하고 계신다면, GitHub에서 eMusic에 별을 주거나 리뷰를 남겨주세요</string>
     <string name="if_you_love_my_work_consider">"앱이 마음에 드시면, "</string>
     <string name="buying_me_a_coffee">커피 한 잔으로 응원해주세요.</string>
-    <string name="footguns_promo_title">제가 빠졌던 모든 함정</string>
-    <string name="footguns_promo_message">eMusic을 만들면서 어떤 문서도 경고해 주지 않은 Kotlin과 Compose의 함정 때문에 많은 밤을 보냈습니다. 여러분이 같은 밤을 잃지 않도록 그 함정을 모두 kotlin-footguns에 기록했습니다. 여러분의 밤을 하루라도 아껴 준다면 별 하나가 제게 큰 힘이 됩니다.</string>
+    <string name="footguns_promo_title">Support eMusic</string>
+    <string name="footguns_promo_message">eMusic is maintained by Λκsη Sαnκηyααn. Enjoying the app? Give the eMusic project a star on GitHub. Your support helps us keep improving eMusic.</string>
     <string name="fade_audio_effect">음향 페이드 효과</string>
     <string name="disabled">사용 안 함</string>
     <string name="fade_audio_effect_duration">음향 페이드 효과 시간 (ms) (0이면 꺼짐)</string>
