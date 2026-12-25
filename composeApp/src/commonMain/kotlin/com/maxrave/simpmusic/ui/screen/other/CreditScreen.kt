@@ -51,6 +51,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
+import com.axo.emusic.expect.openUrl
 import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
 import com.axo.emusic.expect.ui.VerticalScrollBar
 import com.axo.emusic.extension.titleMarquee
