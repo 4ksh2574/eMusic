@@ -541,8 +541,8 @@
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Jos pidät eMusicista, anna sille tähti GitHubissa tai jätä arvostelu palvelussa</string>
     <string name="if_you_love_my_work_consider">"Jos pidät työstäni, harkitse "</string>
     <string name="buying_me_a_coffee">kahvin tarjoamista minulle.</string>
-    <string name="footguns_promo_title">Jokainen ansa, johon astuin</string>
-    <string name="footguns_promo_message">eMusic maksoi minulle monta yötä Kotlinin ja Composen ansojen takia, joista mikään dokumentaatio ei varoittanut. Kirjoitin ne kaikki muistiin kotlin-footguns-projektiin, jotta sinä et menettäisi samoja öitä. Jos se säästää edes yhden yösi, tähti merkitsisi minulle paljon.</string>
+    <string name="footguns_promo_title">Support eMusic</string>
+    <string name="footguns_promo_message">eMusic is maintained by Λκsη Sαnκηyααn. Enjoying the app? Give the eMusic project a star on GitHub. Your support helps us keep improving eMusic.</string>
     <string name="fade_audio_effect">Äänen häivytystehoste</string>
     <string name="disabled">Poista käytöstä</string>
     <string name="fade_audio_effect_duration">Äänen häivytystehosteen kesto (ms) (0 poistaa käytöstä)</string>
