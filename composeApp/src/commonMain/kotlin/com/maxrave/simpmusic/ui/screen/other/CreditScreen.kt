@@ -57,7 +57,6 @@ import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
-import com.maxrave.domain.extension.now
 import com.axo.emusic.expect.openUrl
 import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
 import com.axo.emusic.expect.ui.VerticalScrollBar
@@ -207,17 +206,6 @@ fun CreditScreen(
                         .padding(horizontal = 25.dp, vertical = 10.dp),
             )
         }
-
-        // Copyright text
-        Text(
-            text = stringResource(Res.string.copyright, now().year.toString()),
-            style = typo().bodySmall,
-            modifier =
-                Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 25.dp, vertical = 5.dp),
-            textAlign = TextAlign.Start,
-        )
 
         // Bottom spacing
         Spacer(modifier = Modifier.height(200.dp))
