@@ -538,8 +538,8 @@
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Jika Anda menikmati penggunaan eMusic, beri bintang pada eMusic di GitHub atau tinggalkan ulasan di sana</string>
     <string name="if_you_love_my_work_consider">"Jika Anda menyukai karya saya, pertimbangkan "</string>
     <string name="buying_me_a_coffee">membelikanku secangkir kopi.</string>
-    <string name="footguns_promo_title">Setiap jebakan yang pernah saya alami</string>
-    <string name="footguns_promo_message">eMusic menghabiskan banyak malam saya karena jebakan Kotlin dan Compose yang tidak pernah diperingatkan dokumentasi mana pun. Saya menuliskan semuanya di kotlin-footguns agar Anda tidak kehilangan malam yang sama. Jika itu menyelamatkan satu malam Anda saja, sebuah bintang akan sangat berarti bagi saya.</string>
+    <string name="footguns_promo_title">Support eMusic</string>
+    <string name="footguns_promo_message">eMusic is maintained by Λκsη Sαnκηyααn. Enjoying the app? Give the eMusic project a star on GitHub. Your support helps us keep improving eMusic.</string>
     <string name="fade_audio_effect">Efek audio memudar</string>
     <string name="disabled">Nonaktifkan</string>
     <string name="fade_audio_effect_duration">Durasi efek audio memudar (mili detik) (Atur ke 0 untuk menonaktifkan)</string>
