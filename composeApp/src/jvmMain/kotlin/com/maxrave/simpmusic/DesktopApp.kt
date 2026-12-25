@@ -105,7 +105,7 @@ import org.simpmusic.discord.configDiscord
 import org.simpmusic.lastfm.configLastfm
 import com.axo.emusic.composeapp.generated.resources.Res
 import com.axo.emusic.composeapp.generated.resources.app_name
-import com.axo.emusic.composeapp.generated.resources.circle_app_icon
+import com.axo.emusic.composeapp.generated.resources.emusic_app
 import com.axo.emusic.composeapp.generated.resources.close_miniplayer
 import com.axo.emusic.composeapp.generated.resources.explicit_content_blocked
 import com.axo.emusic.composeapp.generated.resources.open_app
@@ -406,7 +406,7 @@ fun runDesktopApp(args: Array<String> = emptyArray()) {
         // Tray menus are narrow, so long titles would stretch the popup.
         val trayLabel: (String) -> String = { if (it.length > 40) it.take(39).trimEnd() + "…" else it }
         Tray(
-            icon = painterResource(Res.drawable.circle_app_icon),
+            icon = painterResource(Res.drawable.emusic_app),
             tooltip =
                 when {
                     hasTrack && nowPlayingArtist.isNotBlank() -> "$nowPlayingTitle — $nowPlayingArtist"
@@ -453,7 +453,7 @@ fun runDesktopApp(args: Array<String> = emptyArray()) {
                 isVisible = false
             },
             title = stringResource(Res.string.app_name),
-            icon = painterResource(Res.drawable.circle_app_icon),
+            icon = painterResource(Res.drawable.emusic_app),
             state = windowState,
             visible = isVisible,
             // F11 toggles full screen; Esc leaves it, and only then is the key taken.

@@ -47,7 +47,7 @@ import com.axo.emusic.viewModel.SharedViewModel
 import com.axo.emusic.viewModel.UIEvent
 import org.jetbrains.compose.resources.painterResource
 import com.axo.emusic.composeapp.generated.resources.Res
-import com.axo.emusic.composeapp.generated.resources.circle_app_icon
+import com.axo.emusic.composeapp.generated.resources.emusic_app
 import java.awt.Dimension
 import java.util.prefs.Preferences
 
@@ -111,7 +111,7 @@ fun MiniPlayerWindow(
     Window(
         onCloseRequest = onCloseRequest,
         title = "SimpMusic - Mini Player",
-        icon = painterResource(Res.drawable.circle_app_icon),
+        icon = painterResource(Res.drawable.emusic_app),
         alwaysOnTop = true,
         undecorated = true,
         transparent = true,

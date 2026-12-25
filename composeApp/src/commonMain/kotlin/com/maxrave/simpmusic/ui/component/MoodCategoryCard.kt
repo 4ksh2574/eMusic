@@ -64,7 +64,7 @@ fun MoodCategoryCard(
     modifier: Modifier = Modifier,
     onClick: () -> Unit,
 ) {
-    val badge = painterResource(Res.drawable.monochrome)
+    val badge = painterResource(Res.drawable.emusic_app)
     Box(
         modifier =
             modifier

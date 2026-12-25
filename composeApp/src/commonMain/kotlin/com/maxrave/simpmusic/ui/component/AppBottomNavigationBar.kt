@@ -452,7 +452,7 @@ fun AppNavigationRail(
     NavigationRail(containerColor = Color.Transparent) {
         Spacer(Modifier.height(16.dp))
         Image(
-            painter = painterResource(Res.drawable.circle_app_icon),
+            painter = painterResource(Res.drawable.emusic_app),
             contentDescription = null,
             modifier =
                 Modifier

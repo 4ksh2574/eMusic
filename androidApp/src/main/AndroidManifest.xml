@@ -116,7 +116,7 @@
                 <action android:name="android.intent.action.VIEW" />
                 <action android:name="android.intent.action.MUSIC_PLAYER" />
 
-                <!-- No LAUNCHER here: the launcher entry is whichever AppIcon alias below is enabled. -->
+                <!-- The fixed eMusic launcher entry is provided by the single alias below. -->
                 <category android:name="android.intent.category.APP_MUSIC" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
@@ -265,7 +265,7 @@
 
         <meta-data
             android:name="androidx.car.app.TintableAttributionIcon"
-            android:resource="@drawable/monochrome" />
+            android:resource="@drawable/emusic_launcher" />
 
         <service
             android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"

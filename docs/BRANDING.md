@@ -1,6 +1,6 @@
 # eMusic brand assets
 
-- Primary identity: rounded-square Liquid Glass musical-note mark.
-- Circular variant: used for round launcher and compact tray contexts.
-- Android adaptive launcher icons use the primary and circular foreground assets with the existing adaptive-icon XML definitions.
-- Compose resources keep the stable resource names `app_icon` and `circle_app_icon` so existing UI references continue to resolve.
+- **In-app identity:** the rounded-square eMusic logo at `composeApp/src/commonMain/composeResources/drawable/emusic_app.png`.
+- **Android launcher identity:** the circular eMusic logo at `androidApp/src/main/res/drawable/emusic_launcher.png`.
+- Both Android adaptive launcher resources (`ic_launcher.xml` and `ic_launcher_round.xml`) use the circular logo.
+- Android ships one fixed launcher icon; obsolete alternate icon choices and their assets are not included.
