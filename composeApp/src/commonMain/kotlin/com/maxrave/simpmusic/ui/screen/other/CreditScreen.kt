@@ -21,7 +21,6 @@ package com.axo.emusic.ui.screen.other
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.MarqueeAnimationMode
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -45,19 +44,13 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.produceState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.text.SpanStyle
-import androidx.compose.ui.text.TextLinkStyles
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
-import com.axo.emusic.expect.openUrl
 import com.axo.emusic.expect.ui.DesktopMiniPlayerClearance
 import com.axo.emusic.expect.ui.VerticalScrollBar
 import com.axo.emusic.extension.titleMarquee
@@ -68,8 +61,6 @@ import com.axo.emusic.ui.icon.SimpIcons
 import com.axo.emusic.ui.theme.scaledSp
 import com.axo.emusic.ui.theme.typo
 import com.axo.emusic.utils.VersionManager
-import com.mikepenz.markdown.m3.Markdown
-import com.mikepenz.markdown.m3.markdownTypography
 import dev.chrisbanes.haze.HazeInput
 import dev.chrisbanes.haze.blur.hazeBlur
 import dev.chrisbanes.haze.hazeSource
@@ -123,17 +114,6 @@ fun CreditScreen(
             fontSize = scaledSp(13),
         )
 
-        // eMusic author profile
-        Text(
-            text = stringResource(Res.string.maxrave_dev),
-            style = typo().bodyMedium,
-            textDecoration = TextDecoration.Underline,
-            modifier =
-                Modifier.clickable {
-                    openUrl("https://github.com/4ksh2574")
-                },
-        )
-
         Spacer(modifier = Modifier.height(20.dp))
 
         // App description
@@ -182,30 +162,6 @@ fun CreditScreen(
         }
 
         Spacer(modifier = Modifier.height(10.dp))
-
-        // README's "Legal Disclaimer & Terms of Use", bundled as files/legal_disclaimer.md: a copy,
-        // so the two are updated together.
-        val legalDisclaimer by produceState<String?>(null) {
-            value = Res.readBytes("files/legal_disclaimer.md").decodeToString()
-        }
-        legalDisclaimer?.let {
-            Markdown(
-                it,
-                typography =
-                    markdownTypography(
-                        h2 = typo().titleMedium,
-                        h3 = typo().labelSmall,
-                        text = typo().bodyMedium,
-                        paragraph = typo().bodyMedium,
-                        bullet = typo().bodyMedium,
-                        textLink = TextLinkStyles(SpanStyle(textDecoration = TextDecoration.Underline)),
-                    ),
-                modifier =
-                    Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = 25.dp, vertical = 10.dp),
-            )
-        }
 
         // Bottom spacing
         Spacer(modifier = Modifier.height(200.dp))
