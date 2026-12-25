@@ -111,16 +111,17 @@ class MainActivity : AppCompatActivity() {
 
     override fun onStart() {
         super.onStart()
-        // Let Compose draw the real Home UI before starting/binding the media service or
-        // kicking off background maintenance. No splash or artificial startup timer.
-        lifecycleScope.launch {
-            androidx.compose.runtime.withFrameNanos { }
-            if (!lifecycle.currentState.isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED)) return@launch
-            startMusicService()
-            // Every return to the screen asks; the passes themselves run at most once a day.
-            viewModel.runSmartDownloadsIfDue()
-            viewModel.runPlaylistUpdatesIfDue()
-            syncLibraryIfDue()
+        // Start optional work only after Android has drawn the real Home UI.
+        // This avoids using Compose's MonotonicFrameClock from lifecycleScope.
+        runAfterFirstDraw {
+            lifecycleScope.launch {
+                if (!lifecycle.currentState.isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED)) return@launch
+                startMusicService()
+                // Every return to the screen asks; the passes themselves run at most once a day.
+                viewModel.runSmartDownloadsIfDue()
+                viewModel.runPlaylistUpdatesIfDue()
+                syncLibraryIfDue()
+            }
         }
     }
 
@@ -236,11 +237,11 @@ class MainActivity : AppCompatActivity() {
             App(viewModel)
         }
 
-        // Run non-visual startup work after the first real Compose frame. The wait is
-        // frame-driven rather than time-based, so startup is not artificially slowed down.
-        lifecycleScope.launch {
-            androidx.compose.runtime.withFrameNanos { }
-            if (!lifecycle.currentState.isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED)) return@launch
+        // Run non-visual startup work after Android has drawn the first real Home frame.
+        // Do not call Compose frame-clock APIs from lifecycleScope.
+        runAfterFirstDraw {
+            lifecycleScope.launch {
+                if (!lifecycle.currentState.isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED)) return@launch
             viewModel.getLocation()
             checkForUpdate()
             viewModel.checkIsRestoring()
@@ -303,8 +304,25 @@ class MainActivity : AppCompatActivity() {
                 }
             }
 
-            if (!BuildConfig.DEBUG) viewModel.checkOfficialBuild(packageName, signingCertSha256())
+                if (!BuildConfig.DEBUG) viewModel.checkOfficialBuild(packageName, signingCertSha256())
+            }
         }
+    }
+
+    // Runs the action on the next main-loop turn after the window has drawn once.
+    // Unlike withFrameNanos, this does not require a Compose MonotonicFrameClock.
+    private fun runAfterFirstDraw(action: () -> Unit) {
+        val decorView = window.decorView
+        val observer = decorView.viewTreeObserver
+        val listener = object : android.view.ViewTreeObserver.OnDrawListener {
+            override fun onDraw() {
+                if (decorView.viewTreeObserver.isAlive) {
+                    decorView.viewTreeObserver.removeOnDrawListener(this)
+                }
+                decorView.post(action)
+            }
+        }
+        observer.addOnDrawListener(listener)
     }
 
     override fun onDestroy() {
