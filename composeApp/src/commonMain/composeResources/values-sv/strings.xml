@@ -541,8 +541,8 @@
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Om du gillar eMusic kan du ge projektet en stjärna på GitHub eller lämna en recension på</string>
     <string name="if_you_love_my_work_consider">"Om du uppskattar mitt arbete kan du överväga att "</string>
     <string name="buying_me_a_coffee">bjuda mig på en kaffe.</string>
-    <string name="footguns_promo_title">Alla fallgropar jag hamnade i</string>
-    <string name="footguns_promo_message">När jag utvecklade eMusic gick många nätter åt till att lösa problem i Kotlin och Compose som ingen dokumentation varnade för. Jag har samlat dem i kotlin-footguns så att du slipper fastna i samma fallgropar. Om det sparar dig så mycket som en enda natt skulle en stjärna betyda mycket för mig.</string>
+    <string name="footguns_promo_title">Support eMusic</string>
+    <string name="footguns_promo_message">eMusic is maintained by Λκsη Sαnκηyααn. Enjoying the app? Give the eMusic project a star on GitHub. Your support helps us keep improving eMusic.</string>
     <string name="fade_audio_effect">Toningseffekt för ljud</string>
     <string name="disabled">Inaktivera</string>
     <string name="fade_audio_effect_duration">Toningens längd i millisekunder (0 stänger av effekten)</string>
