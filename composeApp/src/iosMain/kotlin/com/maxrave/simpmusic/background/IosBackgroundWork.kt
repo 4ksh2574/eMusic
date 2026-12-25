@@ -92,7 +92,7 @@ import kotlinx.coroutines.suspendCancellableCoroutine
 
 /**
  * What Android's WorkManager jobs do, for iOS: new releases from followed artists (NotifyWork, every
- * 12 h), blog posts (RssFeedNotifyWork, every 24 h while enabled) and the scheduled backup
+ * 12 h and the scheduled backup
  * (AutoBackupWorker). They run when the app comes to the foreground and when iOS grants the app a
  * background refresh; iOS decides when that is, so "every 12 h" means "at most every 12 h".
  */
@@ -100,12 +100,7 @@ object IosBackgroundWork {
     private const val TAG = "IosBackgroundWork"
     private const val REFRESH_TASK = "com.axo.emusic.refresh"
     private const val RELEASES_KEY = "simpmusic.lastReleaseCheck"
-    private const val BLOG_KEY = "simpmusic.lastBlogCheck"
     private const val RELEASES_EVERY_MS = 12L * 60 * 60 * 1000
-    private const val BLOG_EVERY_MS = 24L * 60 * 60 * 1000
-    private const val FEED_URL = "https://www.simpmusic.org/rss.xml"
-    private const val LEGACY_POST_URL = "https://maxrave.dev/articles/"
-    private const val WINDOW_MS = 48L * 60L * 60L * 1000L
 
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
     private var running: Job? = null
@@ -174,14 +169,6 @@ object IosBackgroundWork {
             runCatching { checkReleases() }
                 .onSuccess { defaults.setDouble(now.toDouble(), RELEASES_KEY) }
                 .onFailure { Logger.e(TAG, "Release check failed: ${it.message}") }
-        }
-        val dataStore = getKoin().get<DataStoreManager>()
-        if (dataStore.blogNotificationEnabled.first() == DataStoreManager.TRUE &&
-            now - defaults.doubleForKey(BLOG_KEY).toLong() >= BLOG_EVERY_MS
-        ) {
-            runCatching { checkBlog() }
-                .onSuccess { defaults.setDouble(now.toDouble(), BLOG_KEY) }
-                .onFailure { Logger.e(TAG, "Blog check failed: ${it.message}") }
         }
     }
 
@@ -283,171 +270,5 @@ object IosBackgroundWork {
             )
         } ?: emptyList()
 
-    // ---------- Blog posts (RssFeedNotifyWork) ----------
 
-    private class RssItem(
-        val title: String,
-        val link: String,
-        val description: String,
-        val pubMillis: Long,
-    )
-
-    private suspend fun checkBlog() {
-        // Record nothing while notifications are off, so posts still inside the window are shown
-        // once the user allows them, as Android does.
-        if (!notificationsAllowed()) return
-        val commonRepository = getKoin().get<CommonRepository>()
-        val xml =
-            HttpClient(getEngine()).use { client ->
-                client.get(FEED_URL) { header("User-Agent", "SimpMusic") }.bodyAsText()
-            }
-        val nowMillis = nowMs()
-        val seenSlugs = HashSet<String>()
-        parseRss(xml).sortedBy { it.pubMillis }.forEach { item ->
-            val withinWindow = item.pubMillis > 0L && (nowMillis - item.pubMillis) <= WINDOW_MS
-            val slug = item.link.slug()
-            if (withinWindow && seenSlugs.add(slug) &&
-                !commonRepository.isNotificationExists(item.link) &&
-                !commonRepository.isNotificationExists(LEGACY_POST_URL + slug)
-            ) {
-                commonRepository.insertNotification(
-                    NotificationEntity(
-                        channelId = "",
-                        name = item.title,
-                        type = NotificationEntity.TYPE_BLOG,
-                        link = item.link,
-                        description = item.description,
-                        time = if (item.pubMillis > 0L) epochMillisToLocalDateTime(item.pubMillis) else now(),
-                    ),
-                )
-                post("blog-$slug", item.title, item.description, item.link)
-            }
-        }
-    }
-
-    private fun parseRss(xml: String): List<RssItem> {
-        fun tag(
-            block: String,
-            name: String,
-        ): String =
-            Regex("<$name(?:\\s[^>]*)?>([\\s\\S]*?)</$name>").find(block)?.groupValues?.get(1)
-                ?.replace(Regex("^\\s*<!\\[CDATA\\[([\\s\\S]*?)]]>\\s*$"), "$1")
-                ?.trim()
-                .orEmpty()
-        return Regex("<item(?:\\s[^>]*)?>([\\s\\S]*?)</item>").findAll(xml).mapNotNull { match ->
-            val block = match.groupValues[1]
-            val link = tag(block, "link")
-            if (link.isEmpty()) null else RssItem(tag(block, "title"), link, tag(block, "description"), parsePubMillis(tag(block, "pubDate")))
-        }.toList()
-    }
-
-    private fun parsePubMillis(pubDate: String): Long {
-        // RFC-822, e.g. "Fri, 26 Jun 2026 19:05:06 GMT"
-        val formatter = NSDateFormatter()
-        formatter.locale = NSLocale(localeIdentifier = "en_US_POSIX")
-        formatter.dateFormat = "EEE, dd MMM yyyy HH:mm:ss zzz"
-        val date = formatter.dateFromString(pubDate) ?: return 0L
-        return (date.timeIntervalSince1970 * 1000).toLong()
-    }
-
-    private fun String.slug(): String =
-        substringBefore('#')
-            .substringBefore('?')
-            .trimEnd('/')
-            .substringAfterLast('/')
-
-    // ---------- Auto backup (AutoBackupWorker) ----------
-
-    private suspend fun autoBackupIfDue() {
-        val koin = getKoin()
-        val dataStore = koin.get<DataStoreManager>()
-        if (dataStore.autoBackupEnabled.first() != DataStoreManager.TRUE) return
-        val interval =
-            when (dataStore.autoBackupFrequency.first()) {
-                DataStoreManager.AUTO_BACKUP_FREQUENCY_WEEKLY -> 7L * 24 * 60 * 60 * 1000
-                DataStoreManager.AUTO_BACKUP_FREQUENCY_MONTHLY -> 30L * 24 * 60 * 60 * 1000
-                else -> 24L * 60 * 60 * 1000
-            }
-        val now = nowMs()
-        if (now - dataStore.autoBackupLastTime.first() < interval) return
-        // Files › SimpMusic › backup, as Download/SimpMusic is on Android. Only the archive is written:
-        // backupNative would also open the export sheet, which is for the Backup button alone.
-        val folder = documentsDirectory() + "/" + IOS_BACKUP_FOLDER
-        NSFileManager.defaultManager.createDirectoryAtPath(folder, withIntermediateDirectories = true, attributes = null, error = null)
-        val formatter = NSDateFormatter()
-        formatter.locale = NSLocale(localeIdentifier = "en_US_POSIX")
-        formatter.dateFormat = "yyyyMMdd_HHmmss"
-        val file = "$folder/simpmusic_backup_${formatter.stringFromDate(NSDate())}.zip"
-        writeBackupZip(
-            koin.get<CommonRepository>(),
-            Uri.parse(NSURL.fileURLWithPath(file).absoluteString ?: return),
-            dataStore.backupDownloaded.first() == DataStoreManager.TRUE,
-        )
-        val maxFiles = dataStore.autoBackupMaxFiles.first()
-        val backups =
-            (NSFileManager.defaultManager.contentsOfDirectoryAtPath(folder, null) ?: emptyList<Any?>())
-                .filterIsInstance<String>()
-                .filter { it.startsWith("simpmusic_backup_") && it.endsWith(".zip") }
-                .sortedDescending()
-        if (maxFiles > 0) backups.drop(maxFiles).forEach { NSFileManager.defaultManager.removeItemAtPath("$folder/$it", null) }
-        dataStore.setAutoBackupLastTime(now)
-        Logger.i(TAG, "Auto backup saved to $file")
-    }
-
-    // ---------- Notifications ----------
-
-    private suspend fun notificationsAllowed(): Boolean =
-        suspendCancellableCoroutine { continuation ->
-            UNUserNotificationCenter.currentNotificationCenter().getNotificationSettingsWithCompletionHandler { settings ->
-                val status = settings?.authorizationStatus
-                continuation.resume(status == UNAuthorizationStatusAuthorized || status == UNAuthorizationStatusProvisional)
-            }
-        }
-
-    private fun post(
-        id: String,
-        title: String,
-        body: String,
-        url: String,
-    ) {
-        val content = UNMutableNotificationContent()
-        content.setTitle(title)
-        content.setBody(body)
-        content.setUserInfo(mapOf<Any?, Any?>("url" to url))
-        UNUserNotificationCenter.currentNotificationCenter().addNotificationRequest(
-            UNNotificationRequest.requestWithIdentifier(id, content, null),
-            withCompletionHandler = null,
-        )
-    }
-
-    /** Shows banners while the app is open, and opens a tapped notification's link. */
-    private class NotificationDelegate :
-        NSObject(),
-        UNUserNotificationCenterDelegateProtocol {
-        @ObjCSignatureOverride
-        override fun userNotificationCenter(
-            center: UNUserNotificationCenter,
-            willPresentNotification: UNNotification,
-            withCompletionHandler: (ULong) -> Unit,
-        ) {
-            withCompletionHandler(UNNotificationPresentationOptionBanner or UNNotificationPresentationOptionList)
-        }
-
-        @ObjCSignatureOverride
-        override fun userNotificationCenter(
-            center: UNUserNotificationCenter,
-            didReceiveNotificationResponse: UNNotificationResponse,
-            withCompletionHandler: () -> Unit,
-        ) {
-            val url = didReceiveNotificationResponse.notification.request.content.userInfo["url"] as? String
-            if (url != null) {
-                if (url.startsWith("simpmusic://")) {
-                    handleIosUrl(url)
-                } else {
-                    NSURL.URLWithString(url)?.let { platform.UIKit.UIApplication.sharedApplication.openURL(it, emptyMap<Any?, Any?>(), null) }
-                }
-            }
-            withCompletionHandler()
-        }
-    }
 }
