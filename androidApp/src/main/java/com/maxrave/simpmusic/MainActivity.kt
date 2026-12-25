@@ -90,6 +90,8 @@ class MainActivity : AppCompatActivity() {
 
     private var mBound = false
     private var shouldUnbind = false
+    // Records whether this activity ever registered the connection, even after onStop unbinds it.
+    private var serviceWasBound = false
     private val serviceConnection =
         object : ServiceConnection {
             override fun onServiceConnected(
@@ -136,7 +138,16 @@ class MainActivity : AppCompatActivity() {
     override fun onStop() {
         super.onStop()
         if (shouldUnbind) {
-            unbindService(serviceConnection)
+            try {
+                unbindService(serviceConnection)
+            } catch (error: IllegalArgumentException) {
+                // A failed/late bind must not crash the activity on the next launch.
+                Logger.w("MainActivity", "Media service was already unbound: ${error.message}")
+            } finally {
+                // This flag represents the current registration, not whether we ever bound in this activity.
+                shouldUnbind = false
+                mBound = false
+            }
         }
     }
 
@@ -314,7 +325,7 @@ class MainActivity : AppCompatActivity() {
         Logger.w("MainActivity", "onDestroy: Should stop service $shouldStopMusicService")
 
         // Always unbind service if it was bound to prevent MusicBinder leak
-        if (shouldStopMusicService && shouldUnbind && isFinishing) {
+        if (shouldStopMusicService && serviceWasBound && isFinishing) {
             viewModel.isServiceRunning = false
         }
         super.onDestroy()
@@ -327,9 +338,15 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun startMusicService() {
+        // onStart can be entered more than once before a deferred first-draw callback runs.
+        // Keep one active binding per activity lifecycle.
+        if (shouldUnbind) return
 //        mediaPlayerHandler.startMediaService(this, serviceConnection)
-        com.maxrave.media3.di
-            .startService(this@MainActivity, serviceConnection)
+        val bound =
+            com.maxrave.media3.di
+                .startService(this@MainActivity, serviceConnection)
+        shouldUnbind = bound
+        serviceWasBound = serviceWasBound || bound
         mediaPlayerHandler.pushPlayerError = { it ->
             pushPlayerError(it)
         }
