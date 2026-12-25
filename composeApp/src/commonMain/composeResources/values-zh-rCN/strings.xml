@@ -538,8 +538,8 @@
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">如果你喜欢eMusic，别忘了在Github给eMusic点星星或留好评</string>
     <string name="if_you_love_my_work_consider">"如果你喜欢我的工作，请考虑： "</string>
     <string name="buying_me_a_coffee">软件称心多雅意，薄酬一杯解劳辛。</string>
-    <string name="footguns_promo_title">Every trap I fell into</string>
-    <string name="footguns_promo_message">eMusic让我在 Kotlin 上过了许多晚，但是从未警告过我。 我用kotlin足枪把其中每一个都写下了，所以你不会在同一晚上错过。 如果它甚至拯救你们的一颗星，那对我来说就会有很多意义。</string>
+    <string name="footguns_promo_title">Support eMusic</string>
+    <string name="footguns_promo_message">eMusic is maintained by Λκsη Sαnκηyααn. Enjoying the app? Give the eMusic project a star on GitHub. Your support helps us keep improving eMusic.</string>
     <string name="fade_audio_effect">音频淡入淡出</string>
     <string name="disabled">停用</string>
     <string name="fade_audio_effect_duration">淡出音频效果持续时间(ms) (设置为0表示禁用)</string>
