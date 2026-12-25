@@ -572,7 +572,6 @@ class SharedViewModel(
                         "backup_downloaded" to d.backupDownloaded.on(),
                         "auto_check_update" to d.autoCheckForUpdates.on(),
                         "update_channel" to d.updateChannel.first(),
-                        "blog_notification" to d.blogNotificationEnabled.on(),
                         "library_sync_paired" to syncPaired.toString(),
                     ),
             )
