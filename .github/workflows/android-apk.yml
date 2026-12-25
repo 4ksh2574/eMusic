@@ -66,13 +66,11 @@ jobs:
           EMUSIC_KEYSTORE_BASE64: ${{ secrets.EMUSIC_KEYSTORE_BASE64 }}
           EMUSIC_STORE_PASSWORD: ${{ secrets.EMUSIC_STORE_PASSWORD }}
           EMUSIC_KEY_ALIAS: ${{ secrets.EMUSIC_KEY_ALIAS }}
-          EMUSIC_KEY_PASSWORD: ${{ secrets.EMUSIC_KEY_PASSWORD }}
         run: |
           set -euo pipefail
           : "${EMUSIC_KEYSTORE_BASE64:?Add the EMUSIC_KEYSTORE_BASE64 repository secret}"
           : "${EMUSIC_STORE_PASSWORD:?Add the EMUSIC_STORE_PASSWORD repository secret}"
           : "${EMUSIC_KEY_ALIAS:?Add the EMUSIC_KEY_ALIAS repository secret}"
-          : "${EMUSIC_KEY_PASSWORD:?Add the EMUSIC_KEY_PASSWORD repository secret}"
 
           APK="$(find androidApp/build/outputs/apk/release -maxdepth 1 -type f -name '*universal*.apk' | head -n 1)"
           if [ -z "$APK" ]; then
@@ -89,7 +87,7 @@ jobs:
           APKSIGNER="$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -n 1)"
           "$APKSIGNER" sign \
             --ks "$KEYSTORE" --ks-type PKCS12 --ks-key-alias "$EMUSIC_KEY_ALIAS" \
-            --ks-pass "pass:$EMUSIC_STORE_PASSWORD" --key-pass "pass:$EMUSIC_KEY_PASSWORD" \
+            --ks-pass "pass:$EMUSIC_STORE_PASSWORD" --key-pass "pass:$EMUSIC_STORE_PASSWORD" \
             --out build-artifacts/eMusic-release.apk "$APK"
           "$APKSIGNER" verify --verbose build-artifacts/eMusic-release.apk
           ls -lh build-artifacts/eMusic-release.apk
