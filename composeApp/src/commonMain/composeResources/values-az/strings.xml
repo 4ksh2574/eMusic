@@ -304,7 +304,7 @@
     <string name="older_first">Əvvəlcə köhnələr</string>
     <string name="newer_first">Əvvəlcə yenilər</string>
     <string name="added_date">Əlavə edilmə tarixi</string>
-    <string name="credit_app">Geri çıxış üçün YouTube Music işlədən sadə musiqi tətbiqi \n\neMusic reklam və izləmə olmadan YouTube və YouTube Music-dən musiqi yayımlamaq üçün açıq mənbə layihədir. eMusic bir çox xüsusiyyətləri təmin edir:\n\n - Musiqi yayımı\n - Sinxronlaşdırılan lirika\n - Məlumatları fərdiləşdir\n - və s... \n\neMusic həmişə pulsuzdur və reklam yoxdur\n\nTuan Minh Nguyen Duc (maxrave-dev) ❤️- ilə qurur</string>
+    <string name="credit_app">eMusic is an open-source music app.</string>
     <string name="issue_tracker">Problem İzləyici</string>
     <string name="featured_playlists">Xüsusi Pleylistlər</string>
     <string name="featured_inArtist">Seçilənlər</string>
