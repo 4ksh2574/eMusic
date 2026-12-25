@@ -541,8 +541,8 @@
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Als je eMusic graag gebruikt, geef eMusic dan een ster op GitHub of laat een review achter op</string>
     <string name="if_you_love_my_work_consider">"Als je mijn werk waardeert, overweeg dan "</string>
     <string name="buying_me_a_coffee">een koffie voor me te kopen.</string>
-    <string name="footguns_promo_title">Elke valkuil waar ik in trapte</string>
-    <string name="footguns_promo_message">eMusic heeft me veel nachten gekost door valkuilen in Kotlin en Compose waar geen enkele documentatie me voor waarschuwde. Ik heb ze allemaal opgeschreven in kotlin-footguns, zodat jij niet dezelfde nachten kwijtraakt. Als het je ook maar één nacht scheelt, zou een ster veel voor me betekenen.</string>
+    <string name="footguns_promo_title">Support eMusic</string>
+    <string name="footguns_promo_message">eMusic is maintained by Λκsη Sαnκηyααn. Enjoying the app? Give the eMusic project a star on GitHub. Your support helps us keep improving eMusic.</string>
     <string name="fade_audio_effect">Audio-fade-effect</string>
     <string name="disabled">Uitschakelen</string>
     <string name="fade_audio_effect_duration">Duur van audio-fade-effect (ms) (0 om uit te schakelen)</string>
