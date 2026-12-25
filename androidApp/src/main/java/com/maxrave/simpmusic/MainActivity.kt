@@ -111,11 +111,17 @@ class MainActivity : AppCompatActivity() {
 
     override fun onStart() {
         super.onStart()
-        startMusicService()
-        // Every return to the screen asks; the pass itself runs at most once a day.
-        viewModel.runSmartDownloadsIfDue()
-        viewModel.runPlaylistUpdatesIfDue()
-        syncLibraryIfDue()
+        // Let Compose draw the real Home UI before starting/binding the media service or
+        // kicking off background maintenance. No splash or artificial startup timer.
+        lifecycleScope.launch {
+            androidx.compose.runtime.withFrameNanos { }
+            if (!lifecycle.currentState.isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED)) return@launch
+            startMusicService()
+            // Every return to the screen asks; the passes themselves run at most once a day.
+            viewModel.runSmartDownloadsIfDue()
+            viewModel.runPlaylistUpdatesIfDue()
+            syncLibraryIfDue()
+        }
     }
 
     // ponytail: a fixed 5-minute gap between app-open rounds, since a computer that is off costs a
@@ -161,8 +167,6 @@ class MainActivity : AppCompatActivity() {
         VersionManager.initialize()
         if (viewModel.recreateActivity.value || viewModel.isServiceRunning) {
             viewModel.activityRecreateDone()
-        } else {
-            startMusicService()
         }
         Logger.d("MainActivity", "onCreate: ")
         val data = (intent?.data ?: intent?.getStringExtra(Intent.EXTRA_TEXT)?.toUri())?.toKmpUriOrNull()
@@ -232,11 +236,12 @@ class MainActivity : AppCompatActivity() {
             App(viewModel)
         }
 
-        // Defer non-visual startup work until after Android has had a chance to draw the
-        // first frame. In particular, do not let preference reads, WorkManager setup or a
-        // permission dialog hold the app on its launch screen.
+        // Run non-visual startup work after the first real Compose frame. The wait is
+        // frame-driven rather than time-based, so startup is not artificially slowed down.
         lifecycleScope.launch {
-            delay(100)
+            androidx.compose.runtime.withFrameNanos { }
+            if (!lifecycle.currentState.isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED)) return@launch
+            viewModel.getLocation()
             checkForUpdate()
             viewModel.checkIsRestoring()
 
