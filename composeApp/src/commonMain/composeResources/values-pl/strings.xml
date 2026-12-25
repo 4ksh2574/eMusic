@@ -547,8 +547,8 @@
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Jeśli lubisz używać eMusic, zostaw gwiazdkę na GitHub lub zostaw recenzję na</string>
     <string name="if_you_love_my_work_consider">"Jeśli kochasz moją pracę, rozważ "</string>
     <string name="buying_me_a_coffee">postawienie mi kawy.</string>
-    <string name="footguns_promo_title">Każda pułapka, do której wpadłem</string>
-    <string name="footguns_promo_message">Praca nad eMusic kosztowała mnie wiele bezsennych nocy spędzonych na zmaganiach z pułapkami języka Kotlin i biblioteki Compose, o których żadna dokumentacja mnie nie ostrzegła. Wszystkie z nich opisałem w artykule „kotlin-footguns”, żebyście nie musieli tracić czasu w ten sam sposób. Jeśli dzięki temu zaoszczędzicie choćby jedną noc, gwiazdka będzie dla mnie bardzo ważna.</string>
+    <string name="footguns_promo_title">Support eMusic</string>
+    <string name="footguns_promo_message">eMusic is maintained by Λκsη Sαnκηyααn. Enjoying the app? Give the eMusic project a star on GitHub. Your support helps us keep improving eMusic.</string>
     <string name="fade_audio_effect">Efekt zanikania dźwięku</string>
     <string name="disabled">Wyłącz</string>
     <string name="fade_audio_effect_duration">Czas trwania efektu audio (ms) (Ustaw na 0 aby wyłączyć)</string>
