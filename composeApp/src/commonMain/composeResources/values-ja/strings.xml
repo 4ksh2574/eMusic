@@ -538,8 +538,8 @@
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">eMusicで楽しんでいたら、GitHubで星マークを押すか、ここにレビューを投稿してください:</string>
     <string name="if_you_love_my_work_consider">"私のアプリを気に入ったら、 "</string>
     <string name="buying_me_a_coffee">コーヒーを一杯ご馳走してください。</string>
-    <string name="footguns_promo_title">私が陥ったすべての罠</string>
-    <string name="footguns_promo_message">eMusicでは、どのドキュメントにも書かれていないKotlinやComposeの落とし穴に悩まされ、何晩も費やしました。そのすべてをkotlin-footgunsに書き残したので、同じように時間を無駄にせずに済むはずです。もしあなたの時間を一晩でも救えたなら、星を付けてもらえるととても嬉しいです。</string>
+    <string name="footguns_promo_title">Support eMusic</string>
+    <string name="footguns_promo_message">eMusic is maintained by Λκsη Sαnκηyααn. Enjoying the app? Give the eMusic project a star on GitHub. Your support helps us keep improving eMusic.</string>
     <string name="fade_audio_effect">フェードの音声エフェクト</string>
     <string name="disabled">無効</string>
     <string name="fade_audio_effect_duration">フェードの音声効果の長さ (ミリ秒) (0で無効)</string>
