@@ -60,27 +60,36 @@ jobs:
       - name: Build release APK
         run: ./gradlew :androidApp:assembleRelease --no-daemon --stacktrace
 
-      - name: Sign universal APK for direct installation
+      - name: Sign universal APK with the permanent eMusic release key
         shell: bash
+        env:
+          EMUSIC_KEYSTORE_BASE64: ${{ secrets.EMUSIC_KEYSTORE_BASE64 }}
+          EMUSIC_STORE_PASSWORD: ${{ secrets.EMUSIC_STORE_PASSWORD }}
+          EMUSIC_KEY_ALIAS: ${{ secrets.EMUSIC_KEY_ALIAS }}
+          EMUSIC_KEY_PASSWORD: ${{ secrets.EMUSIC_KEY_PASSWORD }}
         run: |
           set -euo pipefail
-          APK="$(find androidApp/build/outputs/apk/release -maxdepth 1 -type f -name '*universal*unsigned*.apk' -o -name '*universal*.apk' | head -n 1)"
+          : "${EMUSIC_KEYSTORE_BASE64:?Add the EMUSIC_KEYSTORE_BASE64 repository secret}"
+          : "${EMUSIC_STORE_PASSWORD:?Add the EMUSIC_STORE_PASSWORD repository secret}"
+          : "${EMUSIC_KEY_ALIAS:?Add the EMUSIC_KEY_ALIAS repository secret}"
+          : "${EMUSIC_KEY_PASSWORD:?Add the EMUSIC_KEY_PASSWORD repository secret}"
+
+          APK="$(find androidApp/build/outputs/apk/release -maxdepth 1 -type f \\( -name '*universal*unsigned*.apk' -o -name '*universal*.apk' \\) | head -n 1)"
           if [ -z "$APK" ]; then
             APK="$(find androidApp/build/outputs/apk/release -maxdepth 1 -type f -name '*.apk' | head -n 1)"
           fi
           test -n "$APK" || { echo "No release APK was produced."; exit 1; }
 
-          mkdir -p build-artifacts
-          keytool -genkeypair -v \
-            -keystore "$RUNNER_TEMP/emusic-ci.keystore" \
-            -storepass android -keypass android \
-            -alias emusic-ci -keyalg RSA -keysize 2048 -validity 10000 \
-            -dname "CN=eMusic CI, OU=Build, O=eMusic, L=Delhi, S=Delhi, C=IN"
+          KEYSTORE="$RUNNER_TEMP/emusic-release.p12"
+          printf '%s' "$EMUSIC_KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE"
+          keytool -list -keystore "$KEYSTORE" -storetype PKCS12 \
+            -storepass "$EMUSIC_STORE_PASSWORD" -alias "$EMUSIC_KEY_ALIAS" >/dev/null
 
+          mkdir -p build-artifacts
           APKSIGNER="$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -n 1)"
           "$APKSIGNER" sign \
-            --ks "$RUNNER_TEMP/emusic-ci.keystore" \
-            --ks-pass pass:android --key-pass pass:android \
+            --ks "$KEYSTORE" --ks-type PKCS12 --ks-key-alias "$EMUSIC_KEY_ALIAS" \
+            --ks-pass "pass:$EMUSIC_STORE_PASSWORD" --key-pass "pass:$EMUSIC_KEY_PASSWORD" \
             --out build-artifacts/eMusic-release.apk "$APK"
           "$APKSIGNER" verify --verbose build-artifacts/eMusic-release.apk
           ls -lh build-artifacts/eMusic-release.apk
