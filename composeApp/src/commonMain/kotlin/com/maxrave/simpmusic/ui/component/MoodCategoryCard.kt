@@ -47,10 +47,10 @@ import com.axo.emusic.ui.theme.ArtworkShape
 import com.axo.emusic.ui.theme.typo
 import org.jetbrains.compose.resources.painterResource
 import com.axo.emusic.composeapp.generated.resources.Res
-import com.axo.emusic.composeapp.generated.resources.monochrome
+import com.axo.emusic.composeapp.generated.resources.emusic_app
 
 /**
- * A "Moods & Genres" browse category tile: the [playlistTitleGradient] and SimpMusic badge of an
+ * A "Moods & Genres" browse category tile: the [playlistTitleGradient] and eMusic badge of an
  * artwork-less playlist tile, plus the tilted cover Spotify puts on its browse cards.
  *
  * [artworkUrl] is null until resolved — the category list carries no artwork at all, so the cover

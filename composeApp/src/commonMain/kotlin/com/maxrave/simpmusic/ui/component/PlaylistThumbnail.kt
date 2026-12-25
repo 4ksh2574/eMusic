@@ -53,7 +53,7 @@ import androidx.compose.ui.unit.sp
 import com.maxrave.logger.Logger
 import org.jetbrains.compose.resources.painterResource
 import com.axo.emusic.composeapp.generated.resources.Res
-import com.axo.emusic.composeapp.generated.resources.monochrome
+import com.axo.emusic.composeapp.generated.resources.emusic_app
 import kotlin.math.abs
 
 @Composable
