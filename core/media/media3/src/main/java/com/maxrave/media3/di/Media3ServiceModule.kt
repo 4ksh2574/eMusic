@@ -679,7 +679,7 @@ fun loadMediaService() {
 fun startService(
     context: Context,
     serviceConnection: ServiceConnection,
-) {
+): Boolean {
     val intent = Intent(context, SimpleMediaService::class.java)
     try {
         context.startService(intent)
@@ -687,8 +687,9 @@ fun startService(
         // BackgroundServiceStartNotAllowedException (Android 12+)
         ContextCompat.startForegroundService(context, intent)
     }
-    context.bindService(intent, serviceConnection, BIND_AUTO_CREATE)
-    Logger.d("Service", "Service started")
+    val bound = context.bindService(intent, serviceConnection, BIND_AUTO_CREATE)
+    Logger.d("Service", "Service started; activity bind accepted: $bound")
+    return bound
 }
 
 @OptIn(UnstableApi::class)
