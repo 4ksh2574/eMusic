@@ -538,8 +538,8 @@
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">หากสนุกกับการใช้ eMusic กรุณากดดาวที่ eMusic บน GitHub หรือเขียนรีวิวให้ด้วยนะ</string>
     <string name="if_you_love_my_work_consider">"ถ้าคุณชอบผลงานของฉัน ลองพิจารณา "</string>
     <string name="buying_me_a_coffee">เลี้ยงกาแฟฉัน</string>
-    <string name="footguns_promo_title">กับดักทุกอันที่ฉันเคยตกลงไป</string>
-    <string name="footguns_promo_message">eMusic ทำให้ฉันเสียหลายคืนไปกับกับดักของ Kotlin และ Compose ที่ไม่มีเอกสารไหนเตือนไว้ ฉันจดทุกอย่างไว้ใน kotlin-footguns เพื่อให้คุณไม่ต้องเสียคืนแบบเดียวกัน ถ้ามันช่วยคุณได้แม้แต่คืนเดียว การกดดาวให้จะมีความหมายกับฉันมาก</string>
+    <string name="footguns_promo_title">Support eMusic</string>
+    <string name="footguns_promo_message">eMusic is maintained by Λκsη Sαnκηyααn. Enjoying the app? Give the eMusic project a star on GitHub. Your support helps us keep improving eMusic.</string>
     <string name="fade_audio_effect">เอฟเฟกต์การจางเสียง</string>
     <string name="disabled">ปิดการใช้งาน</string>
     <string name="fade_audio_effect_duration">ระยะเวลาเอฟเฟกต์การจางเสียง (มิลลิวินาที) (ตั้งค่าเป็น 0 เพื่อปิดการใช้งาน)</string>
