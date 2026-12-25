@@ -331,10 +331,7 @@
     <string name="older_first">Older First</string>
     <string name="newer_first">Newer First</string>
     <string name="added_date">Added date</string>
-    <string name="credit_app">eMusic is an open-source music app.
-
-Based on SimpMusic by maxrave-dev.
-Maintained by Λκsη Sαnκηyααn.</string>
+    <string name="credit_app">eMusic is an open-source music app.</string>
     <string name="issue_tracker">Issue Tracker</string>
     <string name="featured_playlists">Featured Playlists</string>
     <string name="podcasts" translatable="false">Podcasts</string>
