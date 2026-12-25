@@ -23,6 +23,6 @@ package com.axo.emusic.expect
  * Android ships one fixed eMusic launcher icon. Alternate launcher aliases are not packaged,
  * so changing icon styles is intentionally disabled on Android.
  */
-actual fun currentAppIcon(): AppIconStyle? = AppIconStyle.LIQUID_GLASS
+actual fun currentAppIcon(): AppIconStyle? = null
 
 actual fun setAppIcon(style: AppIconStyle) = Unit
