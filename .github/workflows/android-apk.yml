@@ -74,7 +74,7 @@ jobs:
           : "${EMUSIC_KEY_ALIAS:?Add the EMUSIC_KEY_ALIAS repository secret}"
           : "${EMUSIC_KEY_PASSWORD:?Add the EMUSIC_KEY_PASSWORD repository secret}"
 
-          APK="$(find androidApp/build/outputs/apk/release -maxdepth 1 -type f \\( -name '*universal*unsigned*.apk' -o -name '*universal*.apk' \\) | head -n 1)"
+          APK="$(find androidApp/build/outputs/apk/release -maxdepth 1 -type f -name '*universal*.apk' | head -n 1)"
           if [ -z "$APK" ]; then
             APK="$(find androidApp/build/outputs/apk/release -maxdepth 1 -type f -name '*.apk' | head -n 1)"
           fi
