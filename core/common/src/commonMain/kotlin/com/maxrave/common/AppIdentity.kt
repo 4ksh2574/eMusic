@@ -28,5 +28,5 @@ data class AppIdentity(
     val isDevBuild: Boolean = false,
 ) {
     val userAgent: String
-        get() = "SimpMusic/$versionName ($applicationId; $platform)"
+        get() = "eMusic/$versionName ($applicationId; $platform)"
 }
