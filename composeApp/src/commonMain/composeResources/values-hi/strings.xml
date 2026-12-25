@@ -541,8 +541,8 @@
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">यदि आपको सिम्पम्यूजिक का उपयोग करना अच्छा लगता है, तो गिटहब पर सिम्पम्यूजिक को स्टार करें या समीक्षा लिखें</string>
     <string name="if_you_love_my_work_consider">"अगर आपको मेरा काम पसंद आए, तो "</string>
     <string name="buying_me_a_coffee">मुझे एक कॉफ़ी देकर समर्थन करें।</string>
-    <string name="footguns_promo_title">हर वह जाल जिसमें मैं फँसा</string>
-    <string name="footguns_promo_message">eMusic बनाते हुए Kotlin और Compose के ऐसे जालों में मेरी कई रातें गईं, जिनके बारे में किसी दस्तावेज़ ने चेताया नहीं था। मैंने वे सब kotlin-footguns में लिख दिए, ताकि आपकी वैसी रातें न जाएँ। अगर इससे आपकी एक रात भी बचे, तो एक स्टार मेरे लिए बहुत मायने रखेगा।</string>
+    <string name="footguns_promo_title">Support eMusic</string>
+    <string name="footguns_promo_message">eMusic is maintained by Λκsη Sαnκηyααn. Enjoying the app? Give the eMusic project a star on GitHub. Your support helps us keep improving eMusic.</string>
     <string name="fade_audio_effect">ऑडियो प्रभाव फीका करें</string>
     <string name="disabled">अक्षम करें</string>
     <string name="fade_audio_effect_duration">फीका ऑडियो प्रभाव अवधि (एमएस) (अक्षम करने के लिए 0 पर सेट करें)</string>
