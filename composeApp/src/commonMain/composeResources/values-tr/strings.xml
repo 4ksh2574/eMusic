@@ -541,8 +541,8 @@
     <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">eMusic'i kullanmaktan hoşlanıyorsanız, GitHub'da eMusic'i yıldızlayın veya</string>
     <string name="if_you_love_my_work_consider">"Eğer çalışmalarımı seviyorsanız"</string>
     <string name="buying_me_a_coffee">bana bir kavhe ısmarla.</string>
-    <string name="footguns_promo_title">Düştüğüm her tuzak</string>
-    <string name="footguns_promo_message">eMusic, hiçbir belgenin uyarmadığı Kotlin ve Compose tuzakları yüzünden bana çok gece kaybettirdi. Aynı geceleri siz kaybetmeyin diye hepsini kotlin-footguns'a yazdım. Tek bir gecenizi bile kurtarırsa, bir yıldız benim için çok şey ifade eder.</string>
+    <string name="footguns_promo_title">Support eMusic</string>
+    <string name="footguns_promo_message">eMusic is maintained by Λκsη Sαnκηyααn. Enjoying the app? Give the eMusic project a star on GitHub. Your support helps us keep improving eMusic.</string>
     <string name="fade_audio_effect">Ses efektini soldur</string>
     <string name="disabled">Kapalı</string>
     <string name="fade_audio_effect_duration">Solma ses efekti süresi (ms) (Devre dışı bırakmak için 0 olarak ayarlayın)</string>
