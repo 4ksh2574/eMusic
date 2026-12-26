@@ -570,6 +570,7 @@ fun LibraryScreen(
                                 LibraryChipType.FAVORITE_PLAYLIST -> stringResource(Res.string.favorite_playlists)
                                 LibraryChipType.DOWNLOADED_PLAYLIST -> stringResource(Res.string.downloaded_playlists)
                                 LibraryChipType.FAVORITE_PODCAST -> stringResource(Res.string.favorite_podcasts)
+                                LibraryChipType.CHART -> ""
                                 LibraryChipType.WRAPPED -> stringResource(Res.string.wrapped)
                             },
                         backdrop = chipBackdrop,
