@@ -133,12 +133,10 @@ import com.axo.emusic.composeapp.generated.resources.favorite_podcasts
 import com.axo.emusic.composeapp.generated.resources.library
 import com.axo.emusic.composeapp.generated.resources.mix_for_you
 import com.axo.emusic.composeapp.generated.resources.no_YouTube_playlists
-import com.axo.emusic.composeapp.generated.resources.no_charts_found
 import com.axo.emusic.composeapp.generated.resources.no_favorite_playlists
 import com.axo.emusic.composeapp.generated.resources.no_favorite_podcasts
 import com.axo.emusic.composeapp.generated.resources.no_playlists_added
 import com.axo.emusic.composeapp.generated.resources.no_playlists_downloaded
-import com.axo.emusic.composeapp.generated.resources.simpmusic_charts
 import com.axo.emusic.composeapp.generated.resources.wrapped
 import com.axo.emusic.composeapp.generated.resources.your_library
 import com.axo.emusic.composeapp.generated.resources.your_playlists
@@ -167,7 +165,6 @@ fun LibraryScreen(
     val favoritePlaylist by viewModel.favoritePlaylist.collectAsStateWithLifecycle()
     val downloadedPlaylist by viewModel.downloadedPlaylist.collectAsStateWithLifecycle()
     val favoritePodcasts by viewModel.favoritePodcasts.collectAsStateWithLifecycle()
-    val chartPlaylists by viewModel.chartPlaylists.collectAsStateWithLifecycle()
     val recentlyAdded by viewModel.recentlyAdded.collectAsStateWithLifecycle()
     val libraryOverview by viewModel.libraryOverview.collectAsStateWithLifecycle()
     val cachedPreview by viewModel.cachedPreview.collectAsStateWithLifecycle()
@@ -251,11 +248,8 @@ fun LibraryScreen(
                 viewModel.getFavoritePodcasts()
             }
 
-            LibraryChipType.CHART -> {
-                if (chartPlaylists.data.isNullOrEmpty()) {
-                    viewModel.getChartPlaylists()
-                }
-            }
+            // Charts are intentionally removed from the Library screen.
+            LibraryChipType.CHART -> viewModel.setCurrentScreen(LibraryChipType.YOUR_LIBRARY)
 
             LibraryChipType.WRAPPED -> {
                 viewModel.getMonthlyRecaps()
@@ -444,17 +438,8 @@ fun LibraryScreen(
                 }
             }
 
-            LibraryChipType.CHART -> {
-                GridLibraryPlaylist(
-                    navController,
-                    innerPadding.copy(top = topAppBarHeight),
-                    chartPlaylists,
-                    emptyText = Res.string.no_charts_found,
-                    onScrolling = onScrolling,
-                ) {
-                    viewModel.getChartPlaylists()
-                }
-            }
+            // Keep old persisted/deep-linked chart selections from rendering a removed tab.
+            LibraryChipType.CHART -> Unit
 
             LibraryChipType.WRAPPED -> {
                 LibraryWrappedTab(
@@ -560,7 +545,7 @@ fun LibraryScreen(
         ) {
             LibraryChipType.entries.forEach { type ->
                 // Mix for you left this row for a tab of its own.
-                if (type == LibraryChipType.YOUTUBE_MIX_FOR_YOU) {
+                if (type == LibraryChipType.YOUTUBE_MIX_FOR_YOU || type == LibraryChipType.CHART) {
                     return@forEach
                 }
                 if (type == LibraryChipType.YOUTUBE_MUSIC_PLAYLIST && !loggedIn) {
@@ -585,7 +570,6 @@ fun LibraryScreen(
                                 LibraryChipType.FAVORITE_PLAYLIST -> stringResource(Res.string.favorite_playlists)
                                 LibraryChipType.DOWNLOADED_PLAYLIST -> stringResource(Res.string.downloaded_playlists)
                                 LibraryChipType.FAVORITE_PODCAST -> stringResource(Res.string.favorite_podcasts)
-                                LibraryChipType.CHART -> stringResource(Res.string.simpmusic_charts)
                                 LibraryChipType.WRAPPED -> stringResource(Res.string.wrapped)
                             },
                         backdrop = chipBackdrop,
