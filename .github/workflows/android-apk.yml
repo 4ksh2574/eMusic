@@ -8,6 +8,7 @@ on:
       - "**/*.kt"
       - "**/*.kts"
       - "**/*.xml"
+      - "androidApp/src/main/res/**"
       - "**/*.properties"
       - "**/*.toml"
       - "gradlew"
